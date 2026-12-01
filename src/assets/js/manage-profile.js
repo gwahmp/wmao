@@ -557,7 +557,7 @@ async function saveProfile() {
         alert("Profile updated successfully.");
 
         sessionStorage.removeItem("mp-" + userid);
-        sessionStorage.removeItem("pp-" + userid);
+        localStorage.removeItem("pp-" + userid);
 
         await loadProfile();
 

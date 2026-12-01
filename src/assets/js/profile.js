@@ -22,7 +22,7 @@ if (!/^[a-z0-9]{10}$/.test(userid)) {
 
 } else {
     console.log("user ID validated");
-    var puSession = sessionStorage.getItem("pp-" + userid);
+    var puSession = localStorage.getItem("pp-" + userid);
     if (puSession) {
         var sProfile = JSON.parse(puSession);
 
@@ -50,9 +50,6 @@ function finishProfileLoading() {
 
     // Completely remove the skeleton from the DOM
     skeleton?.remove();
-
-
-
 }
 
 
@@ -153,14 +150,15 @@ function loadHero(profile) {
     document.getElementById("description").textContent =
         profile.description || "Not Available";
 
-    document.getElementById("pub_chat").textContent =
-        profile.pubchat || "Not Available";
+    document.getElementById("pub_chat").innerHTML = profile.pubchat ? '<a href="' + profile.pubchat + '" target="_blank" rel="noopener noreferrer">' + profile.pubchat.replace(/^https?:\/\//i, "") + '</a>' : "Not Available";
 
-    document.getElementById("pub_phone").textContent =
-        profile.pubphone || "Not Available";
+
+    document.getElementById("pub_phone").innerHTML = profile.pubphone ? '<a href="tel:' + profile.pubphone + '" target="_blank" rel="noopener noreferrer">' + profile.pubphone + '</a>' : "Not Available";
 
     document.getElementById("pub_email").textContent =
         profile.pubemail || "Not Available";
+
+    document.getElementById("pub_email").innerHTML = profile.pubemail ? '<a href="mailto:' + profile.pubemail + '" target="_blank" rel="noopener noreferrer">' + profile.pubemail + '</a>' : "Not Available";
 
     document.getElementById("pubupiname").textContent =
         profile.pubupipayeename || " this user";
@@ -182,11 +180,25 @@ function loadHero(profile) {
     document.getElementById("views").textContent =
         profile.profile_views || "0";
 
-    document.getElementById("skills").textContent =
-        profile.skills || "Not Available";
+    /*document.getElementById("skills").textContent =   profile.skills || "Not updated";*/
 
-    document.getElementById("services").textContent =
-        profile.services || "Not Available";
+    const skills = profile.skills
+        ? profile.skills.split(",").map(skill => skill.trim()).filter(Boolean)
+        : [];
+
+    document.getElementById("skills").innerHTML = skills.length
+        ? skills.map(skill => `<span>${skill}</span>`).join("")
+        : '<span>Not Available</span>';
+
+    /*document.getElementById("services").textContent =   profile.services || "Not updated";*/
+
+    const services = profile.services
+        ? profile.services.split(",").map(service => service.trim()).filter(Boolean)
+        : [];
+
+    document.getElementById("services").innerHTML = services.length
+        ? services.map(service => `<span>${service}</span>`).join("")
+        : '<span>Not Available</span>';
 
     document.getElementById("location").textContent =
         (profile.location || "Not Available") +
