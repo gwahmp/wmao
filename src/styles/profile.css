@@ -1,3 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+
+    #skills span,
+    #services span {
+        @apply inline-block text-center px-3 py-1 border border-wmblue text-gray-800
+    }
+}
+
 #skills,
 #services {
     display: flex;
@@ -5,17 +17,8 @@
     gap: 8px;
 }
 
-#skills span,
-#services span {
-    display: inline-block;
-    padding: 5px 12px;
-    border: 1px solid #0071C1;
-    border-radius: 0;
-    background: transparent;
-}
-
 #recommendedLinks ol {
     padding-left: 0;
     list-style-position: outside;
-    margin-left: 20px;
+    margin-left: 25px;
 }
