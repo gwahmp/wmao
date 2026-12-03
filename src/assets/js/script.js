@@ -106,15 +106,15 @@ document.addEventListener("DOMContentLoaded", function () {
 
   // Define the content to append
   const mainAdContent = `
-  <a href="https://leadsleap.com/?r=selvaklnc"><img src="https://leadsleap.com/images/b728.90.hd.gif" width="100%"/></a>
+  <a href="https://leadsleap.com/?r=selvaklnc"><img alt="All-in-one marketing platform | LeadsLeap" src="https://leadsleap.com/images/b728.90.hd.gif" width="100%"/></a>
 
-  <a href="/web-development-services"><img src="/assets/images/web-development-services.webp" width="100%" class="mt-10"/></a>
+  <a href="/web-development-services"><img alt="Web Development Services" src="/assets/images/web-development-services.webp" width="100%" class="mt-10"/></a>
   
   `;
   const sidebarAdContent = `
-  <a href="https://leadsleap.com/?r=selvaklnc"><img src="https://leadsleap.com/images/b300.250.hd.gif" width="100%"/></a>
+  <a href="https://leadsleap.com/?r=selvaklnc"><img alt="All-in-one marketing platform | LeadsLeap" src="https://leadsleap.com/images/b300.250.hd.gif" width="100%"/></a>
 
-  <a href="/web-development-services"><img src="/assets/images/build-website-grow-business-cta.webp" width="100%" class="my-5 bg-gray-100 border border-gray-200"/></a>
+  <a href="/web-development-services"><img alt="Build Website, Grow Business" src="/assets/images/build-website-grow-business-cta.webp" width="100%" class="my-5 bg-gray-100 border border-gray-200"/></a>
   `;
 
   // Define a handler function
