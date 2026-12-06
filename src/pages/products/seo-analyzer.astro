@@ -1,0 +1,531 @@
+---
+import LandingLayout from "../../layouts/LandingLayout.astro";
+const version = Date.now();
+import Code from '../../components/CodeBlock.astro';
+
+const frontmatter = {
+  title: "SEO Analyzer - Free SEO Audit Tool & Browser Extension | Wikimint",
+  description: "Check website SEO scores for free with Wikimint SEO Analyzer. Analyze page titles, meta tags, headings, links, and key technical SEO details in seconds.",
+  image: "/assets/images/others/free-seo-analyzer-tool.webp",
+  tags: ["about", "business", "finance"],
+  author: "Wikimint Team",
+  disableAds: true,
+};
+
+---
+
+<LandingLayout frontmatter={frontmatter}>
+
+
+
+  <section class="col-2 pb-10">
+      <div class="col">
+
+        <nav class="breadcrumbs border-b border-gray-400 pb-4 mb-5"
+        itemscope itemtype="https://schema.org/BreadcrumbList">
+   
+     <!-- Home -->
+     <span itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+       <a href="https://wikimint.com" itemprop="item">
+         <span itemprop="name" class="text-wmblue">Home</span>
+       </a>
+       <meta itemprop="position" content="1" />
+     </span>
+   
+     <span> » </span>
+   
+     <!-- Products -->
+     <span itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+       <a href="https://wikimint.com/products" itemprop="item">
+         <span itemprop="name" class="text-wmblue">Products</span>
+       </a>
+       <meta itemprop="position" content="2" />
+     </span>
+   
+     <span> » </span>
+   
+ <!-- Current Page -->
+ <span itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+  <meta itemprop="item" content="https://wikimint.com/products/seo-analyzer" />
+  <span itemprop="name">SEO Analyzer</span>
+  <meta itemprop="position" content="3" />
+</span>
+   
+   </nav>
+
+        <h1>
+          Free SEO Analyzer Tool for Website Analysis
+        </h1>
+        <p>
+          Improve your website's search engine performance with the free Wikimint SEO Analyzer.
+Check important on-page SEO elements directly from your browser. Examine page titles, meta descriptions, heading structures, and internal and external links. 
+        </p>
+
+             <a target="_blank"  rel="noopener noreferrer"
+             href="https://chromewebstore.google.com/detail/seo-analyzer/hemdnellijapgknfcmjeabefoeedpiob" 
+             class="btn"
+             >Install Extension</a>
+           
+      </div>
+      <div class="col">
+        <img  loading="lazy" src="/assets/images/others/free-seo-analyzer-tool.webp" alt="Free SEO Analyzer tool showing website SEO score and analysis" title="Free SEO Analyzer Tool by Wikimint" class="w-full"/>
+      </div>
+  </section>
+
+  
+  <section itemscope itemtype="https://schema.org/SoftwareApplication">
+    <div class="grid md:grid-cols-[3fr_2fr] gap-10 text-left">
+      
+      <!-- LEFT: Screenshots -->
+      <div class="col">
+        <div class="sticky top-20">
+          <div class="slider bg-gray-50">
+            <div class="slides">
+              <img loading="lazy" alt="SE Analyzer extension home tan with important SEO metrics" src="/assets/images/others/seo-analyzer-info-main-page.webp"/>
+              <img loading="lazy" alt="List of headings arranged in the order the webpage actually has them" src="/assets/images/others/seo-analyzer-headings-tab.webp"/>
+              <img loading="lazy" alt="Server and response header details" src="/assets/images/others/seo-analyzer-server-header-details-tab.webp"/>
+                        </div>
+        
+            <button class="prev">‹</button>
+            <button class="next">›</button>
+          </div>
+        </div>
+      </div>
+  
+      <!-- RIGHT: Product Info -->
+      <div class="col">
+        <div class="w-full border border-gray-300 overflow-hidden px-8 bg-gray-50">
+  
+          <div>
+            <h2 class="text-md font-semibold text-gray-900" itemprop="name">SEO Analyzer</h2>
+            <p>SEO Analyzer Browser Extension – Free Website SEO Checker</p>
+          </div>
+  
+          <!-- Rating -->
+          <div
+            itemprop="aggregateRating"
+            itemscope
+            itemtype="https://schema.org/AggregateRating"
+            class="star-container"
+            aria-label="Rating: 4.6 out of 5 stars based on 160 reviews"
+          >
+            <span class="star full">★</span>
+            <span class="star full">★</span>
+            <span class="star full">★</span>
+            <span class="star full">★</span>
+            <span class="star partial">★</span>
+  
+            <span itemprop="ratingValue" class="rating-number">4.6 (160 reviews)</span>
+            <meta itemprop="reviewCount" content="160">
+          </div>
+  
+          <!-- Version -->
+          <p>Version <span itemprop="softwareVersion">2.0.0</span></p>
+  
+          <!-- Description -->
+          <p itemprop="description">
+            Looking for a free SEO Analyzer to check your website's SEO? Wikimint SEO Analyzer is a browser extension designed for website owners, developers, and digital marketers. 
+          </p>
+  
+          <!-- SEO Meta Links -->
+     {/*
+          <meta itemprop="releaseNotes" content="https://github.com/wikimint/wm-captcha/releases">
+          <meta itemprop="discussionUrl" content="https://github.com/wikimint/wm-captcha/discussions">
+  */}
+          <meta itemprop="screenshot" content="https://wikimint.com/assets/images/others/seo-analyzer-info-main-page.webp">
+          <meta itemprop="screenshot" content="https://wikimint.com/assets/images/others/seo-analyzer-headings-tab.webp">
+          <meta itemprop="screenshot" content="https://wikimint.com/assets/images/others/seo-analyzer-server-header-details-tab.webp">
+  
+<meta itemprop="applicationCategory" content="DeveloperApplication">
+<meta itemprop="operatingSystem" content="Windows, macOS, Linux">
+  
+          <!-- Pricing -->
+          <div class="mt-5" itemprop="offers" itemscope itemtype="https://schema.org/AggregateOffer">
+            <meta itemprop="offerCount" content="1">
+            <meta itemprop="priceCurrency" content="USD">
+            <p class="font-medium">Starting from: <span itemprop="lowPrice">$0</span></p>
+  
+            <div class="mt-2">
+              <p itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+                <b>Free:</b> 100% Free, Always! Wikimint SEO Analyzer is completely free to use. Check website SEO information whenever you need, with no subscription fees or paid plans.
+                <meta itemprop="name" content="Free SEO Analyzer">
+                <meta itemprop="price" content="0">
+                <link itemprop="availability" href="https://schema.org/InStock">
+              </p>
+            </div>
+          </div>
+  
+          <!-- Features -->
+          <div class="mt-5" itemprop="featureList">
+            <h3 class="mb-2">Key Features</h3>
+            <ul class="list-disc pl-5 space-y-1">
+              <li><strong>Page Title and Meta Description</strong>: Check page titles and meta descriptions for important on-page SEO information.</li>
+              <li><strong>Heading Structure Analysis</strong>: Review H1, H2, H3, H4, H5, and H6 headings on any webpage.</li>
+              <li><strong>Internal and External Links</strong>: View and count internal and external links found on a webpage.</li>
+              <li><strong>HTTP Response Headers</strong>: Inspect HTTP response headers to understand server responses.</li>
+              <li><strong>Server Information</strong>: View available server details associated with the website.</li>
+              <li><strong>Fast and Lightweight</strong>: Run website SEO checks through a simple browser interface without additional software.</li>
+            </ul>
+          </div>
+  
+          <!-- Developer -->
+          <div itemprop="author" itemscope itemtype="https://schema.org/Organization">
+            <b>Developed by</b>: 
+            <a href="https://github.com/wikimint" class="text-indigo-600 hover:underline" itemprop="url">
+              <span itemprop="name">Wikimint</span>
+            </a>
+            <link itemprop="sameAs" href="https://wikimint.com" />
+            <meta itemprop="license" content="https://github.com/wikimint/.github/blob/main/LICENSE.md">
+          </div>
+  
+          <p><b>Library Size</b>: <span itemprop="fileSize">101KB</span></p>
+  
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <section id="docs" class="hr pt-0 bg-white">
+    <h2>
+      How to Use the SEO Analyzer Browser Extension
+    </h2>
+    <div class="">
+      <div class="col-2">
+        <div class="col">
+          <div class="sticky top-20">
+
+            <h3>Documentation Overview</h3>
+
+            <p>
+             Wikimint SEO Analyzer makes it simple to check important SEO elements on any webpage. Follow these steps to get started.
+                        </p>
+                        <p>
+                          <a href="#how-to-use">How to use</a> | 
+                          <a href="#features">Features</a> | 
+                          <a href="#privacy-permissions">Privacy and permissions</a> | 
+                        </p>
+
+             
+          </div>
+        </div>
+      
+      
+        <div class="col">
+          <h3 id="how-to-use">Step-by-Step Usage Guide</h3>
+
+<p>Follow this step-by-step usage guide to install SEO Analyzer into your browser. These instructions will help you analyze and audit your website in terms of both on-page SEO and off-page SEO.</p>
+
+<h4>Step 1: Install the Browser Extension</h4>
+<p>Choose your preferred browser and install Wikimint SEO Analyzer from its official extension store.</p>
+
+<ul>
+  <li><strong>Google Chrome</strong>: Install from the Chrome Web Store.</li>
+  
+  <li><strong>Microsoft Edge</strong>: Get the extension from Microsoft Edge Add-ons.</li>
+  
+  <li><strong>Mozilla Firefox</strong>: Install from Firefox Add-ons.</li>
+</ul>
+
+<h4>Step 2: Open a Website</h4>
+
+<p>After installation, visit the website or webpage you want to check. The extension works directly within your browser, so you don't need to copy page details into another application.</p>
+
+<h4>Step 3: Run the SEO Analysis</h4>
+
+<p>Click the Wikimint SEO Analyzer icon in your browser toolbar to open its interface. The extension reads the available information from the active webpage and displays the supported SEO details.</p>
+
+<h4>Step 4: Review the SEO Information</h4>
+
+<p>Check the displayed information to understand your webpage structure and identify elements that may need attention.</p>
+
+<h3 id="features">SEO Analyzer Features Explained</h3>
+
+<p>Review essential page elements, including title tags, meta descriptions, and H1 to H6 headings. Count internal and external links and inspect HTTP response headers. Get useful website information directly in your browser without visiting another SEO analysis website. View HTTP response headers and server information within seconds. Available for Chrome, Microsoft Edge, and Mozilla Firefox, this extension makes website SEO checks simple and accessible.</p>
+
+<h4>Page Title and Meta Description</h4>
+
+<p>View the webpage title and meta description to check the information provided to search engines and users.</p>
+
+<h4>Heading Structure (H1–H6)</h4>
+
+<p>Examine heading tags from H1 to H6. Check whether your content has a clear heading hierarchy and appropriate section organization.</p>
+
+<h4>Internal and External Links</h4>
+
+<p>View the number of internal and external links on the active webpage. This helps you understand how the page connects to other pages on your website and external websites.</p>
+
+<h4>HTTP Response Headers</h4>
+
+<p>Inspect available HTTP response headers to understand how the web server responds to browser requests.</p>
+
+<h4>Server Information</h4>
+
+<p>View available server-related details associated with the website. This information can be useful for basic technical website inspection.</p>
+
+<h3 id="privacy-permissions">Privacy and Permissions</h3>
+
+<p>Wikimint SEO Analyzer is designed to provide website information through your browser. Review the permissions requested by the extension in your browser's extension store before installation.</p>
+
+<p>The extension's access to webpage information is governed by its declared permissions and privacy policy.</p>
+
+<p>For questions or technical support, visit the Wikimint contact page.</p>
+
+      </div>  
+
+
+    </div>
+  </section>
+  
+
+
+
+  <section id="faq" class="hr pt-0 pb-20 bg-white">
+    <h2>
+      Frequently Asked Questions
+    </h2>
+    <div class="">
+      <div class="grid md:grid-cols-[2fr_4fr] gap-20 text-left">
+        <div>
+          <div class="sticky top-20">
+            <img  loading="lazy" src="/assets/images/others/start-affordable-wed-design-services.webp" alt="Professional website design service offering fast, clean, SEO-friendly layouts with free consultation and personalized quote to build your ideal website" width="150" height="150" class="mb-0 " />
+
+            <h3>
+             SEO Analyzer FAQs  </h3>
+            <p>
+              Find answers to common questions about Wikimint SEO Analyzer. Learn about its features, browser compatibility, and how to use the extension. Get clear information to make your website SEO checks easier. </p>
+              <a
+              href="#docs" 
+              class="btn"
+              >View Setup Guide</a>
+          </div>
+        </div>
+        <div>
+
+
+          
+
+
+          <div class="acc space-y-4">
+
+            <div class="space-y-4" itemscope itemtype="https://schema.org/FAQPage">
+            <div class="acc-item">
+              <input type="radio" name="acc" id="q1" checked>
+              <div itemprop="mainEntity" itemscope itemtype="https://schema.org/Question">
+                <label for="q1" class="acc-title">
+                  <h3 itemprop="name" class="text-lg">What is Wikimint SEO Analyzer?</h3>
+                </label>
+                  <div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer" class="acc-content">
+                    <p  itemprop="text">
+Wikimint SEO Analyzer is a free browser extension that helps website owners, bloggers, web developers, and digital marketers inspect important on-page SEO elements. It displays webpage titles, meta descriptions, H1 to H6 headings, internal and external link counts, HTTP response headers, and available server information directly in your browser.
+                                        </p>
+                  </div>
+              </div>
+            </div>
+          
+            <div class="acc-item">
+              <input type="radio" name="acc" id="q2">
+              <div itemprop="mainEntity" itemscope itemtype="https://schema.org/Question">
+                <label for="q2" class="acc-title">
+                  <h3 itemprop="name" class="text-lg">Is Wikimint SEO Analyzer completely free to use?</h3>
+                </label>
+                  <div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer" class="acc-content">
+                    <p itemprop="text">
+                      Yes, Wikimint SEO Analyzer is a 100% free SEO browser extension. You can install and use it without purchasing a subscription or paying monthly fees. It provides convenient access to essential website SEO information, making it a useful option for bloggers, website administrators, developers, and anyone interested in checking webpage SEO elements.
+                                        </p>
+                  </div>
+              </div>
+            </div>
+
+            <div class="acc-item">
+              <input type="radio" name="acc" id="q3">
+              <div itemprop="mainEntity" itemscope itemtype="https://schema.org/Question">
+                <label for="q3" class="acc-title">
+                  <h3 itemprop="name" class="text-lg">Which browsers support Wikimint SEO Analyzer?</h3>
+                </label>
+                  <div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer" class="acc-content">
+                    <p itemprop="text">
+                      Wikimint SEO Analyzer is available for Google Chrome, Microsoft Edge, and Mozilla Firefox. You can install the extension from the respective official browser extension store. Once installed, open a webpage and access the SEO Analyzer through your browser toolbar to inspect its supported SEO information without switching to a separate website.
+                    </p>
+                  </div>
+              </div>
+            </div>
+
+            <div class="acc-item">
+              <input type="radio" name="acc" id="q4">
+              <div itemprop="mainEntity" itemscope itemtype="https://schema.org/Question">
+                <label for="q4" class="acc-title">
+                  <h3 itemprop="name" class="text-lg">How do I check website SEO using the browser extension?</h3>
+                </label>
+                  <div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer" class="acc-content">
+                    <p itemprop="text">
+                      First, install the Wikimint SEO Analyzer extension from your browser's official extension store. Next, visit the website or webpage you want to inspect. Click the SEO Analyzer icon in your browser toolbar to open the extension interface. You can then review the available page title, meta description, heading tags, internal links, external links, HTTP response headers, and server details.
+                    </p>
+                  </div>
+              </div>
+            </div>
+
+            <div class="acc-item">
+              <input type="radio" name="acc" id="q5">
+              <div itemprop="mainEntity" itemscope itemtype="https://schema.org/Question">
+                <label for="q5" class="acc-title">
+                  <h3 itemprop="name" class="text-lg">What SEO factors can I check with Wikimint SEO Analyzer?</h3>
+                </label>
+                  <div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer" class="acc-content">
+                    <p itemprop="text">
+                      Wikimint SEO Analyzer lets you inspect several important on-page and technical website elements. These include HTML page titles, meta descriptions, heading tags ranging from H1 to H6, internal and external links, HTTP response headers, and available server information. These details help you review webpage structure and identify elements that may require attention during an SEO audit.
+                    </p>
+                  </div>
+              </div>
+            </div>
+
+            <div class="acc-item">
+              <input type="radio" name="acc" id="q6">
+              <div itemprop="mainEntity" itemscope itemtype="https://schema.org/Question">
+                <label for="q6" class="acc-title">
+                  <h3 itemprop="name" class="text-lg">Can I check H1, H2, H3, H4, H5, and H6 heading tags?</h3>
+                </label>
+                  <div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer" class="acc-content">
+                    <p itemprop="text">
+                      Yes, Wikimint SEO Analyzer allows you to inspect heading elements from H1 through H6 on a webpage. You can review the heading hierarchy and understand how different content sections are organized. This information is useful when checking content structure, identifying missing headings, and reviewing the use of heading tags during an on-page SEO audit.
+                    </p>
+                  </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="acc-item">
+            <input type="radio" name="acc" id="q7">
+            <label for="q7" class="acc-title">
+              <h3 class="text-lg">Can I count internal and external links using this SEO tool?</h3>
+            </label>
+              <div class="acc-content">
+                <p>
+                  Yes, the Wikimint SEO Analyzer browser extension displays internal and external link counts for the webpage being inspected. Internal links connect pages within the same website, while external links point to other websites. Reviewing these link counts can help website owners understand page connectivity and assess their existing linking structure.              </p>
+              </div>
+          </div>
+
+          <div class="acc-item">
+            <input type="radio" name="acc" id="q8">
+            <label for="q8" class="acc-title">
+              <h3 class="text-lg">Can I view HTTP response headers using Wikimint SEO Analyzer?</h3>
+            </label>
+              <div class="acc-content">
+                <p>
+                  Yes, you can inspect the available HTTP response headers through the Wikimint SEO Analyzer extension. HTTP headers contain useful technical information about server responses and webpage requests. Developers and website administrators can refer to these details when examining server behavior, response information, and certain technical aspects of website performance.         </p>
+              </div>
+          </div>
+
+          <div class="acc-item">
+            <input type="radio" name="acc" id="q9">
+            <label for="q9" class="acc-title">
+              <h3 class="text-lg">Is Wikimint SEO Analyzer suitable for beginners?</h3>
+            </label>
+              <div class="acc-content">
+                <p>
+                 Yes, Wikimint SEO Analyzer is suitable for beginners as well as experienced website owners, bloggers, and SEO professionals. Its browser-based interface provides access to important webpage information without requiring advanced technical knowledge. Beginners can use it to learn about title tags, meta descriptions, heading structures, link counts, and other basic SEO elements.        </p>
+              </div>
+          </div>
+
+          <div class="acc-item">
+            <input type="radio" name="acc" id="q10">
+            <label for="q10" class="acc-title">
+              <h3 class="text-lg">Does Wikimint SEO Analyzer automatically fix website SEO problems?</h3>
+            </label>
+              <div class="acc-content">
+                <p>
+                  
+No, Wikimint SEO Analyzer is designed to inspect and display available webpage information rather than automatically modify website content or settings. You can use the displayed information to identify elements that may need attention. Any changes to page titles, meta descriptions, headings, links, or server configuration must be made separately through your website or hosting platform.      </p>
+              </div>
+          </div>
+
+  
+          
+<div class="acc-item">
+            <input type="radio" name="acc" id="q11">
+            <label for="q11" class="acc-title">
+              <h3 class="text-lg">Do I need to register or create an account to use Wikimint SEO Analyzer?</h3>
+            </label>
+              <div class="acc-content">
+                <p>Wikimint SEO Analyzer is a browser extension designed for convenient access to webpage SEO information. You can install it through your preferred browser's extension store and use its supported features directly from the browser. No separate SEO analysis website needs to be opened for each webpage inspection. Check the current extension listing for its account and permission requirements.</p>
+              </div>
+          </div>
+
+
+          
+<div class="acc-item">
+            <input type="radio" name="acc" id="q12">
+            <label for="q12" class="acc-title">
+              <h3 class="text-lg">Can web developers and digital marketers use this SEO Analyzer?</h3>
+            </label>
+              <div class="acc-content">
+                <p>Yes, Wikimint SEO Analyzer can be useful for web developers, digital marketers, bloggers, SEO specialists, and website administrators. Developers can inspect heading elements, links, HTTP response headers, and server details, while SEO professionals can review page titles and meta descriptions during on-page checks. It provides a convenient way to access these details while browsing websites.</p>
+              </div>
+          </div>
+          
+                    
+<div class="acc-item">
+            <input type="radio" name="acc" id="q13">
+            <label for="q13" class="acc-title">
+              <h3 class="text-lg">Does Wikimint SEO Analyzer work on mobile devices?</h3>
+            </label>
+              <div class="acc-content">
+                <p>Wikimint SEO Analyzer is distributed as a browser extension for supported desktop browsers, including Google Chrome, Microsoft Edge, and Mozilla Firefox. Extension support on mobile devices depends on the browser and its extension capabilities. For the intended extension experience, use a supported desktop browser and install the extension from its official store.</p>
+              </div>
+          </div>
+
+                    
+<div class="acc-item">
+            <input type="radio" name="acc" id="q14">
+            <label for="q14" class="acc-title">
+              <h3 class="text-lg">Why should I use a browser extension for website SEO analysis?</h3>
+            </label>
+              <div class="acc-content">
+                <p>A browser extension makes basic website SEO inspection convenient because you can check webpage information while visiting a website. Instead of copying URLs into separate SEO websites, you can access page titles, meta descriptions, heading tags, link counts, HTTP response headers, and server details directly through Wikimint SEO Analyzer. This is useful for quick checks during everyday website management.</p>
+              </div>
+          </div>
+
+
+          </div>
+
+        </div>
+      </div>  
+
+
+    </div>
+  </section>
+  
+
+{/*
+  
+  <section
+  id="cta"
+  itemscope
+  itemtype="https://schema.org/ContactAction">
+  <div itemprop="potentialAction" itemscope itemtype="https://schema.org/ContactAction">
+    <meta itemprop="actionStatus" content="https://schema.org/PotentialActionStatus" />
+
+    <h2 itemprop="name">
+      Secure Your Website Before Attackers Test It
+    </h2>
+
+    <p itemprop="description" class="pb-5">
+      Cyber threats do not wait. A proactive <a href="/website-security-protection-guide">website security assessment</a> helps reduce risk exposure and strengthens your digital presence. Flat Fee. Clear Reporting. Actionable Results.
+    </p>
+
+    <div itemprop="target" itemscope itemtype="https://schema.org/EntryPoint">
+      <meta itemprop="urlTemplate" content="https://wa.me/919342026754?text=Web%20Security%20Audit%20Reg." />
+      <meta itemprop="actionPlatform" content="http://schema.org/DesktopWebPlatform" />
+      <meta itemprop="actionPlatform" content="http://schema.org/MobileWebPlatform" />
+      
+      <a 
+        href="https://wa.me/919342026754?text=Web%20Security%20Audit%20Reg." 
+        class="btn">
+        Check My Website Security
+      </a>
+    </div>
+  </div>
+
+</section>
+*/}
+</LandingLayout>
