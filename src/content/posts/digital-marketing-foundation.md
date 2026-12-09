@@ -315,7 +315,7 @@ And that is what separates struggling startups from scalable businesses.
     The following trusted resources provide deeper insights into digital marketing strategy, 
     customer behavior, content marketing, analytics, and performance optimization. These 
     references support the concepts discussed in the Digital Marketing Foundation blueprint 
-    and offer practical data, research, and expert guidance for small businesses and startups.
+    and offer practical data, <a href="/research-report-writing">research</a>, and expert guidance for small businesses and startups.
   </p>
 
   <ul>

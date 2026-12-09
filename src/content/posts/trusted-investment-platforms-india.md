@@ -817,7 +817,7 @@ But there is one lesson worth remembering:
 
 <strong>The safest platform is not necessarily the one with the highest return.</strong>
 
-A trustworthy platform should give you a proper way to invest, hold records and access your money. The investment itself still needs separate research.
+A trustworthy platform should give you a proper way to invest, hold records and access your money. The investment itself still needs separate <a href="/research-report-writing">research</a>.
 
 For beginners, a simple setup is often better than opening accounts everywhere. Start with the investment products that match your goals, use established platforms, check the relevant regulator, understand the risks and keep your records organized.
 

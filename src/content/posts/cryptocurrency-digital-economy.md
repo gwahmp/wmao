@@ -373,7 +373,7 @@ Here are the most common risks people face when using cryptocurrency:
   Cryptocurrency prices can rise or fall quickly. This can affect short-term value and planning.
 
 - **Poor project research:**  
-  Not all projects are reliable. Skipping research can lead to losses or wasted time.
+  Not all projects are reliable. Skipping <a href="/research-report-writing">research</a> can lead to losses or wasted time.
 
 #### How People Stay Safe
 

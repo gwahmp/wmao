@@ -162,7 +162,7 @@ faq:
 <p>Its Chennai offices at Ascendas IT Park and DLF Cyber City serve as centers of excellence for cloud transformation, cybersecurity, and next-gen IT strategy, making LTI a trusted technology partner for enterprises worldwide.</p>
   
   <h3>Capgemini</h3>
-  <p><span data-link="https://www.capgemini.com/">Capgemini</span>, a global IT leader from France, operates one of its key delivery centers in Chennai, offering cutting-edge cloud computing, AI, and cybersecurity services. With a strong focus on digital transformation and data analytics, Capgemini partners with top-tier clients in banking, telecom, and automotive sectors. Its Chennai offices in Navalur and Siruseri serve as major hubs for innovation, research, and IT consulting.</p>
+  <p><span data-link="https://www.capgemini.com/">Capgemini</span>, a global IT leader from France, operates one of its key delivery centers in Chennai, offering cutting-edge cloud computing, AI, and cybersecurity services. With a strong focus on digital transformation and data analytics, Capgemini partners with top-tier clients in banking, telecom, and automotive sectors. Its Chennai offices in Navalur and Siruseri serve as major hubs for innovation, <a href="/research-report-writing">research</a>, and IT consulting.</p>
   
   
   <h3>Kissflow</h3>

@@ -131,7 +131,7 @@ Making Money in the Stock Market
 
 ### Stock Investment
 
-Investing in stocks involves purchasing shares of a company with the expectation that their value will increase over time. It's a long-term strategy that requires thorough research.
+Investing in stocks involves purchasing shares of a company with the expectation that their value will increase over time. It's a long-term strategy that requires <a href="/research-report-writing">thorough research</a>.
 
 ### Trading in the Stock Market
 

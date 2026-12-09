@@ -102,7 +102,7 @@ Investing in dividend stocks provides regular income through payouts while also 
 
 **Example**: Blue-chip stocks like Coca-Cola or Johnson & Johnson have paid steady dividends for decades. In India, HCL Technologies, ITC, Power Grid Corporation, TCS, etc. have paid a [good dividend yield](/dividend-stock-market-investment-wealth-strategy) to their share holders.
 
-**Caution**: Stock market investments carry risk. Do your research or speak to a financial advisor before jumping in.
+**Caution**: Stock market investments carry risk. <a href="/research-report-writing">Do your research</a> or speak to a financial advisor before jumping in.
 
 ### Buy or Rent Out Real Estate
 

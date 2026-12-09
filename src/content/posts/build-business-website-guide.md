@@ -95,7 +95,7 @@ Ask:
 - Who will visit the website?
 - What problems do they want solved?
 - Are they comparing competitors?
-- Are they ready to buy or researching?
+- Are they ready to buy or <a href="/research-report-writing">researching</a>?
 
 A plumbing service website visitor wants quick contact options. Meanwhile, a SaaS buyer may read several pages before making a decision.
 

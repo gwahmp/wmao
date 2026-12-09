@@ -16,7 +16,7 @@ faq:
 
   - q: "What is the first step to expanding my business internationally?"
     a: |
-      <p>The first step is conducting thorough market research to identify demand, understand customer preferences, and analyze competition in the target country. Without proper research, businesses risk failure due to market misalignment.</p>
+      <p>The first step is conducting thorough market research to identify demand, understand customer preferences, and analyze competition in the target country. Without <a href="/research-report-writing">proper research</a>, businesses risk failure due to market misalignment.</p>
 
   - q: "How do I choose the right country for expansion?"
     a: |

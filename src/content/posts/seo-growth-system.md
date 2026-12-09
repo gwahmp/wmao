@@ -1470,7 +1470,7 @@ A few strong links can outperform hundreds of weak ones.
 
 #### Create Useful Resources
 
-<a href="/toolbox">Useful tools</a>, guides, and original research naturally attract links.
+<a href="/toolbox">Useful tools</a>, guides, and <a href="/research-report-writing">original research</a> naturally attract links.
 
 #### Guest Posting
 

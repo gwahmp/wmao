@@ -230,7 +230,7 @@ faq:
     <li>Crypto Twitter accounts</li>
   </ul>
   
-  <p>Always do your own research before investing.</p>
+  <p>Always <a href="/research-report-writing">do your own research</a> before investing.</p>
 </div>
 
 

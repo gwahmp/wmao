@@ -87,7 +87,7 @@ Many great investors believed in simple mental habits, and the classic <a href="
   
   - Achieved an average annual return of about 29%
   - Known for “<strong>growth at reasonable price</strong>”
-  - Loved researching companies directly
+  - Loved <a href="/research-report-writing">researching</a> companies directly
   - Encouraged investors to stay curious about small details
   
   Lynch often encouraged people to track their own progress, and learning <a href="/calculate-net-worth-guide">how to calculate net worth</a> gives any new investor a clear view of where they stand today.

@@ -679,7 +679,7 @@ Turnaround stocks
 Turnaround-to-growth stocks
 Some value stocks
 
-These need careful research because a recovery can fail.
+These need <a href="/research-report-writing">careful research</a> because a recovery can fail.
 
 ### If you accept high risk for high possible returns
 

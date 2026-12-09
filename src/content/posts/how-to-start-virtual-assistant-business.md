@@ -85,7 +85,7 @@ The below mentioned list of tasks shows the major roles and responsibilities of 
 *   Setting up and managing websites or blogs.
 *   Basic graphic design for social media and marketing materials.
 *   Managing online tools and software.
-*   Conducting online research and gathering information.
+*   Conducting online <a href="/research-report-writing">research and gathering information</a>.
 
 ### Project Management
 

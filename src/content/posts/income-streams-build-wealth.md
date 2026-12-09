@@ -21,7 +21,7 @@ faq:
    a: Yes, one person can have all seven income streams, but there is no need to build them all at once. A person can start with earned income, then gradually add investments, business income, rental income, or royalty income as their finances allow.
 
  - q: Which income streams are considered passive income?
-   a: Interest, dividends, rental income, and some royalty income are often called passive income, but the term can be misleading. These sources may still require capital, management, research, maintenance, or regular attention to keep producing money.
+   a: Interest, dividends, rental income, and some royalty income are often called passive income, but the term can be misleading. These sources may still require capital, management, <a href="/research-report-writing">research</a>, maintenance, or regular attention to keep producing money.
 
  - q: Is dividend income guaranteed every year?
    a: No, dividend income is not guaranteed. Companies can increase, reduce, or completely stop dividends depending on their profits, cash flow, business plans, and financial condition. Investors should not choose a stock only because it offers a high dividend.

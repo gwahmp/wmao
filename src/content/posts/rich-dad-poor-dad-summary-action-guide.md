@@ -475,7 +475,7 @@ Here's how you can start **minding your own business** - even while keeping your
 
 #### Identify Your Free Time:
 
-Use evenings or weekends to research or build your side hustle. No need for full-time hours - **consistency beats intensity**.
+Use evenings or weekends to <a href="/research-report-writing">research</a> or build your side hustle. No need for full-time hours - **consistency beats intensity**.
 
 #### Choose an Asset-Building Project:
 

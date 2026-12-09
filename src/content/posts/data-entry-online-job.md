@@ -159,7 +159,7 @@ A platform offering various online tasks, including data entry, transcription, a
 
 ### SproutGigs
 
-SproutGigs is a growing freelance platform where you can find data entry jobs alongside other online gigs. It offers an easy-to-use interface and a wide range of tasks that include data processing, entry, and research. By setting up a profile, you can apply for available jobs or offer your data entry services to potential clients. The platform also allows freelancers to build their portfolios and receive ratings based on their work, making it easier to attract future clients.
+SproutGigs is a growing freelance platform where you can find data entry jobs alongside other online gigs. It offers an easy-to-use interface and a wide range of tasks that include data processing, entry, and <a href="/research-report-writing">research</a>. By setting up a profile, you can apply for available jobs or offer your data entry services to potential clients. The platform also allows freelancers to build their portfolios and receive ratings based on their work, making it easier to attract future clients.
 
 By joining these platforms, you'll be able to connect with businesses or individuals who need data entry services. Whether you're just starting or already have experience, these sites can help you find clients and grow your online data entry business.
 

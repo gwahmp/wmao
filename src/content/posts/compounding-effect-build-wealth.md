@@ -121,7 +121,7 @@ Some crypto platforms also offer staking rewards. When rewards are added back to
 
 Crypto carries risk. Compounding does not remove risk. It works best when paired with:
 
-- Proper research
+- <a href="/research-report-writing">Proper research</a>
 - Risk control
 - Long-term thinking
 
