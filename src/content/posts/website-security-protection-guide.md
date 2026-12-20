@@ -47,7 +47,7 @@ A business website works day and night. It brings customers, builds trust, and o
 
 That assumption has cost thousands of small businesses their online presence.
 
-In 2023, several small online stores lost customer data after attackers injected malware through outdated plugins. Many owners realized the issue only after Google displayed security warnings on their <a href="/build-business-website-guide">websites</a>. Traffic dropped instantly. Sales stopped within hours.
+In 2023, several small online stores lost customer data after attackers injected malware through outdated plugins. Many owners realized the issue only after Google displayed security warnings on their <a href="/blog/build-business-website-guide">websites</a>. Traffic dropped instantly. Sales stopped within hours.
 
 Website attacks rarely start with dramatic scenes. Most begin quietly — a weak password, missing updates, or poor backups.
 
@@ -96,7 +96,7 @@ Customers now look for signs like:
 - No browser warnings
 - Fast and stable performance
 
-A secure website directly affects <a href="/conversion-rate-optimization">conversions</a> and reputation.
+A secure website directly affects <a href="/blog/conversion-rate-optimization">conversions</a> and reputation.
 
 ## Understanding Common Website Security Risks
 
@@ -445,7 +445,7 @@ Security hardening means strengthening every possible entry point and reducing t
 
 ### Example: How Wordpress Hardening Protects Website Attack
 
-A <a href="/choose-best-digital-marketing-agency">digital marketing agency</a> in Los Angeles noticed repeated login attempts targeting their WordPress admin. By applying security hardening measures—changing admin usernames, enabling MFA, and limiting login attempts—they stopped all brute-force attacks. Their website remained online and customers were unaffected.
+A <a href="/blog/choose-best-digital-marketing-agency">digital marketing agency</a> in Los Angeles noticed repeated login attempts targeting their WordPress admin. By applying security hardening measures—changing admin usernames, enabling MFA, and limiting login attempts—they stopped all brute-force attacks. Their website remained online and customers were unaffected.
 
 ### Benefits of WordPress Hardening
 
@@ -654,7 +654,7 @@ Early detection significantly reduces cleanup time and prevents long-term SEO da
 
 ## Recovering a Hacked Website: Step-by-Step Guide
 
-Even with strong security, websites can get compromised. Recovering quickly and correctly is vital to protect your <a href="/reputation-management-strategies">business reputation</a>, customer trust, and search engine rankings.
+Even with strong security, websites can get compromised. Recovering quickly and correctly is vital to protect your <a href="/blog/reputation-management-strategies">business reputation</a>, customer trust, and search engine rankings.
 
 Think of recovery as a controlled repair after an unexpected storm.
 
@@ -664,7 +664,7 @@ Think of recovery as a controlled repair after an unexpected storm.
 - Prevent visitors from encountering malicious content
 - Avoid spreading malware to customers
 
-This step protects both your audience and <a href="/brand-positioning-strategy">your brand</a>.
+This step protects both your audience and <a href="/blog/brand-positioning-strategy">your brand</a>.
 
 ### Step 2: Assess the Damage
 

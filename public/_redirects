@@ -10,19 +10,132 @@
 /r  /recommended 301
 /ias   /insider-advertising-strategies 301
 /da   /digital-assets 301
-/advertising-bars /leadsleap-advertising-bars
-/cookie-tracking-generator    /leadsleap-cookie-tracking-generator
-/digital-marketing-practical-guide    /leadsleap-digital-marketing-practical-guide
-/marketing-platform-all-in-one   /leadsleap-marketing-platform-all-in-one
-/social-reviews  /leadsleap-social-reviews
-/link-tracker-traffic-analysis   /leadsleap-link-tracker-traffic-analysis
-/traffic-link-management /leadsleap-traffic-link-management
-/form-popup-tools    /leadsleap-form-popup-tools
-/leads-list-manager  /leadsleap-leads-list-manager
-/email-automation-series /leadsleap-email-automation-series
-/email-broadcasting-tips /leadsleap-email-broadcasting-tips
-/landing-page-manager    /leadsleap-landing-page-manager
-/sales-funnel-manager    /leadsleap-sales-funnel-manager
-/image-pdf-hosting   /leadsleap-image-pdf-hosting
-/money-income-stream /leadsleap-money-income-stream
-/learn-marketing-insights    /leadsleap-learn-marketing-insights
+/advertising-bars /leadsleap-advertising-bars 301
+/cookie-tracking-generator    /leadsleap-cookie-tracking-generator 301
+/digital-marketing-practical-guide    /leadsleap-digital-marketing-practical-guide 301
+/marketing-platform-all-in-one   /leadsleap-marketing-platform-all-in-one 301
+/social-reviews  /leadsleap-social-reviews 301
+/link-tracker-traffic-analysis   /leadsleap-link-tracker-traffic-analysis 301
+/traffic-link-management /leadsleap-traffic-link-management 301
+/form-popup-tools    /leadsleap-form-popup-tools 301
+/leads-list-manager  /leadsleap-leads-list-manager 301
+/email-automation-series /leadsleap-email-automation-series 301
+/email-broadcasting-tips /leadsleap-email-broadcasting-tips 301
+/landing-page-manager    /leadsleap-landing-page-manager 301
+/sales-funnel-manager    /leadsleap-sales-funnel-manager 301
+/image-pdf-hosting   /leadsleap-image-pdf-hosting 301
+/money-income-stream /leadsleap-money-income-stream 301
+/learn-marketing-insights    /leadsleap-learn-marketing-insights 301
+
+# Old blog posts → New blog URLs
+/5-rules-to-grow-your-business-big    /blog/5-rules-to-grow-your-business-big    301
+/affiliate-marketing-business-easy-steps    /blog/affiliate-marketing-business-easy-steps    301
+/ai-content-personalization-customer    /blog/ai-content-personalization-customer    301
+/analytics-performance-tracking    /blog/analytics-performance-tracking    301
+/automate-business-processes-guide    /blog/automate-business-processes-guide    301
+/automation-in-hospitality-industry    /blog/automation-in-hospitality-industry    301
+/best-crypto-investments    /blog/best-crypto-investments    301
+/best-online-business-ideas    /blog/best-online-business-ideas    301
+/blockchain-technology-beginners-guide    /blog/blockchain-technology-beginners-guide    301
+/brand-positioning-strategy    /blog/brand-positioning-strategy    301
+/build-business-website-guide    /blog/build-business-website-guide    301
+/build-online-business-assets    /blog/build-online-business-assets    301
+/build-vs-buy-internal-development-third    /blog/build-vs-buy-internal-development-third    301
+/business-relationships-networking    /blog/business-relationships-networking    301
+/calculate-net-worth-guide    /blog/calculate-net-worth-guide    301
+/chatgpt-ai-technology-importance    /blog/chatgpt-ai-technology-importance    301
+/choose-best-digital-marketing-agency    /blog/choose-best-digital-marketing-agency    301
+/compounding-effect-build-wealth    /blog/compounding-effect-build-wealth    301
+/content-marketing-strategy    /blog/content-marketing-strategy    301
+/conversion-rate-optimization    /blog/conversion-rate-optimization    301
+/crypto-wallets-complete-guide    /blog/crypto-wallets-complete-guide    301
+/cryptocurrency-digital-economy    /blog/cryptocurrency-digital-economy    301
+/customer-research-buyer-personas    /blog/customer-research-buyer-personas    301
+/data-entry-online-job    /blog/data-entry-online-job    301
+/decentralization-modern-internet    /blog/decentralization-modern-internet    301
+/different-stock-types    /blog/different-stock-types    301
+/digital-marketing-foundation    /blog/digital-marketing-foundation    301
+/digital-marketing-strategy    /blog/digital-marketing-strategy    301
+/dividend-stock-market-investment-wealth-strategy    /blog/dividend-stock-market-investment-wealth-strategy    301
+/domain-flipping-business-profitable-way    /blog/domain-flipping-business-profitable-way    301
+/earn-crypto-methods    /blog/earn-crypto-methods    301
+/elon-musk    /blog/elon-musk    301
+/email-marketing-strategy    /blog/email-marketing-strategy    301
+/expand-business-globally    /blog/expand-business-globally    301
+/first-100-customers-guide    /blog/first-100-customers-guide    301
+/franchise-vs-startup-better-option    /blog/franchise-vs-startup-better-option    301
+/how-to-safeguard-digital-sanctity    /blog/how-to-safeguard-digital-sanctity    301
+/how-to-start-game-station-step-by-step    /blog/how-to-start-game-station-step-by-step    301
+/how-to-start-virtual-assistant-business    /blog/how-to-start-virtual-assistant-business    301
+/improve-negotiation-skill    /blog/improve-negotiation-skill    301
+/income-streams-build-wealth    /blog/income-streams-build-wealth    301
+/indian-navratna-companies-economic-growth    /blog/indian-navratna-companies-economic-growth    301
+/innovative-approaches-to-achieving    /blog/innovative-approaches-to-achieving    301
+/interesting-facts-about-stock-market    /blog/interesting-facts-about-stock-market    301
+/investment-strategies-future-growth    /blog/investment-strategies-future-growth    301
+/law-attraction-business-life-success    /blog/law-attraction-business-life-success    301
+/lead-generation-strategies    /blog/lead-generation-strategies    301
+/lead-generation-techniques-business    /blog/lead-generation-techniques-business    301
+/leadsleap-advertising-bars    /blog/leadsleap-advertising-bars    301
+/leadsleap-cookie-tracking-generator    /blog/leadsleap-cookie-tracking-generator    301
+/leadsleap-digital-marketing-practical-guide    /blog/leadsleap-digital-marketing-practical-guide    301
+/leadsleap-email-automation-series    /blog/leadsleap-email-automation-series    301
+/leadsleap-email-broadcasting-tips    /blog/leadsleap-email-broadcasting-tips    301
+/leadsleap-form-popup-tools    /blog/leadsleap-form-popup-tools    301
+/leadsleap-image-pdf-hosting    /blog/leadsleap-image-pdf-hosting    301
+/leadsleap-landing-page-manager    /blog/leadsleap-landing-page-manager    301
+/leadsleap-leads-list-manager    /blog/leadsleap-leads-list-manager    301
+/leadsleap-learn-marketing-insights    /blog/leadsleap-learn-marketing-insights    301
+/leadsleap-link-tracker-traffic-analysis    /blog/leadsleap-link-tracker-traffic-analysis    301
+/leadsleap-marketing-platform-all-in-one    /blog/leadsleap-marketing-platform-all-in-one    301
+/leadsleap-money-income-stream    /blog/leadsleap-money-income-stream    301
+/leadsleap-sales-funnel-manager    /blog/leadsleap-sales-funnel-manager    301
+/leadsleap-social-reviews    /blog/leadsleap-social-reviews    301
+/leadsleap-traffic-link-management    /blog/leadsleap-traffic-link-management    301
+/marketing-automation-systems    /blog/marketing-automation-systems    301
+/momentum-investing-strategies-profit    /blog/momentum-investing-strategies-profit    301
+/nifty-50-companies-indian-economy-investment-potential    /blog/nifty-50-companies-indian-economy-investment-potential    301
+/online-business-struggle    /blog/online-business-struggle    301
+/online-magazine-business-digital-publishing    /blog/online-magazine-business-digital-publishing    301
+/organic-vs-paid-marketing    /blog/organic-vs-paid-marketing    301
+/passive-income-ideas    /blog/passive-income-ideas    301
+/patience-investing-wealth-growth    /blog/patience-investing-wealth-growth    301
+/personal-finance-wealth-guide    /blog/personal-finance-wealth-guide    301
+/promote-affiliate-products    /blog/promote-affiliate-products    301
+/psychology-money-summary-financial-lessons    /blog/psychology-money-summary-financial-lessons    301
+/raise-funding-options-business    /blog/raise-funding-options-business    301
+/real-estate-investing-money    /blog/real-estate-investing-money    301
+/reduce-business-expenses    /blog/reduce-business-expenses    301
+/reputation-management-strategies    /blog/reputation-management-strategies    301
+/research-report-writing    /blog/research-report-writing    301
+/rich-dad-poor-dad-summary-action-guide    /blog/rich-dad-poor-dad-summary-action-guide    301
+/sales-funnel-strategy    /blog/sales-funnel-strategy    301
+/sales-secret-confidence-transfer    /blog/sales-secret-confidence-transfer    301
+/seo-growth-system    /blog/seo-growth-system    301
+/social-media-influencer-make-money-online    /blog/social-media-influencer-make-money-online    301
+/start-blogging-make-money    /blog/start-blogging-make-money    301
+/start-dropshipping-business-make-money    /blog/start-dropshipping-business-make-money    301
+/startup-business-guide    /blog/startup-business-guide    301
+/stock-market-basic-understanding    /blog/stock-market-basic-understanding    301
+/tax-saving-legal-guide    /blog/tax-saving-legal-guide    301
+/think-grow-rich-summary    /blog/think-grow-rich-summary    301
+/top-career-tips-business-ideas    /blog/top-career-tips-business-ideas    301
+/top-investors    /blog/top-investors    301
+/top-it-companies-chennai    /blog/top-it-companies-chennai    301
+/trusted-investment-platforms-india    /blog/trusted-investment-platforms-india    301
+/unlocking-power-of-creative-thinking    /blog/unlocking-power-of-creative-thinking    301
+/website-security-protection-guide    /blog/website-security-protection-guide    301
+/what-is-bitcoin-basics-guide    /blog/what-is-bitcoin-basics-guide    301
+
+
+# Old categories → New category URLs
+/blockchain /blog/category/blockchain 301
+/business /blog/category/business 301
+/economy /blog/category/economy 301
+/finance /blog/category/finance 301
+/general /blog/category/general 301
+/internet /blog/category/internet 301
+/marketing /blog/category/marketing 301
+/money /blog/category/money 301
+/skills /blog/category/skills 301
+/technology /blog/category/technology 301

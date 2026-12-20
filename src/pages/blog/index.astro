@@ -1,7 +1,7 @@
 ---
-import BaseLayout from "../layouts/BaseLayout.astro";
+import BaseLayout from "../../layouts/BaseLayout.astro";
 import { getCollection } from "astro:content";
-import Sidebar from "../components/Sidebar.astro";
+import Sidebar from "../../components/Sidebar.astro";
 import { Image } from 'astro:assets';
 
 const version = Date.now();
@@ -74,7 +74,7 @@ const currentUrl = Astro.url.href; // full URL of the current page
       <div class="col-span-12 md:col-span-3 bg-gray-100  border border-gray-300 shadow-sm p-5 hover:shadow-md transition-shadow">
         <h3 class="text-lg font-medium mb-2 pb-3 border-b-2 border-gray-300">Marketing Strategies</h3>
         <p class="text-gray-900">
-          Data driven campaigns, <a href="/brand-positioning-strategy">brand positioning</a>, and conversion focused growth techniques.
+          Data driven campaigns, <a href="/blog/brand-positioning-strategy">brand positioning</a>, and conversion focused growth techniques.
         </p>
       </div>
   
@@ -136,7 +136,7 @@ const currentUrl = Astro.url.href; // full URL of the current page
   
           {/* CONTENT */}
           <div class="col-span-12 md:col-span-8 flex flex-col justify-center">
-            <a href={`/${post.slug}`} itemprop="url" class="hover:text-wmblue">
+            <a href={`/blog/${post.slug}`} itemprop="url" class="hover:text-wmblue">
               <h3 class="text-lg md:text-xl font-semibold mb-1 text-black line-clamp-2" itemprop="headline">
                 {post.data.title}
               </h3>
@@ -194,7 +194,7 @@ const currentUrl = Astro.url.href; // full URL of the current page
 
       <div class="border p-4 shadow-sm hover:shadow-md transition" itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
         <meta itemprop="position" content="1" />
-        <a href="https://wikimint.com/business" itemprop="url" class="text-xl font-semibold text-blue-600 hover:underline">
+        <a href="https://wikimint.com/category/business" itemprop="url" class="text-xl font-semibold text-blue-600 hover:underline">
           <h3 itemprop="name">Business</h3>
           <p class="text-gray-600 mt-2 min-h-[4rem]">Actionable strategies and insights to start, grow, and scale your business successfully.</p>
         </a>
@@ -203,7 +203,7 @@ const currentUrl = Astro.url.href; // full URL of the current page
       
       <div class="border p-4 shadow-sm hover:shadow-md transition" itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
         <meta itemprop="position" content="3" />
-        <a href="https://wikimint.com/economy" itemprop="url" class="text-xl font-semibold text-blue-600 hover:underline">
+        <a href="https://wikimint.com/category/economy" itemprop="url" class="text-xl font-semibold text-blue-600 hover:underline">
           <h3 itemprop="name">Economy</h3>
           <p class="text-gray-600 mt-2 min-h-[4rem]">Understand global and Indian economic trends, policies, and financial markets.</p>
         </a>
@@ -211,7 +211,7 @@ const currentUrl = Astro.url.href; // full URL of the current page
       
       <div class="border p-4 shadow-sm hover:shadow-md transition" itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
         <meta itemprop="position" content="6" />
-        <a href="https://wikimint.com/finance" itemprop="url" class="text-xl font-semibold text-blue-600 hover:underline">
+        <a href="https://wikimint.com/category/finance" itemprop="url" class="text-xl font-semibold text-blue-600 hover:underline">
           <h3 itemprop="name">Finance</h3>
           <p class="text-gray-600 mt-2 min-h-[4rem]">Practical personal finance tips, investment ideas, and money management guides.</p>
         </a>
@@ -219,7 +219,7 @@ const currentUrl = Astro.url.href; // full URL of the current page
       
       <div class="border p-4 shadow-sm hover:shadow-md transition" itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
         <meta itemprop="position" content="7" />
-        <a href="https://wikimint.com/general" itemprop="url" class="text-xl font-semibold text-blue-600 hover:underline">
+        <a href="https://wikimint.com/category/general" itemprop="url" class="text-xl font-semibold text-blue-600 hover:underline">
           <h3 itemprop="name">General</h3>
           <p class="text-gray-600 mt-2 min-h-[4rem]">General lifestyle articles, useful knowledge, and everyday inspiration.</p>
         </a>
@@ -227,7 +227,7 @@ const currentUrl = Astro.url.href; // full URL of the current page
 
       <div class="border p-4 shadow-sm hover:shadow-md transition" itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
         <meta itemprop="position" content="9" />
-        <a href="https://wikimint.com/internet" itemprop="url" class="text-xl font-semibold text-blue-600 hover:underline">
+        <a href="https://wikimint.com/category/internet" itemprop="url" class="text-xl font-semibold text-blue-600 hover:underline">
           <h3 itemprop="name">Internet</h3>
           <p class="text-gray-600 mt-2 min-h-[4rem]">Trends, innovations, and guides about the online world and digital future.</p>
         </a>
@@ -235,7 +235,7 @@ const currentUrl = Astro.url.href; // full URL of the current page
       
       <div class="border p-4 shadow-sm hover:shadow-md transition" itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
         <meta itemprop="position" content="10" />
-        <a href="https://wikimint.com/marketing" itemprop="url" class="text-xl font-semibold text-blue-600 hover:underline">
+        <a href="https://wikimint.com/category/marketing" itemprop="url" class="text-xl font-semibold text-blue-600 hover:underline">
           <h3 itemprop="name">Marketing</h3>
           <p class="text-gray-600 mt-2 min-h-[4rem]">Digital marketing, SEO, and growth strategies for businesses and creators.</p>
         </a>
@@ -243,7 +243,7 @@ const currentUrl = Astro.url.href; // full URL of the current page
       
       <div class="border p-4 shadow-sm hover:shadow-md transition" itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
         <meta itemprop="position" content="11" />
-        <a href="https://wikimint.com/money" itemprop="url" class="text-xl font-semibold text-blue-600 hover:underline">
+        <a href="https://wikimint.com/category/money" itemprop="url" class="text-xl font-semibold text-blue-600 hover:underline">
           <h3 itemprop="name">Money</h3>
           <p class="text-gray-600 mt-2 min-h-[4rem]">Smart money habits, savings tips, and financial freedom ideas.</p>
         </a>
@@ -252,7 +252,7 @@ const currentUrl = Astro.url.href; // full URL of the current page
       
       <div class="border p-4 shadow-sm hover:shadow-md transition" itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
         <meta itemprop="position" content="14" />
-        <a href="https://wikimint.com/skills" itemprop="url" class="text-xl font-semibold text-blue-600 hover:underline">
+        <a href="https://wikimint.com/category/skills" itemprop="url" class="text-xl font-semibold text-blue-600 hover:underline">
           <h3 itemprop="name">Skills</h3>
           <p class="text-gray-600 mt-2 min-h-[4rem]">Guides to learn professional, creative, and life skills for success.</p>
         </a>
@@ -260,7 +260,7 @@ const currentUrl = Astro.url.href; // full URL of the current page
       
       <div class="border p-4 shadow-sm hover:shadow-md transition" itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
         <meta itemprop="position" content="15" />
-        <a href="https://wikimint.com/technology" itemprop="url" class="text-xl font-semibold text-blue-600 hover:underline">
+        <a href="https://wikimint.com/category/technology" itemprop="url" class="text-xl font-semibold text-blue-600 hover:underline">
           <h3 itemprop="name">Technology</h3>
           <p class="text-gray-600 mt-2 min-h-[4rem]">Latest updates in technology, gadgets, AI, and digital innovations.</p>
         </a>
@@ -292,7 +292,7 @@ const currentUrl = Astro.url.href; // full URL of the current page
         class="pfi-card-img"
       />
       <div>
-        <a href="/personal-finance-wealth-guide">
+        <a href="/blog/personal-finance-wealth-guide">
           <h3 class="pfi-card-h3">Personal Finance</h3>
         </a>
         <p class="pfi-card-p">
@@ -310,7 +310,7 @@ const currentUrl = Astro.url.href; // full URL of the current page
         class="pfi-card-img"
       />
       <div>
-        <a href="/investment-strategies-future-growth">
+        <a href="/blog/investment-strategies-future-growth">
           <h3 class="pfi-card-h3">Investing Strategies</h3>
         </a>
         <p class="pfi-card-p">
@@ -328,7 +328,7 @@ const currentUrl = Astro.url.href; // full URL of the current page
         class="pfi-card-img"
       />
       <div>
-        <a href="/calculate-net-worth-guide">
+        <a href="/blog/calculate-net-worth-guide">
           <h3 class="pfi-card-h3">Net Worth Calculation</h3>
         </a>
         <p class="pfi-card-p">
@@ -347,7 +347,7 @@ const currentUrl = Astro.url.href; // full URL of the current page
       class="pfi-card-img"
       />
     <div>
-      <a href="/tax-saving-legal-guide">
+      <a href="/blog/tax-saving-legal-guide">
         <h3 class="pfi-card-h3 mb-1">Tax Saving Methods</h3>
       </a>
       <p class="pfi-card-p">
@@ -368,7 +368,7 @@ const currentUrl = Astro.url.href; // full URL of the current page
       class="pfi-card-img"
       />
     <div>
-      <a href="/passive-income-ideas">
+      <a href="/blog/passive-income-ideas">
         <h3 class="pfi-card-h3 mb-1">Passive Income Ideas</h3>
       </a>
       <p class="pfi-card-p">
@@ -389,7 +389,7 @@ const currentUrl = Astro.url.href; // full URL of the current page
       class="pfi-card-img"
       />
     <div>
-      <a href="/stock-market-basic-understanding">
+      <a href="/blog/stock-market-basic-understanding">
         <h3 class="pfi-card-h3 mb-1">Stock Market Investing</h3>
       </a>
       <p class="pfi-card-p">
@@ -414,7 +414,7 @@ const currentUrl = Astro.url.href; // full URL of the current page
   <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mt-10">
     {/* Left Feature */}
     <div class="md:pr-5">
-      <a href="/best-online-business-ideas">
+      <a href="/blog/best-online-business-ideas">
         <img  loading="lazy" 
           class="w-full rounded-lg shadow-sm border border-gray-200"
           src="/assets/images/blog/online-business-ideas-make-money-without-investment.webp" 
@@ -430,7 +430,7 @@ const currentUrl = Astro.url.href; // full URL of the current page
     {/* Right Grid (4 small items) */}
     <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
       {/* Item 1 */}
-      <a href="/reduce-business-expenses">
+      <a href="/blog/reduce-business-expenses">
       <figure>
           <img  loading="lazy" 
             class="w-full rounded-lg shadow-sm border border-gray-200"
@@ -443,7 +443,7 @@ const currentUrl = Astro.url.href; // full URL of the current page
     </a>
 
       {/* Item 2 */}
-      <a href="/email-marketing-strategy">
+      <a href="/blog/email-marketing-strategy">
       <figure>
           <img  loading="lazy" 
             class="w-full rounded-lg shadow-sm border border-gray-200"
@@ -456,7 +456,7 @@ const currentUrl = Astro.url.href; // full URL of the current page
     </a>
 
       {/* Item 3 */}
-        <a href="/startup-business-guide">
+        <a href="/blog/startup-business-guide">
           <figure>
             <img  loading="lazy" 
             class="w-full rounded-lg shadow-sm border border-gray-200"
@@ -469,7 +469,7 @@ const currentUrl = Astro.url.href; // full URL of the current page
       </a>
   
       {/* Item 4 */}
-        <a href="/digital-marketing-foundation">
+        <a href="/blog/digital-marketing-foundation">
           <figure>
             <img  loading="lazy" 
             class="w-full rounded-lg shadow-sm border border-gray-200"
@@ -492,14 +492,14 @@ const currentUrl = Astro.url.href; // full URL of the current page
     <h3 class="text-2xl font-bold mb-4">3 Books for Financial Success</h3>
     <hr class="mb-6 border-gray-300">
     <p>
-      These must-read financial books offer timeless and actionable strategies for building lasting wealth, making intelligent investment decisions, and achieving true financial independence. They teach you how to manage your money effectively, grow your assets wisely, and develop the mindset of a successful <a href="/top-investors">investor</a>. Whether you're just starting or looking to refine your financial knowledge, these books are key to mastering personal finance and securing your financial future.
+      These must-read financial books offer timeless and actionable strategies for building lasting wealth, making intelligent investment decisions, and achieving true financial independence. They teach you how to manage your money effectively, grow your assets wisely, and develop the mindset of a successful <a href="/blog/top-investors">investor</a>. Whether you're just starting or looking to refine your financial knowledge, these books are key to mastering personal finance and securing your financial future.
     </p>
   </div>
 
   {/* Books Grid */}
   <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
     {/* Book 1 */}
-        <a href="/psychology-money-summary-financial-lessons">
+        <a href="/blog/psychology-money-summary-financial-lessons">
           <figure>
             <img  loading="lazy" 
             class="w-full h-[240px] object-cover rounded-lg shadow-sm border border-gray-200"
@@ -514,7 +514,7 @@ const currentUrl = Astro.url.href; // full URL of the current page
       </a>
 
     {/* Book 2 */}
-        <a href="/rich-dad-poor-dad-summary-action-guide">
+        <a href="/blog/rich-dad-poor-dad-summary-action-guide">
           <figure>
             <img  loading="lazy" 
             class="w-full h-[240px] object-cover rounded-lg shadow-sm border border-gray-200"
@@ -529,7 +529,7 @@ const currentUrl = Astro.url.href; // full URL of the current page
       </a>
 
     {/* Book 3 */}
-        <a href="/think-grow-rich-summary">
+        <a href="/blog/think-grow-rich-summary">
           <figure>
             <img  loading="lazy" 
             class="w-full h-[240px] object-cover rounded-lg shadow-sm border border-gray-200"

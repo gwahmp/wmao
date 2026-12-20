@@ -48,7 +48,7 @@ faq:
 
 A strong content marketing strategy helps businesses attract qualified traffic, build authority, and guide prospects through the buying journey. Instead of direct promotion, it focuses on providing valuable, relevant information that addresses audience needs.
 
-When structured properly, a content marketing strategy supports SEO, <a href="/lead-generation-strategies">lead generation</a>, <a href="/brand-positioning-strategy">brand trust</a>, and long-term digital growth.
+When structured properly, a content marketing strategy supports SEO, <a href="/blog/lead-generation-strategies">lead generation</a>, <a href="/blog/brand-positioning-strategy">brand trust</a>, and long-term digital growth.
 
 ## Content Marketing Strategy: Build Authority That Compounds
 
@@ -81,9 +81,9 @@ Content marketing supports:
 - Brand authority
 - Sales enablement
 
-It strengthens your entire <a href="/digital-marketing-foundation">digital marketing foundation</a>.
+It strengthens your entire <a href="/blog/digital-marketing-foundation">digital marketing foundation</a>.
 
-Without content, your <a href="/sales-funnel-strategy">sales funnel</a> has no fuel.
+Without content, your <a href="/blog/sales-funnel-strategy">sales funnel</a> has no fuel.
 
 ## Types of Content That Drive Results
 
@@ -287,7 +287,7 @@ Not all content serves the same purpose. A complete strategy should cover:
 - Consideration-stage comparison guides
 - Decision-stage solution-focused content
 
-Mapping content to funnel stages <a href="/conversion-rate-optimization">improves conversion</a> efficiency and user experience.
+Mapping content to funnel stages <a href="/blog/conversion-rate-optimization">improves conversion</a> efficiency and user experience.
 
 ## Conclusion
 

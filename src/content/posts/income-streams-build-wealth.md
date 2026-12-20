@@ -21,7 +21,7 @@ faq:
    a: Yes, one person can have all seven income streams, but there is no need to build them all at once. A person can start with earned income, then gradually add investments, business income, rental income, or royalty income as their finances allow.
 
  - q: Which income streams are considered passive income?
-   a: Interest, dividends, rental income, and some royalty income are often called passive income, but the term can be misleading. These sources may still require capital, management, <a href="/research-report-writing">research</a>, maintenance, or regular attention to keep producing money.
+   a: Interest, dividends, rental income, and some royalty income are often called passive income, but the term can be misleading. These sources may still require capital, management, <a href="/blog/research-report-writing">research</a>, maintenance, or regular attention to keep producing money.
 
  - q: Is dividend income guaranteed every year?
    a: No, dividend income is not guaranteed. Companies can increase, reduce, or completely stop dividends depending on their profits, cash flow, business plans, and financial condition. Investors should not choose a stock only because it offers a high dividend.
@@ -59,7 +59,7 @@ The second person has built several income streams.
 
 This does not mean that everyone needs seven sources of income immediately. In fact, trying to build all seven at once can create unnecessary stress. A better approach is to understand how each type works and slowly add income sources that match your money, skills, time, and goals.
 
-The <strong>seven income streams</strong> commonly discussed in <a href="/personal-finance-wealth-guide">personal finance</a> are:
+The <strong>seven income streams</strong> commonly discussed in <a href="/blog/personal-finance-wealth-guide">personal finance</a> are:
 
 1. Earned income
 2. Business or profit income
@@ -225,7 +225,7 @@ When you buy shares of a company, you become a part-owner of that company.
 
 Some companies distribute part of their profits to shareholders.
 
-These payments are called <a href="/dividend-stock-market-investment-wealth-strategy">dividends</a>.
+These payments are called <a href="/blog/dividend-stock-market-investment-wealth-strategy">dividends</a>.
 
 For example, imagine you own 100 shares of a company.
 
@@ -252,7 +252,7 @@ Therefore, investors should look at the company's earnings, cash flow, debt, bus
 
 ### Dividend income and long-term investing
 
-Dividend-paying companies can form part of a long-term <a href="/investment-strategies-future-growth">investment strategy</a>.
+Dividend-paying companies can form part of a long-term <a href="/blog/investment-strategies-future-growth">investment strategy</a>.
 
 However, investors should remember that a company's total return can come from both dividends and changes in the share price.
 
@@ -343,7 +343,7 @@ That is a capital gain.
 
 ### Capital gains can create large wealth
 
-Many <a href="/top-investors">long-term investors</a> build wealth mainly through asset appreciation.
+Many <a href="/blog/top-investors">long-term investors</a> build wealth mainly through asset appreciation.
 
 Consider someone who regularly buys quality investments and holds them for many years.
 

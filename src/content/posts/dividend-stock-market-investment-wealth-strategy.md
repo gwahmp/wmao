@@ -114,9 +114,9 @@ faq:
 
 ![Dividends in the stock market are periodic payments made by companies to shareholders as a reward for investing, offering passive income and long-term financial growth.](/assets/images/blog/dividend-stock-market-investment.webp "What Are Dividends in the Stock Market? A Complete Guide")
 
-Understanding dividends in the stock market and how they provide passive income for <a href="/top-investors">investors</a>.
+Understanding dividends in the stock market and how they provide passive income for <a href="/blog/top-investors">investors</a>.
 
-Dividends in the [stock market](/stock-market-basic-understanding) represent a lucrative avenue for investors to reap financial rewards. Companies share a portion of their profits with shareholders, offering a <a href="/income-streams-build-wealth">steady income stream</a>. Whether through cash, stocks, or other assets, dividends enhance investment portfolios, providing stability and signaling a firm's financial health.
+Dividends in the [stock market](/stock-market-basic-understanding) represent a lucrative avenue for investors to reap financial rewards. Companies share a portion of their profits with shareholders, offering a <a href="/blog/income-streams-build-wealth">steady income stream</a>. Whether through cash, stocks, or other assets, dividends enhance investment portfolios, providing stability and signaling a firm's financial health.
 
 What are Dividends?
 -------------------
@@ -201,7 +201,7 @@ In 2012, Apple made headlines by announcing a quarterly dividend of $2.65 per sh
 
 ### Dividends in Crypto
 
-In recent years, there have been discussions about companies exploring the option of paying dividends in <a href="/cryptocurrency-digital-economy">cryptocurrencies</a>. This innovative approach could reshape traditional dividend distributions, adding a new dimension to shareholder rewards.
+In recent years, there have been discussions about companies exploring the option of paying dividends in <a href="/blog/cryptocurrency-digital-economy">cryptocurrencies</a>. This innovative approach could reshape traditional dividend distributions, adding a new dimension to shareholder rewards.
 
 ### Indian Stock Market: SEBI's Dividend Disbursement Guidelines
 

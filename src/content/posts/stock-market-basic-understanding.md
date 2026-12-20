@@ -11,7 +11,7 @@ tags: ["business","economy"]
 summary: "The stock market, often referred to as the equity market, is a platform where buyers and sellers trade shares of publicly listed companies. In India, the major stock exchanges are the Bombay Stock Exchange (BSE) and the National Stock Exchange (NSE)."
 faq:
 - q: What is the stock market?
-  a: The stock market is a <a href="/trusted-investment-platforms-india">platform</a> where buyers and sellers trade shares of publicly listed companies, facilitating investment and capital formation.
+  a: The stock market is a <a href="/blog/trusted-investment-platforms-india">platform</a> where buyers and sellers trade shares of publicly listed companies, facilitating investment and capital formation.
 
 - q: How do I start investing in the Indian stock market?
   a: To begin investing, open a demat account, and a trading account with a registered stockbroker. Before venturing into investment decisions, it is imperative to undertake comprehensive research, ensuring a well-informed approach to navigating the intricate landscape of financial choices.
@@ -131,7 +131,7 @@ Making Money in the Stock Market
 
 ### Stock Investment
 
-Investing in stocks involves purchasing shares of a company with the expectation that their value will increase over time. It's a long-term strategy that requires <a href="/research-report-writing">thorough research</a>.
+Investing in stocks involves purchasing shares of a company with the expectation that their value will increase over time. It's a long-term strategy that requires <a href="/blog/research-report-writing">thorough research</a>.
 
 ### Trading in the Stock Market
 
@@ -139,7 +139,7 @@ Stock trading involves buying and selling stocks over shorter periods to take ad
 
 ### Dividend Income
 
-Certain enterprises share a segment of their earnings with shareholders through [dividend payments](/dividend-stock-market-investment-wealth-strategy), providing a direct financial reward to those invested in the company. Holding dividend-paying stocks can provide a <a href="/income-streams-build-wealth">steady income stream</a>.
+Certain enterprises share a segment of their earnings with shareholders through [dividend payments](/dividend-stock-market-investment-wealth-strategy), providing a direct financial reward to those invested in the company. Holding dividend-paying stocks can provide a <a href="/blog/income-streams-build-wealth">steady income stream</a>.
 
 ### Initial Public Offerings (IPOs)
 
@@ -151,7 +151,7 @@ Companies sometimes issue bonus shares to existing shareholders as a reward. The
 
 ### Stock Splits
 
-Stock splits entail the division of current shares into a multitude of new shares, altering the stock structure and providing investors with increased share quantities. While the total value of the investment remains the same, the number of shares increases, making them more affordable for <a href="/top-investors">investors</a>.
+Stock splits entail the division of current shares into a multitude of new shares, altering the stock structure and providing investors with increased share quantities. While the total value of the investment remains the same, the number of shares increases, making them more affordable for <a href="/blog/top-investors">investors</a>.
 
 ### Rights Issue
 

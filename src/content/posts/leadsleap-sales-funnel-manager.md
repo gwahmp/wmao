@@ -34,7 +34,7 @@ In this chapter of Mastering Online Marketing, we'll explain what the Funnel Man
 
 ![Efficiently manage your marketing funnels with Funnel Manager, organize steps, strategize campaigns, and share seamless customer journeys to maximize conversions.](/assets/images/blog/funnel-manager-organize-strategize-marketing-flow.webp "Funnel Manager: Organize, Strategize, and Share Your Marketing Flow")
 
-Use Funnel Manager to structure and optimize your <a href="/sales-funnel-strategy">marketing funnels</a> for better engagement, clear strategy execution, and <a href="/conversion-rate-optimization">improved lead conversion rates</a>.
+Use Funnel Manager to structure and optimize your <a href="/blog/sales-funnel-strategy">marketing funnels</a> for better engagement, clear strategy execution, and <a href="/blog/conversion-rate-optimization">improved lead conversion rates</a>.
 
 **You'll learn:**
 
@@ -55,7 +55,7 @@ Use Funnel Manager to structure and optimize your <a href="/sales-funnel-strateg
 What Is the Funnel Manager?
 ---------------------------
 
-Contrary to what many marketers think, LeadsLeap's Funnel Manager isn't a page builder or an <a href="/automate-business-processes-guide">automation tool</a>. Instead, it's an organizer for your existing pages, a dashboard where you can group, label, and manage your pages based on the campaigns or products they support.
+Contrary to what many marketers think, LeadsLeap's Funnel Manager isn't a page builder or an <a href="/blog/automate-business-processes-guide">automation tool</a>. Instead, it's an organizer for your existing pages, a dashboard where you can group, label, and manage your pages based on the campaigns or products they support.
 
 Think of it as a folder system for your landing pages, giving you the ability to create logical, streamlined funnels that are easy to monitor and scale.
 
@@ -96,7 +96,7 @@ Why Use Funnel Manager?
 
 ### Keep Pages Organized
 
-If you promote multiple products or run multiple <a href="/lead-generation-strategies">lead generation</a> campaigns, the number of pages you create can add up fast. Funnel Manager lets you assign each page to a relevant funnel, so you'll never wonder “what was this page for again?”
+If you promote multiple products or run multiple <a href="/blog/lead-generation-strategies">lead generation</a> campaigns, the number of pages you create can add up fast. Funnel Manager lets you assign each page to a relevant funnel, so you'll never wonder “what was this page for again?”
 
 When consulting small teams, we've seen campaigns go from chaotic to crystal-clear just by assigning pages into named funnels.
 
@@ -117,7 +117,7 @@ It's perfect for:
 *   Downline support
 *   JV partnerships
 
-As <a href="/choose-best-digital-marketing-agency">an agency</a>, we rely on this feature to onboard clients fast, handing them done-for-you funnels they can customize in under an hour.
+As <a href="/blog/choose-best-digital-marketing-agency">an agency</a>, we rely on this feature to onboard clients fast, handing them done-for-you funnels they can customize in under an hour.
 
 Use Case Scenarios
 ------------------
@@ -164,7 +164,7 @@ From hands-on use with dozens of clients and campaigns, Funnel Manager stands ou
 *   How marketing funnels help in organizing and strategizing your marketing campaigns
 *   How managers use funnels to track customer journeys and boost engagement
 *   The difference between 4-step and 5-stage funnels and when to use each
-*   Examples of funnel strategies in <a href="/digital-marketing-foundation">digital marketing foundation</a>
+*   Examples of funnel strategies in <a href="/blog/digital-marketing-foundation">digital marketing foundation</a>
 *   How funnel optimization can improve conversion rates and customer retention
 *   Best practices for managing and sharing your marketing funnel effectively
 

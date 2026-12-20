@@ -20,7 +20,7 @@ faq:
       <p>To build an email list that generates leads, follow these steps:</p>
       <ul>
         <li><b>Use lead magnets</b> (e.g., free guides, discount codes, or exclusive content)</li>
-        <li><b>Create compelling opt-in forms</b> on <a href="/build-business-website-guide">your website</a> and blog</li>
+        <li><b>Create compelling opt-in forms</b> on <a href="/blog/build-business-website-guide">your website</a> and blog</li>
         <li><b>Leverage social media</b> to promote email sign-ups</li>
         <li><b>Run paid ads</b> targeting your ideal audience</li>
         <li><b>Implement exit-intent pop-ups</b> to engage visitors and encourage them to subscribe before they leave your site.</li>
@@ -127,7 +127,7 @@ faq:
 
   - q: "How effective is email marketing in generating leads, and what kind of ROI can you expect?"
     a: |
-      <p>Email marketing delivers one of the <b>best returns on investment (ROI)</b> among all <a href="/digital-marketing-strategy">digital marketing strategies</a>. According to Litmus, the average ROI for email marketing is <b>$42 for every $1 spent</b>. This makes it a <a href="/reduce-business-expenses">cost-effective strategy</a> for generating and converting leads compared to other marketing channels.</p>
+      <p>Email marketing delivers one of the <b>best returns on investment (ROI)</b> among all <a href="/blog/digital-marketing-strategy">digital marketing strategies</a>. According to Litmus, the average ROI for email marketing is <b>$42 for every $1 spent</b>. This makes it a <a href="/blog/reduce-business-expenses">cost-effective strategy</a> for generating and converting leads compared to other marketing channels.</p>
 
   - q: "What tools should I use for email marketing?"
     a: |
@@ -166,7 +166,7 @@ faq:
 
 From building an email list to writing compelling content, automating campaigns, and analyzing performance, we'll cover everything. Whether you're a [small business](/startup-business-guide) owner or a marketing professional, this guide will help you turn email subscribers into paying customers.
 
-A step-by-step guide to crafting an email marketing strategy that <a href="/lead-generation-strategies">drives quality leads</a> and sales.
+A step-by-step guide to crafting an email marketing strategy that <a href="/blog/lead-generation-strategies">drives quality leads</a> and sales.
 
 **You'll learn:**
 
@@ -212,11 +212,11 @@ Email works because:
 - It lands directly in inbox
 - It allows consistent follow-up
 - It builds long-term relationships
-- It supports every stage of the <a href="/sales-funnel-strategy">sales funnel</a>
+- It supports every stage of the <a href="/blog/sales-funnel-strategy">sales funnel</a>
 
 Unlike social media followers, your email list is your direct connection to potential customers.
 
-That strengthens your <a href="/digital-marketing-foundation">digital marketing foundation</a>.
+That strengthens your <a href="/blog/digital-marketing-foundation">digital marketing foundation</a>.
 
 ![Effective email marketing strategy to generate business leads, improve engagement, and boost conversions with personalized campaigns and automation.](/assets/images/blog/effective-email-marketing-strategies-for-business-leads.webp "Proven Email Marketing Strategy to Generate Business Leads")
 
@@ -409,7 +409,7 @@ A visual guide showcasing email automation strategies to enhance marketing effic
 
 ### Welcome Email Series
 
-The moment someone subscribes, send a welcome email series to <a href="/brand-positioning-strategy">introduce your brand</a> and offer value.
+The moment someone subscribes, send a welcome email series to <a href="/blog/brand-positioning-strategy">introduce your brand</a> and offer value.
 
 Example of a **3-email sequence**:
 
@@ -484,12 +484,12 @@ Email marketing connects directly with:
 
 - Lead generation
 - Conversion optimization
-- <a href="/marketing-automation-systems">Marketing automation</a>
+- <a href="/blog/marketing-automation-systems">Marketing automation</a>
 - Retention strategies
 
 It keeps your sales funnel active even when you are offline.
 
-Email marketing is a powerful way to grow your business and generate leads—if done right. By understanding key strategies, avoiding common mistakes, and using <a href="/automate-business-processes-guide">automation workflows</a>, you can turn email subscribers into loyal customers.
+Email marketing is a powerful way to grow your business and generate leads—if done right. By understanding key strategies, avoiding common mistakes, and using <a href="/blog/automate-business-processes-guide">automation workflows</a>, you can turn email subscribers into loyal customers.
 
 **You've learned:**
 
@@ -504,7 +504,7 @@ Email marketing is a powerful way to grow your business and generate leads—if 
 Conclusion: Start Generating More Leads with Email Marketing
 ------------------------------------------------------------
 
-A successful email marketing strategy for business leads isn't just about sending emails—it's about building relationships, nurturing prospects, and <a href="/conversion-rate-optimization">converting them into customers</a>.
+A successful email marketing strategy for business leads isn't just about sending emails—it's about building relationships, nurturing prospects, and <a href="/blog/conversion-rate-optimization">converting them into customers</a>.
 
 By creating valuable email content, automating campaigns, and optimizing performance, you can turn email subscribers into loyal customers. Now it's your turn—start implementing these strategies today and watch your business grow!
 
@@ -531,13 +531,6 @@ If you have any more questions about email marketing strategies for business lea
         HubSpot – Email Marketing Guide
       </a>
       — Strategy, segmentation, and optimization techniques.
-    </li>
-    <li>
-      <a href="https://www.campaignmonitor.com/resources/guides/email-marketing/"
-         rel="noopener noreferrer nofollow">
-        Campaign Monitor – Email Marketing Guide
-      </a>
-      — Best practices for list growth and campaign performance.
     </li>
   </ul>
 </section>

@@ -32,7 +32,7 @@ faq:
 
 - q: "Does using LeadsLeap for media files help with conversion rates?"
   a: |
-    Yes, by ensuring fast load times and secure file delivery, LeadsLeap helps improve user experience—often leading to <a href="/conversion-rate-optimization">better conversions</a> and engagement.
+    Yes, by ensuring fast load times and secure file delivery, LeadsLeap helps improve user experience—often leading to <a href="/blog/conversion-rate-optimization">better conversions</a> and engagement.
 
 ---
 
@@ -115,11 +115,11 @@ Everything stays in one ecosystem, no jumping between file hosts, copy-pasting l
 
 ### Easy Content Delivery
 
-Delivering digital products (like PDFs) through opt-ins or email becomes seamless and <a href="/automate-business-processes-guide">automated</a>.
+Delivering digital products (like PDFs) through opt-ins or email becomes seamless and <a href="/blog/automate-business-processes-guide">automated</a>.
 
 ### Clean, Branded Presentations
 
-Your hosted images and PDFs are served from a dedicated domain, helping you maintain professionalism and <a href="/brand-positioning-strategy">brand consistency</a>.
+Your hosted images and PDFs are served from a dedicated domain, helping you maintain professionalism and <a href="/blog/brand-positioning-strategy">brand consistency</a>.
 
 LeadsLeap runs on high-speed servers and has maintained uptime reliability for years, making it a solid backend for your media.
 

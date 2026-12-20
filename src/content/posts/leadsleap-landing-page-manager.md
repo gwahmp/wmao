@@ -42,7 +42,7 @@ Good news: LeadsLeap's **Page Manager** (aka Page Builder) is built for exactly 
 
 ![Create stunning, high-converting landing pages easily with SendSteed's Page Manager, customize designs, boost conversions, and grow your online presence effectively.](/assets/images/blog/page-manager-build-high-converting-pages.webp "Page Manager: Build Beautiful, High-Converting Pages with Ease")
 
-<span data-link="https://sendsteed.com/?r=selvaklnc">SendSteed</span>'s Page Manager lets you design attractive and <a href="/conversion-rate-optimization">conversion-optimized</a> pages effortlessly to capture leads, increase sales, and enhance your marketing results.
+<span data-link="https://sendsteed.com/?r=selvaklnc">SendSteed</span>'s Page Manager lets you design attractive and <a href="/blog/conversion-rate-optimization">conversion-optimized</a> pages effortlessly to capture leads, increase sales, and enhance your marketing results.
 
 In this chapter of Mastering Online Marketing with LeadsLeap, we're diving into one of the most flexible and beginner-friendly tools on the platform. Whether you're launching a new offer or just need a place to send traffic, **Page Manager makes it quick, simple, and effective**.
 
@@ -51,7 +51,7 @@ What Can You Build with the Page Manager?
 
 With LeadsLeap's Page Builder, you can create virtually any kind of web page you need for your marketing:
 
-*   Opt-in pages for <a href="/lead-generation-strategies">lead generation</a>
+*   Opt-in pages for <a href="/blog/lead-generation-strategies">lead generation</a>
 *   Review pages for affiliate products
 *   Thank-you pages after someone subscribes
 *   Product delivery pages for downloads

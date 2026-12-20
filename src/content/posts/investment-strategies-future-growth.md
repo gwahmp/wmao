@@ -68,11 +68,11 @@ faq:
 
 - q: What are some popular types of investments in the stock market?
   a: |
-    <p>Some popular types of investments in the <a href="/stock-market-basic-understanding">stock market</a> include individual stocks, exchange-traded funds (ETFs), and mutual funds. In addition, various investment strategies such as momentum investing, value investing, and growth investing are widely used by investors. <a href="/momentum-investing-strategies-profit">Momentum investing</a> focuses on buying stocks with strong recent performance, while value investing targets undervalued stocks with strong long-term potential. These investment options allow investors to diversify their portfolios and potentially earn returns based on the performance of companies or sectors within the market.</p>
+    <p>Some popular types of investments in the <a href="/blog/stock-market-basic-understanding">stock market</a> include individual stocks, exchange-traded funds (ETFs), and mutual funds. In addition, various investment strategies such as momentum investing, value investing, and growth investing are widely used by investors. <a href="/blog/momentum-investing-strategies-profit">Momentum investing</a> focuses on buying stocks with strong recent performance, while value investing targets undervalued stocks with strong long-term potential. These investment options allow investors to diversify their portfolios and potentially earn returns based on the performance of companies or sectors within the market.</p>
 
 - q: What are some safe investment options in the stock market?
   a: |
-    <p>Safe investments in the stock market typically include blue-chip stocks, dividend-paying stocks, and stocks of well-established companies with a history of stability. Additionally, <a href="/indian-navratna-companies-economic-growth">Navratna companies</a>, which are major public sector enterprises in India with strong financials and government backing, are often considered safe investments. These companies have a reputation for steady performance, making them a popular choice for conservative investors seeking lower risk.</p>
+    <p>Safe investments in the stock market typically include blue-chip stocks, dividend-paying stocks, and stocks of well-established companies with a history of stability. Additionally, <a href="/blog/indian-navratna-companies-economic-growth">Navratna companies</a>, which are major public sector enterprises in India with strong financials and government backing, are often considered safe investments. These companies have a reputation for steady performance, making them a popular choice for conservative investors seeking lower risk.</p>
 
 ---
 
@@ -89,7 +89,7 @@ Discover smart investment options like stocks, [real estate](/real-estate-invest
 *   How to find and evaluate great investment opportunities
 *   The 7-5-3-1 SIP rule and how it can impact your returns
 *   Strategies to achieve 20%–25% return on investment in India
-*   Where to invest money for <a href="/income-streams-build-wealth">steady income and wealth creation</a>
+*   Where to invest money for <a href="/blog/income-streams-build-wealth">steady income and wealth creation</a>
 
 Understanding Investment Basics
 -------------------------------
@@ -207,7 +207,7 @@ it's important to note that managing investments for others requires legal and r
 **You've learned:**
 
 *   Top-performing investments for short-term and long-term goals
-*   High-return investment options for beginners and experienced <a href="/top-investors">investors</a>
+*   High-return investment options for beginners and experienced <a href="/blog/top-investors">investors</a>
 *   Safe yet profitable plans for retirement and monthly income
 *   How to identify and analyze promising investment opportunities
 *   Practical strategies for maximizing returns while managing risks

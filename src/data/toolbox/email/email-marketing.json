@@ -24,6 +24,5 @@
   {"name":"SendFox","url":"https://sendfox.com","description":"Affordable email marketing platform for content creators."},
   {"name":"Mailmodo","url":"https://www.mailmodo.com","description":"Interactive AMP email campaigns with automation tools."},
   {"name":"Mailbluster","url":"https://mailbluster.com","description":"Bulk email marketing system built on Amazon SES."},
-  {"name":"phpList","url":"https://www.phplist.org","description":"Open-source email campaign manager and list server."},
   {"name":"Cuttlefish","url":"https://cuttlefish.io","description":"Lightweight self-hosted email campaign tool."}
 ]

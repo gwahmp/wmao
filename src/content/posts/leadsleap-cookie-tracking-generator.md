@@ -63,7 +63,7 @@ It's not just about tech, it's about customizing the user journey.
 
 ### Expertly Designed for Practical Use
 
-Unlike many technical tools that assume developer-level knowledge, LeadsLeap's Cookie Generator is crafted by <a href="/digital-marketing-foundation">digital marketing</a> veterans who understand the everyday marketer's pain points. The tool reflects real-world experience, not theory, making it especially valuable for affiliate marketers, <a href="/lead-generation-strategies">lead generators</a>, and solopreneurs who want to implement smart tracking without touching a single line of complex code.
+Unlike many technical tools that assume developer-level knowledge, LeadsLeap's Cookie Generator is crafted by <a href="/blog/digital-marketing-foundation">digital marketing</a> veterans who understand the everyday marketer's pain points. The tool reflects real-world experience, not theory, making it especially valuable for affiliate marketers, <a href="/blog/lead-generation-strategies">lead generators</a>, and solopreneurs who want to implement smart tracking without touching a single line of complex code.
 
 Why Use Cookies?
 ----------------
@@ -141,7 +141,7 @@ Want to personalize forms or show specific popups only to certain audiences? Her
 
 ### Built on Deep Marketing Experience
 
-The synergy between the Cookie Generator and Form/Popup Creator is no accident. It's a result of years of testing what actually <a href="/conversion-rate-optimization">increases conversion rates</a> in real-world campaigns. LeadsLeap has honed these features through continuous feedback and real user results, so you're applying tools that are proven, not experimental.
+The synergy between the Cookie Generator and Form/Popup Creator is no accident. It's a result of years of testing what actually <a href="/blog/conversion-rate-optimization">increases conversion rates</a> in real-world campaigns. LeadsLeap has honed these features through continuous feedback and real user results, so you're applying tools that are proven, not experimental.
 
 ### Where to Learn More:
 
@@ -172,7 +172,7 @@ When content feels personal and relevant, people are far more likely to take act
 
 You're not tracking people across the internet, just customizing your own user experience based on the pages they've interacted with.
 
-Many marketing tools prioritize aggressive tracking; LeadsLeap stands out by focusing on ethical personalization. You're not stalking your users, you're serving them better. That distinction is crucial for <a href="/brand-positioning-strategy">building long-term brand trust</a>, especially as privacy regulations become stricter.
+Many marketing tools prioritize aggressive tracking; LeadsLeap stands out by focusing on ethical personalization. You're not stalking your users, you're serving them better. That distinction is crucial for <a href="/blog/brand-positioning-strategy">building long-term brand trust</a>, especially as privacy regulations become stricter.
 
 Final Thoughts
 --------------

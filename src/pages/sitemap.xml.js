@@ -115,7 +115,7 @@ export async function GET() {
 
     urls.push(`
 <url>
-  <loc>${base}/${post.slug}</loc>
+  <loc>${base}/blog/${post.slug}</loc>
   <lastmod>${modified.toISOString()}</lastmod>
   <changefreq>monthly</changefreq>
   <priority>0.7</priority>
@@ -142,7 +142,7 @@ export async function GET() {
 
     urls.push(`
 <url>
-  <loc>${base}/${cat.slug}</loc>
+  <loc>${base}/blog/category/${cat.slug}</loc>
   <lastmod>${modified.toISOString()}</lastmod>
   <changefreq>weekly</changefreq>
   <priority>0.8</priority>
@@ -156,7 +156,7 @@ export async function GET() {
   -------------------------------- */
 
   return new Response(
-`<?xml version="1.0" encoding="UTF-8"?>
+    `<?xml version="1.0" encoding="UTF-8"?>
 <urlset
 xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
 xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
@@ -164,9 +164,9 @@ xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 ${urls.join("")}
 
 </urlset>`,
-{
-headers:{
-  "Content-Type":"application/xml"
-}
-});
+    {
+      headers: {
+        "Content-Type": "application/xml"
+      }
+    });
 }

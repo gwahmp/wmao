@@ -20,7 +20,7 @@ faq:
 
 - q: What services can I offer as a virtual assistant?
   a: |
-    Services offered by virtual assistants vary widely. They can include administrative tasks, <a href="/digital-marketing-foundation">digital marketing</a>, content creation, social media management, bookkeeping, technical support, and more. Your services should align with your skills and the needs of your target market.
+    Services offered by virtual assistants vary widely. They can include administrative tasks, <a href="/blog/digital-marketing-foundation">digital marketing</a>, content creation, social media management, bookkeeping, technical support, and more. Your services should align with your skills and the needs of your target market.
 
 - q: How do I find clients for my virtual assistant business?
   a: |
@@ -85,7 +85,7 @@ The below mentioned list of tasks shows the major roles and responsibilities of 
 *   Setting up and managing websites or blogs.
 *   Basic graphic design for social media and marketing materials.
 *   Managing online tools and software.
-*   Conducting online <a href="/research-report-writing">research and gathering information</a>.
+*   Conducting online <a href="/blog/research-report-writing">research and gathering information</a>.
 
 ### Project Management
 
@@ -152,11 +152,11 @@ Register your business, obtain any necessary licenses, and set up a professional
 
 ### Develop an Online Presence
 
-<a href="/build-business-website-guide">Build a professional website</a> showcasing your services, portfolio, and client testimonials. Create profiles on social media platforms such as LinkedIn, Twitter, and Instagram to connect with potential clients. Regularly update your profiles and engage with your audience to build credibility and trust.
+<a href="/blog/build-business-website-guide">Build a professional website</a> showcasing your services, portfolio, and client testimonials. Create profiles on social media platforms such as LinkedIn, Twitter, and Instagram to connect with potential clients. Regularly update your profiles and engage with your audience to build credibility and trust.
 
 ### Networking and Marketing
 
-Attend virtual networking events, join online forums, and participate in industry-specific groups. Networking is invaluable in the virtual assistant business. Establish connections with fellow VAs and potential clients. Utilize <a href="/content-marketing-strategy">content marketing</a> by creating blog posts, videos, or webinars showcasing your expertise and offering valuable insights.
+Attend virtual networking events, join online forums, and participate in industry-specific groups. Networking is invaluable in the virtual assistant business. Establish connections with fellow VAs and potential clients. Utilize <a href="/blog/content-marketing-strategy">content marketing</a> by creating blog posts, videos, or webinars showcasing your expertise and offering valuable insights.
 
 ### Provide Exceptional Customer Service
 

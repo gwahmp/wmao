@@ -51,7 +51,7 @@ In today's world of anonymous ads and cookie-cutter promotions, readers crave au
 
 But here's the twist: when you submit a review, you also get to **add your affiliate link**. That means your reviews don't just help others, they can actually **earn you free signups and commissions** through a built-in link rotation system.
 
-It's not just another review section, it's a smart, SEO-powered <a href="/lead-generation-strategies">lead generation</a> tool.
+It's not just another review section, it's a smart, SEO-powered <a href="/blog/lead-generation-strategies">lead generation</a> tool.
 
 How Does Social Review Work?
 ----------------------------
@@ -76,7 +76,7 @@ One of the biggest advantages of Social Reviews is that they reward transparency
 
 Why? Because genuine opinions build trust.
 
-When people read authentic feedback that discusses both the pros and cons of a program, they're more likely to believe you. And when trust goes up, click-throughs and <a href="/conversion-rate-optimization">conversions</a> follow naturally.
+When people read authentic feedback that discusses both the pros and cons of a program, they're more likely to believe you. And when trust goes up, click-throughs and <a href="/blog/conversion-rate-optimization">conversions</a> follow naturally.
 
 Think of it this way: would you rather take advice from a stranger shouting “This is the best product ever!” or from someone saying, “Here's what worked for me, and here's what didn't”? Most people lean toward the latter, and that's why honest reviews are not just ethical, they're effective. It's marketing with integrity, and in today's world, that's rare and powerful.
 
@@ -93,7 +93,7 @@ Gone are the days when article directories or press releases could rank easily i
 
 LeadsLeap's Social Review directory checks all those boxes. Every review adds new, relevant, and useful content to the site, keeping it **Google-friendly and SEO-strong**.
 
-Here's a fun test: search Google for a product listed in Social Review (like sfimg.com review). You'll likely see a review from LeadsLeap's directory ranking on the first page, sometimes even above the product's <a href="/build-business-website-guide">own website</a>!
+Here's a fun test: search Google for a product listed in Social Review (like sfimg.com review). You'll likely see a review from LeadsLeap's directory ranking on the first page, sometimes even above the product's <a href="/blog/build-business-website-guide">own website</a>!
 
 That means when you publish a review, it could start bringing in organic traffic for months or even years.
 
@@ -150,7 +150,7 @@ And here's the best part, every review you publish contributes to your online au
 Final Thoughts
 --------------
 
-LeadsLeap's Social Review feature is more than just a review system, it's a **<a href="/content-marketing-strategy">content marketing</a> engine disguised as a traffic tool**. It helps you:
+LeadsLeap's Social Review feature is more than just a review system, it's a **<a href="/blog/content-marketing-strategy">content marketing</a> engine disguised as a traffic tool**. It helps you:
 
 *   Establish credibility as a marketer
 *   Earn trust through genuine content

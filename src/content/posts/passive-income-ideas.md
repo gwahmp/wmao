@@ -23,7 +23,7 @@ Creative passive income streams to make money 24/7 without active effort.
 *   The richest and highest-earning passive income sources
 *   How to make $1,000+ per month in passive income
 *   How to create ₹1 lakh passive income in India
-*   <a href="/income-streams-build-wealth">7 key sources of income</a> and how to use them to your advantage
+*   <a href="/blog/income-streams-build-wealth">7 key sources of income</a> and how to use them to your advantage
 *   10–50 passive income ideas for beginners, young adults, and professionals
 *   Easy passive income ideas you can start in 2024–2026
 *   Online and from-home passive income options
@@ -102,7 +102,7 @@ Investing in dividend stocks provides regular income through payouts while also 
 
 **Example**: Blue-chip stocks like Coca-Cola or Johnson & Johnson have paid steady dividends for decades. In India, HCL Technologies, ITC, Power Grid Corporation, TCS, etc. have paid a [good dividend yield](/dividend-stock-market-investment-wealth-strategy) to their share holders.
 
-**Caution**: Stock market investments carry risk. <a href="/research-report-writing">Do your research</a> or speak to a financial advisor before jumping in.
+**Caution**: Stock market investments carry risk. <a href="/blog/research-report-writing">Do your research</a> or speak to a financial advisor before jumping in.
 
 ### Buy or Rent Out Real Estate
 

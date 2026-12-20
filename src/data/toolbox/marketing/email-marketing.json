@@ -25,7 +25,6 @@
   {"name":"Sendy","url":"https://sendy.co","description":"Self-hosted email newsletter application."},
   {"name":"Listmonk","url":"https://listmonk.app","description":"Open-source, self-hosted mailing list manager."},
   {"name":"Mautic","url":"https://www.mautic.org","description":"Open-source marketing automation and email campaigns."},
-  {"name":"phpList","url":"https://www.phplist.org","description":"Open-source email newsletter manager."},
   {"name":"Buttondown","url":"https://buttondown.email","description":"Minimal email newsletter tool for writers."},
   {"name":"Substack","url":"https://substack.com","description":"Newsletter publishing and monetization platform."},
   {"name":"Beehiiv","url":"https://www.beehiiv.com","description":"Modern newsletter growth and monetization platform."},

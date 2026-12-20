@@ -46,7 +46,7 @@ faq:
 
 ## Introduction: A Story That Starts With Curiosity
 
-A few years ago, earning <a href="/cryptocurrency-digital-economy">cryptocurrency</a> sounded like something only tech experts could do. Today, things look very different. People earn crypto while sleeping, shopping, gaming, or simply holding coins. Some earn small side income. Others build full-time <a href="/income-streams-build-wealth">income streams</a>.
+A few years ago, earning <a href="/blog/cryptocurrency-digital-economy">cryptocurrency</a> sounded like something only tech experts could do. Today, things look very different. People earn crypto while sleeping, shopping, gaming, or simply holding coins. Some earn small side income. Others build full-time <a href="/blog/income-streams-build-wealth">income streams</a>.
 
 This article walks you through how to earn crypto using real methods that people already use. No hype. No selling. Just clear explanations, real-world examples, and simple ideas you can understand even if you are new.
 
@@ -58,7 +58,7 @@ Staking is one of the easiest ways to earn crypto.
 
 ### How staking works
 
-When you stake crypto, you lock your coins on a <a href="/blockchain-technology-beginners-guide">blockchain</a> that uses Proof of Stake. In return, the network pays you rewards for helping secure it.
+When you stake crypto, you lock your coins on a <a href="/blog/blockchain-technology-beginners-guide">blockchain</a> that uses Proof of Stake. In return, the network pays you rewards for helping secure it.
 
 ### Popular staking coins
 
@@ -75,7 +75,7 @@ When you stake crypto, you lock your coins on a <a href="/blockchain-technology-
 
 Many exchanges now offer simple one-click staking. In 2024, over 25% of Ethereum supply was staked, according to public blockchain data.
 
-Staking works best for people who believe in a project and plan to stay long term. It rewards <a href="/patience-investing-wealth-growth">patience</a> more than speed. When done with trusted platforms, it becomes a calm and steady crypto habit.
+Staking works best for people who believe in a project and plan to stay long term. It rewards <a href="/blog/patience-investing-wealth-growth">patience</a> more than speed. When done with trusted platforms, it becomes a calm and steady crypto habit.
 
 <h2 id="hodling">HODLing: Earning Through Long-Term Growth</h2>
 
@@ -83,7 +83,7 @@ HODLing means buying crypto and holding it for years.
 
 ### The simple idea behing HODLing
 
-Instead of trading daily, you believe in the project and wait. <a href="/what-is-bitcoin-basics-guide">Bitcoin</a> holders who stayed through market cycles often saw strong gains over time.
+Instead of trading daily, you believe in the project and wait. <a href="/blog/what-is-bitcoin-basics-guide">Bitcoin</a> holders who stayed through market cycles often saw strong gains over time.
 
 ### Why HODLing still matters
 
@@ -101,7 +101,7 @@ Airdrops reward early users of new crypto projects.
 
 ### How airdrops happen
 
-You interact with a new blockchain, wallet, or app. Later, the project sends free tokens to your <a href="/crypto-wallets-complete-guide">wallet</a>.
+You interact with a new blockchain, wallet, or app. Later, the project sends free tokens to your <a href="/blog/crypto-wallets-complete-guide">wallet</a>.
 
 ### Real example for Airdrops
 
@@ -145,7 +145,7 @@ You deposit crypto. The platform lends it and shares interest with you.
 - **Stablecoins**: 3% to 8% yearly
 - **Bitcoin and Ethereum**: lower but steady
 
-Always <a href="/trusted-investment-platforms-india">check platform safety</a> and withdrawal rules before depositing.
+Always <a href="/blog/trusted-investment-platforms-india">check platform safety</a> and withdrawal rules before depositing.
 
 Crypto savings feel familiar to traditional finance users. They offer calm growth without daily effort. Choosing trusted platforms keeps this method simple and stable.
 
@@ -173,7 +173,7 @@ Lending shows how crypto can work like a digital bank system. Returns grow when 
 
 <h2 id="liquidity-pools">Liquidity Pools: Fees From Trading Activity</h2>
 
-Liquidity pools support <a href="/decentralization-modern-internet">decentralized</a> exchanges.
+Liquidity pools support <a href="/blog/decentralization-modern-internet">decentralized</a> exchanges.
 
 **Simple explanation**
 
@@ -360,7 +360,7 @@ Many people mix two or three methods.
 ## Common Mistakes to Avoid
 
 - Chasing high returns blindly
-- Ignoring <a href="/website-security-protection-guide">security basics</a>
+- Ignoring <a href="/blog/website-security-protection-guide">security basics</a>
 - Trusting unknown platforms
 
 Slow learning beats fast losses.

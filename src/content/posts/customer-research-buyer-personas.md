@@ -48,7 +48,7 @@ faq:
 
 To define customer persona accurately, you need more than assumptions about age or income. A customer persona represents a research-based profile of your ideal buyer, including motivations, challenges, buying behavior, and decision triggers.
 
-When businesses define customer persona clearly, marketing becomes focused, messaging improves, and <a href="/conversion-rate-optimization">conversion rates increase</a>. This process turns general targeting into strategic communication aligned with real customer needs.
+When businesses define customer persona clearly, marketing becomes focused, messaging improves, and <a href="/blog/conversion-rate-optimization">conversion rates increase</a>. This process turns general targeting into strategic communication aligned with real customer needs.
 
 ## Customer Persona Creation Guide (Foundation Level)
 
@@ -66,7 +66,7 @@ Why?
 
 Because clarity attracts.
 
-A strong <a href="/digital-marketing-foundation">digital marketing foundation</a> always rests on one thing: knowing exactly who you serve.
+A strong <a href="/blog/digital-marketing-foundation">digital marketing foundation</a> always rests on one thing: knowing exactly who you serve.
 
 ## What Is a Customer Persona?
 
@@ -219,7 +219,7 @@ Your:
 - Content marketing strategy
 - Ad targeting
 - Email messaging
-- <a href="/sales-funnel-strategy">Sales funnel</a>
+- <a href="/blog/sales-funnel-strategy">Sales funnel</a>
 - Lead magnets
 
 All depend on persona clarity.
@@ -233,7 +233,7 @@ With it, every marketing action becomes focused.
 Many businesses rely on guesswork instead of verified data. To strengthen credibility and results, combine:
 
 - CRM insights
-- <a href="/analytics-performance-tracking">Website analytics</a>
+- <a href="/blog/analytics-performance-tracking">Website analytics</a>
 - Sales call transcripts
 - Customer surveys
 - Social listening insights
@@ -243,7 +243,7 @@ Using multiple data sources increases reliability and supports an E-E-A-T aligne
 
 ## Conclusion
 
-When you define customer persona using <a href="/research-report-writing">structured research</a>, your marketing becomes measurable and efficient. Strong personas influence content creation, funnel structure, ad targeting, and <a href="/brand-positioning-strategy">brand positioning</a>. Businesses that rely on verified audience insights consistently outperform competitors relying on broad targeting methods.
+When you define customer persona using <a href="/blog/research-report-writing">structured research</a>, your marketing becomes measurable and efficient. Strong personas influence content creation, funnel structure, ad targeting, and <a href="/blog/brand-positioning-strategy">brand positioning</a>. Businesses that rely on verified audience insights consistently outperform competitors relying on broad targeting methods.
 
 <section class="post-references">
   <h2>References & Further Reading</h2>

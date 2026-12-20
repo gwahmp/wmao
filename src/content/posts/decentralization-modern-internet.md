@@ -84,7 +84,7 @@ The internet started as a decentralized idea. Over time, it became more centrali
 
 ## How the Internet Became Centralized Over Time
 
-In the early days, the internet felt open. Anyone could <a href="/build-business-website-guide">create a website</a>. Email worked between providers. No single company owned everything.
+In the early days, the internet felt open. Anyone could <a href="/blog/build-business-website-guide">create a website</a>. Email worked between providers. No single company owned everything.
 
 Then things changed.
 
@@ -205,7 +205,7 @@ Distributed ledgers store the same record across multiple independent systems, e
 
 A distributed ledger keeps records across many systems.
 
-<a href="/blockchain-technology-beginners-guide">Blockchain</a> is a common example:
+<a href="/blog/blockchain-technology-beginners-guide">Blockchain</a> is a common example:
 
 - Every participant holds a copy
 - Changes need group agreement
@@ -248,7 +248,7 @@ When data spreads:
 - Large data dumps become harder
 - Tracking becomes more limited
 
-<a href="/how-to-safeguard-digital-sanctity">Privacy</a> becomes a design choice, not a promise.
+<a href="/blog/how-to-safeguard-digital-sanctity">Privacy</a> becomes a design choice, not a promise.
 
 ### Stronger Security
 
@@ -278,7 +278,7 @@ Decentralization is not a future idea. It already exists.
 
 ### Cryptocurrencies
 
-<a href="/cryptocurrency-digital-economy">Cryptocurrencies</a> like <a href="/what-is-bitcoin-basics-guide">Bitcoin</a> prove that financial systems can operate independently of traditional banks, with transactions governed by transparent code. This decentralization ensures that no single person or organization can dictate or manipulate the network.
+<a href="/blog/cryptocurrency-digital-economy">Cryptocurrencies</a> like <a href="/blog/what-is-bitcoin-basics-guide">Bitcoin</a> prove that financial systems can operate independently of traditional banks, with transactions governed by transparent code. This decentralization ensures that no single person or organization can dictate or manipulate the network.
 
 Bitcoin showed that:
 

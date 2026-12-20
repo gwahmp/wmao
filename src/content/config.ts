@@ -35,11 +35,11 @@ const categorySchema = z.object({
   sidebar: z.string().optional() // Optional sidebar markdown/html
 });
 
-const categoriesCollection = defineCollection({
+const categoryCollection = defineCollection({
   schema: categorySchema,
 });
 
 export const collections = {
   posts: postsCollection,
-  categories: categoriesCollection, // ✅ Added
+  category: categoryCollection,
 };

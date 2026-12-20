@@ -65,7 +65,7 @@ For small businesses and startups, SEO can become a long-term growth engine when
 This complete SEO blueprint explains:
 
 - How search engines rank websites
-- How to <a href="/build-business-website-guide">build an SEO-friendly business website</a>
+- How to <a href="/blog/build-business-website-guide">build an SEO-friendly business website</a>
 - How to create content that ranks and converts
 - How technical SEO impacts visibility
 - How local businesses can dominate nearby searches
@@ -1470,7 +1470,7 @@ A few strong links can outperform hundreds of weak ones.
 
 #### Create Useful Resources
 
-<a href="/toolbox">Useful tools</a>, guides, and <a href="/research-report-writing">original research</a> naturally attract links.
+<a href="/toolbox">Useful tools</a>, guides, and <a href="/blog/research-report-writing">original research</a> naturally attract links.
 
 #### Guest Posting
 

@@ -30,7 +30,7 @@ faq:
    a: Small businesses can start with organic marketing, but combining it with selective paid campaigns can accelerate growth once systems are validated.
 
  - q: What metrics should be tracked for paid marketing?
-   a: Key metrics include cost per click, <a href="/conversion-rate-optimization">conversion rate</a>, customer acquisition cost, and return on ad spend.
+   a: Key metrics include cost per click, <a href="/blog/conversion-rate-optimization">conversion rate</a>, customer acquisition cost, and return on ad spend.
 
  - q: How does SEO fit into organic marketing?
    a: SEO improves search engine visibility, helping businesses attract consistent traffic without ongoing advertising payments.
@@ -66,7 +66,7 @@ Paid marketing gives speed.
 
 Organic marketing gives stability.
 
-A strong <a href="/digital-marketing-foundation">digital marketing foundation</a> usually includes both — but in the right balance.
+A strong <a href="/blog/digital-marketing-foundation">digital marketing foundation</a> usually includes both — but in the right balance.
 
 ## What Is Organic Marketing?
 
@@ -134,7 +134,7 @@ Focus more on organic marketing if:
 - You are building authority
 - You sell high-trust services (consulting, coaching, B2B)
 
-SEO and <a href="/content-marketing-strategy">content marketing</a> become your strongest assets here.
+SEO and <a href="/blog/content-marketing-strategy">content marketing</a> become your strongest assets here.
 
 For startups, organic marketing often forms the backbone of a digital marketing foundation.
 
@@ -148,7 +148,7 @@ Paid marketing works best when:
 - You have clear funnel and landing pages
 - You can track return on ad spend
 
-Running ads without a <a href="/sales-funnel-strategy">sales funnel</a> or landing page is risky.
+Running ads without a <a href="/blog/sales-funnel-strategy">sales funnel</a> or landing page is risky.
 
 Always test small before scaling.
 
@@ -167,7 +167,7 @@ This creates stability + speed.
 
 ## Real Example: Service-Based Startup
 
-Let’s say you run a <a href="/choose-best-digital-marketing-agency">digital marketing agency</a>.
+Let’s say you run a <a href="/blog/choose-best-digital-marketing-agency">digital marketing agency</a>.
 
 Your balanced plan could be:
 
@@ -225,7 +225,7 @@ A strategic combination often produces the most stable results.
 
 Use organic marketing when:
 
-- <a href="/brand-positioning-strategy">Building brand authority</a>
+- <a href="/blog/brand-positioning-strategy">Building brand authority</a>
 - Investing in long-term SEO
 - Creating educational content
 - Growing email lists gradually
@@ -235,7 +235,7 @@ Use paid marketing when:
 - Launching new products
 - Testing offers
 - Scaling validated funnels
-- <a href="/lead-generation-strategies">Generating short-term leads</a>
+- <a href="/blog/lead-generation-strategies">Generating short-term leads</a>
 
 Balancing both reduces dependency on a single traffic source.
 
@@ -265,12 +265,6 @@ A strong growth system does not rely solely on organic vs paid marketing. Instea
       </a>
       — Comprehensive overview of organic search optimization fundamentals.
     </li>
-    <li>
-      <a href="https://blog.hubspot.com/marketing/paid-vs-organic"
-         rel="noopener noreferrer nofollow">
-        HubSpot – Paid vs Organic Marketing
-      </a>
-      — Comparative insights on traffic acquisition and growth strategy.
-    </li>
+
   </ul>
 </section>

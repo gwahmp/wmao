@@ -24,7 +24,7 @@ faq:
   a: No. Most modern automation tools use visual builders where you connect apps with simple steps. You can build workflows without using any code.
 
 - q: How much does business automation cost?
-  a: Many tools start free or under $20 per month. The <a href="/reduce-business-expenses">money saved from reduced manual work</a> usually covers the cost within the first month.
+  a: Many tools start free or under $20 per month. The <a href="/blog/reduce-business-expenses">money saved from reduced manual work</a> usually covers the cost within the first month.
 
 - q: Can automation replace employees?
   a: Automation does not replace people. It removes boring, repeat tasks so your team can focus on creative, sales, and customer-focused work.
@@ -49,7 +49,7 @@ faq:
 
 The Day Everything Changed
 
-Ravi ran a small <a href="/choose-best-digital-marketing-agency">digital agency</a>.
+Ravi ran a small <a href="/blog/choose-best-digital-marketing-agency">digital agency</a>.
 He worked 12 hours a day.
 Yet projects were late, emails were missed, and invoices stayed unpaid.
 
@@ -58,7 +58,7 @@ One evening, he noticed something strange.
 He spent more time managing work than actually doing work.
 
 So he tried one small change.
-He set up an automatic email reply for <a href="/first-100-customers-guide">new client leads</a>.
+He set up an automatic email reply for <a href="/blog/first-100-customers-guide">new client leads</a>.
 
 The next week, his response time dropped from 10 hours to 2 minutes.
 
@@ -243,8 +243,8 @@ Now group similar tasks.
 | Area | Workflow Example |
 |------|------------------|
 | Sales | Lead form → CRM → Email → Call task |
-| <a href="/marketing">Marketing</a> | Blog post → Email → Social media |
-| <a href="/finance">Finance</a> | Invoice → Email → Reminder |
+| <a href="/blog/category/marketing">Marketing</a> | Blog post → Email → Social media |
+| <a href="/blog/category/finance">Finance</a> | Invoice → Email → Reminder |
 | Support | Ticket → Assign → Reply |
 
 Each group becomes one automation flow.
@@ -428,8 +428,8 @@ Form → CRM → Email → Task
 
 CRMs store leads, contacts, and deals.
 
-- **HubSpot** – Free CRM with <a href="/marketing-automation-systems">marketing automation</a> tools
-- **Zoho CRM** – <a href="/sales-secret-confidence-transfer">Flexible sales</a> CRM for growing businesses
+- **HubSpot** – Free CRM with <a href="/blog/marketing-automation-systems">marketing automation</a> tools
+- **Zoho CRM** – <a href="/blog/sales-secret-confidence-transfer">Flexible sales</a> CRM for growing businesses
 - **Freshsales** – Sales CRM for tracking customer pipelines
 
 **Automations**:
@@ -440,7 +440,7 @@ CRMs store leads, contacts, and deals.
 
 ### Email and Marketing Automation
 
-- **MailerLite** – <a href="/leadsleap-email-automation-series">Email marketing software</a> for small businesses
+- **MailerLite** – <a href="/blog/leadsleap-email-automation-series">Email marketing software</a> for small businesses
 - **Brevo** – Multichannel marketing platform with email SMS
 - **ActiveCampaign** – Marketing automation with advanced customer journeys
 

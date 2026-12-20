@@ -52,7 +52,7 @@ Confidence transfer is the hidden skill in sales that helps convert prospects by
 
 Let me start with a story.
 
-A few years ago, I launched a small digital course. I thought I did everything right - <a href="/build-business-website-guide">set up a slick website</a>, ran some ads, even offered a discount. But guess what? Crickets. Hardly any sales.
+A few years ago, I launched a small digital course. I thought I did everything right - <a href="/blog/build-business-website-guide">set up a slick website</a>, ran some ads, even offered a discount. But guess what? Crickets. Hardly any sales.
 
 I was frustrated. I kept wondering, "What's the best way to improve how I'm selling this?" But that was the wrong question. The better question was: "Why aren't people confident enough to buy?"
 
@@ -92,7 +92,7 @@ Would you share your email with someone suspicious online? Most likely not.
 
 Trust starts with credibility. Are you showing up consistently? Are you transparent about your values, expertise, and results?
 
-**Example**: A small skincare <a href="/conversion-rate-optimization">brand boosted conversions</a> by simply showing the founder's story and before/after results on their product page. People connected with the person behind the brand.
+**Example**: A small skincare <a href="/blog/conversion-rate-optimization">brand boosted conversions</a> by simply showing the founder's story and before/after results on their product page. People connected with the person behind the brand.
 
 **Pro tip**: Show your face. Share your journey. Use testimonials and case studies.
 
@@ -129,7 +129,7 @@ Let's simplify it further into clear, actionable steps.
 
 ### Build Confidence in You
 
-*   Share your personal story or <a href="/brand-positioning-strategy">brand mission</a>
+*   Share your personal story or <a href="/blog/brand-positioning-strategy">brand mission</a>
 *   Create consistent, valuable content ([blogs](/start-blogging-make-money), videos, social)
 *   Display real [testimonials and reviews](/leadsleap-social-reviews)
 *   Use trust signals like secure checkout, awards, or media features

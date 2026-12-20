@@ -140,7 +140,7 @@ Here are some common situations where people use research:
 - **Bloggers:** To publish accurate, useful and trustworthy articles.
 - **Government organisations:** To study public needs and prepare policies.
 
-For example, a company considering a permanent work-from-home policy should not make that decision based only on the manager's personal opinion. It should study employee performance, work quality, customer satisfaction and <a href="/reduce-business-expenses">business costs</a>.
+For example, a company considering a permanent work-from-home policy should not make that decision based only on the manager's personal opinion. It should study employee performance, work quality, customer satisfaction and <a href="/blog/reduce-business-expenses">business costs</a>.
 
 That is the practical value of research.
 
@@ -275,7 +275,7 @@ This is one of the most important stages of research.
 
 You may find thousands of web pages discussing remote working. However, not every page contains accurate information.
 
-A <a href="/start-blogging-make-money">personal blog</a>, a company advertisement, an employee survey and a peer-reviewed academic paper do not carry the same level of evidence.
+A <a href="/blog/start-blogging-make-money">personal blog</a>, a company advertisement, an employee survey and a peer-reviewed academic paper do not carry the same level of evidence.
 
 Therefore, you must carefully select your sources.
 
@@ -657,7 +657,7 @@ Researchers can then compare their performance.
 
 This method can help identify whether the working arrangement caused a change, provided the experiment controls other important factors.
 
-However, a company must consider employee consent, <a href="/how-to-safeguard-digital-sanctity">privacy</a>, fairness and practical working needs.
+However, a company must consider employee consent, <a href="/blog/how-to-safeguard-digital-sanctity">privacy</a>, fairness and practical working needs.
 
 ### Case study research
 
@@ -1478,7 +1478,7 @@ At first, the question appears to have a simple answer. However, when we examine
 
 The same principle applies to almost every research topic.
 
-Whether you are writing a school assignment, preparing a university paper, <a href="/online-business-struggle">studying a business problem</a> or publishing an informative blog post, follow a clear research process.
+Whether you are writing a school assignment, preparing a university paper, <a href="/blog/online-business-struggle">studying a business problem</a> or publishing an informative blog post, follow a clear research process.
 
 Start with a question. Find reliable evidence. Check the facts. Compare different findings. Analyse the information. Then write a conclusion that the evidence can support.
 

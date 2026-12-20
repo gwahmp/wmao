@@ -39,7 +39,7 @@ faq:
    a: No, both online and offline businesses use funnel principles to guide prospects from awareness to purchase decisions.
 
  - q: How often should a sales funnel be optimized?
-   a: Funnels should be reviewed monthly and optimized based on performance data to <a href="/conversion-rate-optimization">improve conversion rates</a> and customer retention.
+   a: Funnels should be reviewed monthly and optimized based on performance data to <a href="/blog/conversion-rate-optimization">improve conversion rates</a> and customer retention.
 ---
 
 ![Digital marketing team analyzing sales funnel stages from traffic to conversion with charts and funnel diagram in modern flat illustration style.](/assets/images/blog/sales-funnel-process-illustration.webp "Sales Funnel Process")
@@ -74,7 +74,7 @@ It usually has three core stages:
 - Consideration
 - Decision
 
-Some marketers break it into five stages, but for small businesses, these three are enough to build a strong <a href="/digital-marketing-foundation">digital marketing foundation</a>.
+Some marketers break it into five stages, but for small businesses, these three are enough to build a strong <a href="/blog/digital-marketing-foundation">digital marketing foundation</a>.
 
 ## Stage 1: Awareness (Top of Funnel – TOFU)
 
@@ -99,7 +99,7 @@ Best channels:
 - Blog posts
 - YouTube videos
 - Social media content
-- SEO <a href="/content-marketing-strategy">content marketing</a>
+- SEO <a href="/blog/content-marketing-strategy">content marketing</a>
 
 If you push sales here, people leave.
 
@@ -113,7 +113,7 @@ They are comparing solutions.
 
 They search things like:
 
-- “<a href="/choose-best-digital-marketing-agency">Best web design agency for startups</a>”
+- “<a href="/blog/choose-best-digital-marketing-agency">Best web design agency for startups</a>”
 - “Email marketing software comparison”
 - “Online fitness coach reviews”
 
@@ -180,7 +180,7 @@ This connects directly with:
 - Lead generation methods
 - Email marketing setup
 - Conversion optimization
-- <a href="/marketing-automation-systems">Marketing automation</a>
+- <a href="/blog/marketing-automation-systems">Marketing automation</a>
 
 Everything links together.
 

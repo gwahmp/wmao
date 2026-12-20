@@ -35,7 +35,7 @@ As someone who's run countless campaigns, I've learned that small changes, like 
 
 ![Create and display powerful advertising bars with LeadsLeap to capture attention, promote offers, and increase clicks without disrupting user experience.](/assets/images/blog/advertising-bar-ad-bar.webp "Advertising Bars in LeadsLeap")
 
-Discover how <span data-link="https://leadsleap.com?r=selvaklnc">LeadsLeap</span>'s advertising bars help marketers showcase offers seamlessly across web pages, boosting visibility and <a href="/conversion-rate-optimization">conversion rates</a>.
+Discover how <span data-link="https://leadsleap.com?r=selvaklnc">LeadsLeap</span>'s advertising bars help marketers showcase offers seamlessly across web pages, boosting visibility and <a href="/blog/conversion-rate-optimization">conversion rates</a>.
 
 What Is an Ad Bar?
 ------------------
@@ -76,7 +76,7 @@ Say you're promoting Product A through a tracked link. But now you also want to 
 *   Keep the original offer intact
 *   Display the new promo in the Ad Bar at the top
 
-This method mirrors what seasoned marketers do when <a href="/sales-funnel-strategy">running layered funnels</a>. Instead of risking audience fatigue with aggressive redirects or multiple follow-ups, they embed soft-touch promotional cues like these to maintain flow while multiplying exposure.
+This method mirrors what seasoned marketers do when <a href="/blog/sales-funnel-strategy">running layered funnels</a>. Instead of risking audience fatigue with aggressive redirects or multiple follow-ups, they embed soft-touch promotional cues like these to maintain flow while multiplying exposure.
 
 You now have dual promotions running from the same traffic, without cannibalizing your original campaign.
 
@@ -121,7 +121,7 @@ Best Practices for High-Performing Ad Bars
 *   Be relevant to your main offer: The more aligned the Ad Bar is to the main content, the higher your click-through rate.
 *   Test different angles: Switch up your Ad Bar messages to see what resonates best, just like you would with email subject lines or headlines.
 
-In my own campaigns, I've found that Ad Bars work best when combined with <a href="/brand-positioning-strategy">consistent branding</a> and offers aligned with user intent. Tools like these aren't just about more traffic, they're about smarter traffic handling. And that's what separates a good campaign from a great one.
+In my own campaigns, I've found that Ad Bars work best when combined with <a href="/blog/brand-positioning-strategy">consistent branding</a> and offers aligned with user intent. Tools like these aren't just about more traffic, they're about smarter traffic handling. And that's what separates a good campaign from a great one.
 
 Final Thoughts
 --------------
@@ -130,7 +130,7 @@ Final Thoughts
 
 If you're looking to squeeze more value out of your traffic without touching your existing campaigns, Ad Bars are a game-changer.
 
-In the next chapter, we'll explore **Forms Creation** and **Popup Creation** , the tool that powers your opt-in pages, helps you collect leads, design popups that feel helpful, not annoying, and get real results and kickstarts your email <a href="/automate-business-processes-guide">automation</a> through <span data-link="https://sendsteed.com/?r=selvaklnc">SendSteed</span>.
+In the next chapter, we'll explore **Forms Creation** and **Popup Creation** , the tool that powers your opt-in pages, helps you collect leads, design popups that feel helpful, not annoying, and get real results and kickstarts your email <a href="/blog/automate-business-processes-guide">automation</a> through <span data-link="https://sendsteed.com/?r=selvaklnc">SendSteed</span>.
 
 
 Table of Contents

@@ -79,11 +79,11 @@ That means you must:
 - Capture their information
 - Follow up
 - Build trust
-- Guide them through your <a href="/sales-funnel-strategy">sales funnel</a>
+- Guide them through your <a href="/blog/sales-funnel-strategy">sales funnel</a>
 
 Lead generation is the bridge between traffic and sales.
 
-It strengthens your <a href="/digital-marketing-foundation">digital marketing foundation</a>.
+It strengthens your <a href="/blog/digital-marketing-foundation">digital marketing foundation</a>.
 
 ## High-Converting Lead Generation Methods
 
@@ -131,7 +131,7 @@ Remove distractions.
 
 One page. One goal.
 
-This directly connects to <a href="/conversion-rate-optimization">conversion optimization</a>, which we will discuss next.
+This directly connects to <a href="/blog/conversion-rate-optimization">conversion optimization</a>, which we will discuss next.
 
 ### Pop-ups (Used Smartly)
 
@@ -242,7 +242,7 @@ After someone joins your list, you must:
 - Present offer
 - Follow up
 
-This is where <a href="/email-marketing-strategy">email marketing</a> and <a href="/marketing-automation-systems">marketing automation</a> become powerful.
+This is where <a href="/blog/email-marketing-strategy">email marketing</a> and <a href="/blog/marketing-automation-systems">marketing automation</a> become powerful.
 
 Without follow-up, most leads go cold.
 
@@ -297,20 +297,6 @@ Sustainable growth depends on effective lead generation methods that attract the
   </p>
 
   <ul>
-    <li>
-      <a href="https://blog.hubspot.com/marketing/lead-generation"
-         rel="noopener noreferrer nofollow">
-        HubSpot – Lead Generation Guide
-      </a>
-      — Comprehensive overview of proven lead capture and nurturing strategies.
-    </li>
-    <li>
-      <a href="https://neilpatel.com/blog/lead-generation-strategies/"
-         rel="noopener noreferrer nofollow">
-        Neil Patel – Lead Generation Strategies
-      </a>
-      — Practical tactics for improving conversion rates and prospect acquisition.
-    </li>
     <li>
       <a href="https://www.wordstream.com/lead-generation"
          rel="noopener noreferrer nofollow">

@@ -32,7 +32,7 @@ faq:
 
 - q: What challenges do Navratna Companies face?
   a: |
-    <p>Challenges include bureaucratic oversight, global competition, and the <a href="/raise-funding-options-business">need for significant investment</a> in technological upgrades to stay competitive.</p>
+    <p>Challenges include bureaucratic oversight, global competition, and the <a href="/blog/raise-funding-options-business">need for significant investment</a> in technological upgrades to stay competitive.</p>
 
 - q: How do Navratna Companies impact India's economy?
   a: |
@@ -209,7 +209,7 @@ Navratna Companies and Their Presence in the Stock Market
 
 ### Stock Market Presence of Navratna Companies
 
-Many Navratna Companies are listed on the [Indian stock exchanges](/stock-market-basic-understanding) like the NSE (National Stock Exchange) and BSE (Bombay Stock Exchange). Examples include Oil India Limited (OIL), Engineers India Limited (EIL), and Bharat Electronics Limited (BEL). These stocks are popular among <a href="/top-investors">investors</a> due to their stability and consistent performance.
+Many Navratna Companies are listed on the [Indian stock exchanges](/stock-market-basic-understanding) like the NSE (National Stock Exchange) and BSE (Bombay Stock Exchange). Examples include Oil India Limited (OIL), Engineers India Limited (EIL), and Bharat Electronics Limited (BEL). These stocks are popular among <a href="/blog/top-investors">investors</a> due to their stability and consistent performance.
 
 ### Benefits for Shareholders
 

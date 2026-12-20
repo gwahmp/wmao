@@ -32,7 +32,7 @@ Let's break it down and keep it simple - because personal finance should be some
 *   How to create your personal finance plan step-by-step
 *   Best tools, apps, and PDFs to learn money management for free
 
-**Disclaimer**: The author, [Selvakumaran Krishnan](https://sk.wikimint.com), is not a licensed financial advisor but shares insights as a personal finance enthusiast and blogger. This article is meant for general knowledge and educational use only. While the information provided is <a href="/research-report-writing">carefully researched</a>, tax rules and financial laws can change and may differ based on your unique situation. It's always best to double-check details and speak with a certified tax professional or financial advisor before making any money-related decisions.
+**Disclaimer**: The author, [Selvakumaran Krishnan](https://sk.wikimint.com), is not a licensed financial advisor but shares insights as a personal finance enthusiast and blogger. This article is meant for general knowledge and educational use only. While the information provided is <a href="/blog/research-report-writing">carefully researched</a>, tax rules and financial laws can change and may differ based on your unique situation. It's always best to double-check details and speak with a certified tax professional or financial advisor before making any money-related decisions.
 
 Why Is Understanding Personal Finance Important?
 ------------------------------------------------

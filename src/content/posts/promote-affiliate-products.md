@@ -23,7 +23,7 @@ faq:
   a: '<p>If you are new and lack personal results, you can leverage testimonials or case studies from others who used the product. Get permission or use public information ethically. Be honest about your own journey too.</p>'
 
 - q: Do I necessarily need a blog or website to start affiliate marketing?
-  a: '<p>No, but <a href="/build-business-website-guide">having a basic website</a> or landing page improves your success. A website lets you publish presell content, collect emails, and build credibility. You can also use free platforms like systeme.io or ConvertKit to start.</p>'
+  a: '<p>No, but <a href="/blog/build-business-website-guide">having a basic website</a> or landing page improves your success. A website lets you publish presell content, collect emails, and build credibility. You can also use free platforms like systeme.io or ConvertKit to start.</p>'
 
 - q: How much time does it typically take to start earning through affiliate marketing?
   a: '<p>It depends on strategy, consistency, and niche. Some see results in weeks, others in months. Focus on building trust and growing your email list. Once your system is set, earnings become more predictable.</p>'
@@ -143,7 +143,7 @@ Because when someone gives you their email, you get a second chance. And a third
 
 ### The Email Funnel Strategy
 
-Let's look at a simple affiliate <a href="/sales-funnel-strategy">email funnel</a>:
+Let's look at a simple affiliate <a href="/blog/sales-funnel-strategy">email funnel</a>:
 
 #### Squeeze Page (Opt-In):
 
@@ -213,7 +213,7 @@ Let's back all this up with some data:
 
 *   81% of brands run affiliate programs (Rakuten).
 *   [16% of all e-commerce sales come from affiliates](https://www.hostinger.in/tutorials/affiliate-marketing-statistics).
-*   Emails that follow up after the first contact can <a href="/conversion-rate-optimization">increase conversions</a> by 40%.
+*   Emails that follow up after the first contact can <a href="/blog/conversion-rate-optimization">increase conversions</a> by 40%.
 *   The average affiliate earns around $50,000/year, but [top performers make 6-7 figures](https://www.outbrain.com/blog/affiliate-marketing/).
 
 These numbers show it's not just about luck - it's about strategy.
@@ -223,7 +223,7 @@ Recap: Key Takeaways
 
 *   Presell, don't sell. Speak from experience, not like a salesperson.
 *   Build an email list. It's your long-term affiliate asset.
-*   Create simple landing pages. Leverage them to deliver value and <a href="/lead-generation-strategies">attract potential leads</a>.
+*   Create simple landing pages. Leverage them to deliver value and <a href="/blog/lead-generation-strategies">attract potential leads</a>.
 *   Use email to build trust. Follow up with helpful, honest insights.
 *   Leverage social proof. Share real results from real people.
 

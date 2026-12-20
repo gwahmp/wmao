@@ -14,21 +14,21 @@ async function fetchPosts() {
 }
 
 function renderPost(post) {
-let rawImage = "";
+  let rawImage = "";
 
-if (post.data && post.data.image) {
-  rawImage = post.data.image;
-} else if (post.image) {
-  rawImage = post.image;
-}
+  if (post.data && post.data.image) {
+    rawImage = post.data.image;
+  } else if (post.image) {
+    rawImage = post.image;
+  }
 
-const imageSrc = rawImage && rawImage.trim() !== ""
-  ? (rawImage.startsWith("http")
+  const imageSrc = rawImage && rawImage.trim() !== ""
+    ? (rawImage.startsWith("http")
       ? rawImage
       : `/assets/images/blog/320/${rawImage}`)
-  : "/assets/images/business-motivation-marketing-strategy-personal-finance-strategy.webp";
+    : "/assets/images/business-motivation-marketing-strategy-personal-finance-strategy.webp";
 
-return `
+  return `
   <li class="grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-10 max-w-7xl mx-auto">
     <div class="col-span-12 md:col-span-4">
       <img loading="lazy" src="${imageSrc}" 
@@ -37,7 +37,7 @@ return `
     </div>
     <div class="col-span-12 md:col-span-8">
       
-        <a href="/${post.slug}" class="hover:text-wmblue">
+        <a href="/blog/${post.slug}" class="hover:text-wmblue">
           <h3 class="text-xl font-medium mb-1 text-black line-clamp-2">
           ${post.title || ""}
         </h3>

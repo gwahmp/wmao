@@ -40,7 +40,7 @@ Now, let's explore strategies to develop and hone these key components of negoti
 
 ### 1\. Prepare Thoroughly
 
-Preparation is the foundation of successful negotiation. <a href="/research-report-writing">Start by researching</a> the other party's background, objectives, and any potential pain points. Understand your own priorities and what you're willing to concede. Develop a clear strategy and a list of key talking points or objectives you want to achieve during the negotiation.
+Preparation is the foundation of successful negotiation. <a href="/blog/research-report-writing">Start by researching</a> the other party's background, objectives, and any potential pain points. Understand your own priorities and what you're willing to concede. Develop a clear strategy and a list of key talking points or objectives you want to achieve during the negotiation.
 
 ### 2\. Practice Active Listening
 

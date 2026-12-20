@@ -24,7 +24,7 @@ Morgan Housel begins the book with a bold statement: financial success is not al
 
 Think about it - two people can earn the same amount. One builds wealth, and the other struggles financially. The difference? Mindset and habits.
 
-This sets the stage for the entire book. The 20 short chapters aren't about spreadsheets and investment formulas. They're about how emotions, ego, luck, and <a href="/patience-investing-wealth-growth">patience</a> influence our financial lives.
+This sets the stage for the entire book. The 20 short chapters aren't about spreadsheets and investment formulas. They're about how emotions, ego, luck, and <a href="/blog/patience-investing-wealth-growth">patience</a> influence our financial lives.
 
 Let's dive into each chapter and pull out the gold.
 
@@ -64,7 +64,7 @@ Housel shares a striking point here: when you were born might be more important 
 
 *   **If you were born in 1950**, you likely experienced inflation in the 1970s and might favor hard assets like gold or real estate.
 *   **Born in the 1980s?** You probably saw tech booms, recessions, and low-interest rates - and may be more open to index investing or entrepreneurship.
-*   **Gen Z**, growing up in an era of <a href="/cryptocurrency-digital-economy">crypto</a>, student loan debt, and digital wealth trends, might prioritize side hustles, NFTs, or [online income](/best-online-business-ideas).
+*   **Gen Z**, growing up in an era of <a href="/blog/cryptocurrency-digital-economy">crypto</a>, student loan debt, and digital wealth trends, might prioritize side hustles, NFTs, or [online income](/best-online-business-ideas).
 
 That means someone saving aggressively might look paranoid to others. Someone investing in risky assets may seem foolish. But they're all responding to their reality.
 
@@ -212,7 +212,7 @@ This chapter highlights one of the most misunderstood yet powerful concepts in f
 
 Warren Buffett started investing at age 10 and is still going strong in his 90s. More than 99% of Buffett's wealth came after his 50th birthday. It wasn't just strategy - it was time.
 
-That's over **80 years of <a href="/compounding-effect-build-wealth">compounding</a>** - and that's where the real magic happened.
+That's over **80 years of <a href="/blog/compounding-effect-build-wealth">compounding</a>** - and that's where the real magic happened.
 
 ### Why Compounding Is So Powerful
 
@@ -930,7 +930,7 @@ These emotional reactions can **turn a temporary problem into a permanent setbac
 
 Think back to the early days of the COVID-19 pandemic in 2020.
 
-Markets crashed, fear was everywhere - and many <a href="/top-investors">investors</a> sold off their portfolios in panic.
+Markets crashed, fear was everywhere - and many <a href="/blog/top-investors">investors</a> sold off their portfolios in panic.
 
 But those who held on (or even invested more) saw huge gains in the following months.
 

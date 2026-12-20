@@ -39,7 +39,7 @@ faq:
    a: Avoid overcomplicating workflows, neglecting segmentation, ignoring analytics, and sending excessive automated messages.
 
  - q: How does automation impact ROI?
-   a: Proper automation increases efficiency, <a href="/conversion-rate-optimization">improves conversion rates</a>, and reduces operational costs, strengthening overall return on investment.
+   a: Proper automation increases efficiency, <a href="/blog/conversion-rate-optimization">improves conversion rates</a>, and reduces operational costs, strengthening overall return on investment.
 ---
 
 ![Digital marketing team reviewing automated email workflows and CRM dashboard with audience segmentation and performance charts in flat illustration style.](/assets/images/blog/marketing-automation-workflow-visual.webp "Marketing Automation Setup")
@@ -131,7 +131,7 @@ Example:
 - <b>Day 5</b>: Case study
 - <b>Day 7</b>: Offer
 
-This moves leads through your <a href="/sales-funnel-strategy">sales funnel</a> automatically.
+This moves leads through your <a href="/blog/sales-funnel-strategy">sales funnel</a> automatically.
 
 ### Lead Scoring
 
@@ -181,7 +181,7 @@ Start with:
 - Landing page builder
 - Analytics tracking
 
-<b>Step 1</b>: <a href="/lead-generation-strategies">Capture lead</a><br/>
+<b>Step 1</b>: <a href="/blog/lead-generation-strategies">Capture lead</a><br/>
 <b>Step 2</b>: Send automated email<br/>
 <b>Step 3</b>: Track clicks<br/>
 <b>Step 4</b>: Send offer<br/>
@@ -247,7 +247,7 @@ Smart automation enhances user experience rather than replacing human connection
 
 ## Conclusion
 
-Businesses that invest in marketing automation setup create predictable growth systems. Automation supports faster response times, structured follow-up, and better resource allocation. When combined with <a href="/analytics-performance-tracking">analytics</a> and segmentation, it strengthens long-term marketing performance.
+Businesses that invest in marketing automation setup create predictable growth systems. Automation supports faster response times, structured follow-up, and better resource allocation. When combined with <a href="/blog/analytics-performance-tracking">analytics</a> and segmentation, it strengthens long-term marketing performance.
 
 <section class="post-references">
   <h2>References & Further Reading</h2>

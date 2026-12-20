@@ -679,7 +679,7 @@ Turnaround stocks
 Turnaround-to-growth stocks
 Some value stocks
 
-These need <a href="/research-report-writing">careful research</a> because a recovery can fail.
+These need <a href="/blog/research-report-writing">careful research</a> because a recovery can fail.
 
 ### If you accept high risk for high possible returns
 
@@ -804,14 +804,7 @@ That is where better investing decisions begin.
       — Provides the market-cap ranking framework used for large-cap, mid-cap
       and small-cap companies in mutual fund classification.
     </li>
-    <li>
-      <a href="https://www.nseindia.com/static/invest/how-to-invest-in-capital-market"
-         target="_blank" rel="noopener noreferrer nofollow">
-        NSE India — Investor Educational Material
-      </a>
-      — Offers learning resources on shares, buying and selling, dividends,
-      demat accounts and capital market basics.
-    </li>
+
     <li>
       <a href="https://www.nseindia.com/static/invest/first-time-investor-getting-started"
          target="_blank" rel="noopener noreferrer nofollow">

@@ -105,7 +105,7 @@ faq:
   <p>With a significant workforce in Chennai, <a href="https://www.cognizant.com/in/en">Cognizant</a> continues to be a high paid IT company in Chennai and a go-to employer for many.</p>
   
   <ul>
-    <li><b>Why it's notable</b>: Large client base in healthcare and <a href="/finance">finance</a> sectors.</li>
+    <li><b>Why it's notable</b>: Large client base in healthcare and <a href="/blog/category/finance">finance</a> sectors.</li>
     <li><b>Focus areas</b>: Cloud services, AI, data analytics, and IT consulting.</li>
   </ul>
   
@@ -162,11 +162,11 @@ faq:
 <p>Its Chennai offices at Ascendas IT Park and DLF Cyber City serve as centers of excellence for cloud transformation, cybersecurity, and next-gen IT strategy, making LTI a trusted technology partner for enterprises worldwide.</p>
   
   <h3>Capgemini</h3>
-  <p><span data-link="https://www.capgemini.com/">Capgemini</span>, a global IT leader from France, operates one of its key delivery centers in Chennai, offering cutting-edge cloud computing, AI, and cybersecurity services. With a strong focus on digital transformation and data analytics, Capgemini partners with top-tier clients in banking, telecom, and automotive sectors. Its Chennai offices in Navalur and Siruseri serve as major hubs for innovation, <a href="/research-report-writing">research</a>, and IT consulting.</p>
+  <p><span data-link="https://www.capgemini.com/">Capgemini</span>, a global IT leader from France, operates one of its key delivery centers in Chennai, offering cutting-edge cloud computing, AI, and cybersecurity services. With a strong focus on digital transformation and data analytics, Capgemini partners with top-tier clients in banking, telecom, and automotive sectors. Its Chennai offices in Navalur and Siruseri serve as major hubs for innovation, <a href="/blog/research-report-writing">research</a>, and IT consulting.</p>
   
   
   <h3>Kissflow</h3>
-  <p>A leader in <a href="/automate-business-processes-guide">workflow automation</a>, <span data-link="https://kissflow.com/">Kissflow</span> has emerged as one of the good IT companies in Chennai for job seekers who want startup agility with enterprise maturity.</p>
+  <p>A leader in <a href="/blog/automate-business-processes-guide">workflow automation</a>, <span data-link="https://kissflow.com/">Kissflow</span> has emerged as one of the good IT companies in Chennai for job seekers who want startup agility with enterprise maturity.</p>
  
   <h3>Mindtree</h3>
   <p><span data-link="https://www.ltimindtree.com/">Mindtree</span>, a part of Larsen & Toubro Infotech, is a top-tier IT services company with a strong base in Chennai's technology ecosystem. Known for its digital transformation expertise, Mindtree delivers scalable solutions across enterprise cloud services, AI and analytics, and customer experience design. The company partners with global clients in sectors like BFSI, retail, and manufacturing, helping them modernize through automation and data-driven insights.</p>
@@ -180,7 +180,7 @@ faq:
   <p>Headquartered in Chennai, <span data-link="https://www.ramco.com/">Ramco Systems</span> is known for its cloud-based ERP solutions. It's a leader in enterprise software, offering opportunities in software development, cloud infrastructure, and IT consulting, especially valuable for freshers entering the SaaS and ERP space.</p>
 
 <h3>Zensar Technologies</h3>
-  <p><span data-link="https://www.zensar.com/">Zensar Technologies</span> operates from its Chennai location with a strong focus on digital transformation and cloud-based services. The company provides exciting roles for freshers in software development, <a href="/analytics-performance-tracking">data analytics</a>, and IT consulting across global projects.</p>
+  <p><span data-link="https://www.zensar.com/">Zensar Technologies</span> operates from its Chennai location with a strong focus on digital transformation and cloud-based services. The company provides exciting roles for freshers in software development, <a href="/blog/analytics-performance-tracking">data analytics</a>, and IT consulting across global projects.</p>
 
 <h3>Virtusa</h3>
   <p><span data-link="https://www.virtusa.com/">Virtusa</span> is a global digital engineering and IT services company with a key office in Chennai. Known for its work in enterprise application development, cloud transformation, and AI, it offers excellent career paths for freshers in both software and consulting roles.</p>
@@ -243,7 +243,7 @@ faq:
 <p>Lister Technologies in Chennai focuses on digital enablement, software development, and knowledge process outsourcing. With a strong tech stack and client base, the company welcomes freshers into roles in software engineering and digital consulting.</p>
 
 <h3>Pentafox Technologies</h3>
-<p>Pentafox Technologies is a Chennai-based IT company that builds scalable digital platforms and cloud-native applications. It's ideal for freshers wanting to grow in software development, <a href="/digital-marketing-foundation">digital marketing</a>, or cloud transformation solutions.</p>
+<p>Pentafox Technologies is a Chennai-based IT company that builds scalable digital platforms and cloud-native applications. It's ideal for freshers wanting to grow in software development, <a href="/blog/digital-marketing-foundation">digital marketing</a>, or cloud transformation solutions.</p>
 
 <h3>Inspirisys Solutions</h3>
 <p>Inspirisys Solutions, headquartered in Chennai, delivers a broad range of IT services including cloud infrastructure, product engineering, and cybersecurity. The company actively recruits freshers looking to break into tech roles across enterprise IT solutions.</p>

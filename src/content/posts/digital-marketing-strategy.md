@@ -167,7 +167,7 @@ He posted daily quotes. He boosted random posts. He changed website banners ever
 
 ### What is the goal?
 
-A <a href="/digital-marketing-foundation">digital marketing foundation</a> always starts with strategy.
+A <a href="/blog/digital-marketing-foundation">digital marketing foundation</a> always starts with strategy.
 
 Without strategy, marketing becomes noise.
 
@@ -176,7 +176,7 @@ What is a Digital Marketing Strategy?
 
 A digital marketing strategy is a step-by-step plan that helps businesses promote their products or services online. It involves setting goals, identifying your audience, selecting the right marketing channels, and continuously optimizing for better results.
 
-Think of it as a roadmap. Without a clear direction, your efforts may not yield the desired outcomes. A well-defined strategy ensures that every action you take contributes to your overall <a href="/online-business-struggle">business objectives</a>.
+Think of it as a roadmap. Without a clear direction, your efforts may not yield the desired outcomes. A well-defined strategy ensures that every action you take contributes to your overall <a href="/blog/online-business-struggle">business objectives</a>.
 
 A digital marketing strategy is a structured plan that connects:
 
@@ -204,7 +204,7 @@ For now, let’s build the core.
 
 *   **Avoids Wasted Efforts**: Without a strategy, you might spend money on ineffective campaigns.
 *   **Ensures Consistency**: Your brand messaging stays uniform across different channels.
-*   **Improves ROI**: Targeted marketing leads to <a href="/conversion-rate-optimization">higher conversion rates</a> and better returns.
+*   **Improves ROI**: Targeted marketing leads to <a href="/blog/conversion-rate-optimization">higher conversion rates</a> and better returns.
 *   **Helps Track Performance**: With clear goals, you can measure what's working and what's not.
 
 Step 1: Define Your Business Goals
@@ -213,9 +213,9 @@ Step 1: Define Your Business Goals
 Before you start any campaign, you need a clear goal. Ask yourself:
 
 *   Do I want to increase website traffic?
-*   Am I looking to <a href="/lead-generation-strategies">generate more leads</a>?
+*   Am I looking to <a href="/blog/lead-generation-strategies">generate more leads</a>?
 *   Do I need to boost sales?
-*   Am I focusing on <a href="/brand-positioning-strategy">brand awareness</a>?
+*   Am I focusing on <a href="/blog/brand-positioning-strategy">brand awareness</a>?
 
 Do not say “I want more sales.”
 
@@ -233,7 +233,7 @@ Clear goals help you choose the right marketing channels.
 For example:
 
 - If you want quick leads → paid ads may help
-- If you want long-term traffic → SEO and <a href="/content-marketing-strategy">content marketing</a> work better
+- If you want long-term traffic → SEO and <a href="/blog/content-marketing-strategy">content marketing</a> work better
 - If you want repeat customers → email marketing is powerful
 
 ### Setting SMART Goals
@@ -270,7 +270,7 @@ Ravi realized his ideal clients were:
 
 - Startup founders
 - 25–40 years old
-- Need branding and <a href="/build-business-website-guide">website</a>
+- Need branding and <a href="/blog/build-business-website-guide">website</a>
 - Active on LinkedIn
 - Research before hiring
 
@@ -401,7 +401,7 @@ It must support:
 
 For example:
 
-- **Blog post**: “<a href="/choose-best-digital-marketing-agency">How to choose a branding agency</a>” (awareness)
+- **Blog post**: “<a href="/blog/choose-best-digital-marketing-agency">How to choose a branding agency</a>” (awareness)
 - **Case study**: “How we helped X startup grow 200%” (consideration)
 - **Landing page** with offer (decision)
 
@@ -419,7 +419,7 @@ Your funnel should include:
 - Conversion offer
 - Retention strategy
 
-A <a href="/sales-funnel-strategy">funnel-based approach</a> strengthens your practical marketing strategy by turning attention into revenue.
+A <a href="/blog/sales-funnel-strategy">funnel-based approach</a> strengthens your practical marketing strategy by turning attention into revenue.
 
 Step 6: Set KPIs, Track Performance, Measure and Optimize Your Strategy
 ------------------------------------------
@@ -518,13 +518,7 @@ Ready to take action? Start implementing these steps today and watch your busine
       </a>
       — Research-based insights on planning and measuring digital marketing performance.
     </li>
-    <li>
-      <a href="https://blog.hubspot.com/marketing/marketing-plan-template"
-         rel="noopener noreferrer nofollow">
-        HubSpot – Marketing Plan Guide
-      </a>
-      — Practical framework for developing structured marketing plans and campaigns.
-    </li>
+
     <li>
       <a href="https://www.forbes.com/sites/forbesagencycouncil/"
          rel="noopener noreferrer nofollow">

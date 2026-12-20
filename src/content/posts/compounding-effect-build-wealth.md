@@ -48,13 +48,13 @@ faq:
 
 Imagine planting a tiny seed. On day one, nothing seems to happen. After a week, still nothing. But months later, you see roots, branches, and fruit. Wealth often grows the same way.
 
-Many people chase quick money. They look for shortcuts in <a href="/cryptocurrency-digital-economy">cryptocurrencies</a>, stocks, or <a href="/best-online-business-ideas">online income</a>. Most give up when results feel slow. Yet, the people who stay calm and steady often win. The reason is simple: the compounding effect.
+Many people chase quick money. They look for shortcuts in <a href="/blog/cryptocurrency-digital-economy">cryptocurrencies</a>, stocks, or <a href="/blog/best-online-business-ideas">online income</a>. Most give up when results feel slow. Yet, the people who stay calm and steady often win. The reason is simple: the compounding effect.
 
-Compounding is not loud. It does not promise overnight success. Still, it has helped long-term <a href="/top-investors">investors</a>, business owners, and even freelancers build lasting wealth. This article explains compounding in a clear, story-like way, without heavy terms. By the end, you will see why compounding is the most powerful system in <a href="/investment-strategies-future-growth">investing</a> and income growth.
+Compounding is not loud. It does not promise overnight success. Still, it has helped long-term <a href="/blog/top-investors">investors</a>, business owners, and even freelancers build lasting wealth. This article explains compounding in a clear, story-like way, without heavy terms. By the end, you will see why compounding is the most powerful system in <a href="/blog/investment-strategies-future-growth">investing</a> and income growth.
 
 ## What Is Compounding in Simple Words?
 
-Compounding means earning returns on your original money plus the returns you already earned. The compounding effect in long-term investing works like <a href="/passive-income-ideas">passive income</a>, where your money keeps growing on its own and slowly adds to your <a href="/calculate-net-worth-guide">net worth</a> over time.
+Compounding means earning returns on your original money plus the returns you already earned. The compounding effect in long-term investing works like <a href="/blog/passive-income-ideas">passive income</a>, where your money keeps growing on its own and slowly adds to your <a href="/blog/calculate-net-worth-guide">net worth</a> over time.
 
 Here is a simple example:
 
@@ -69,7 +69,7 @@ This cycle repeats again and again. Over time, growth speeds up without extra ef
 
 ## Why Compounding Feels Slow at First
 
-Most people quit early because compounding tests <a href="/patience-investing-wealth-growth">patience</a>.
+Most people quit early because compounding tests <a href="/blog/patience-investing-wealth-growth">patience</a>.
 
 In the early years:
 
@@ -87,7 +87,7 @@ A study by Fidelity showed that many of their best-performing accounts belonged 
 
 ## The Compounding Effect in the Stock Market
 
-The <a href="/stock-market-basic-understanding">stock market</a> is one of the clearest examples of compounding at work.
+The <a href="/blog/stock-market-basic-understanding">stock market</a> is one of the clearest examples of compounding at work.
 
 ### Long-Term Stock Returns
 
@@ -103,7 +103,7 @@ Most of the growth happens in the last decade.
 
 ### Dividends Make Compounding Stronger
 
-When <a href="/dividend-stock-market-investment-wealth-strategy">dividends</a> are reinvested, they buy more shares. Those shares then pay more dividends. This loop adds fuel to compounding.
+When <a href="/blog/dividend-stock-market-investment-wealth-strategy">dividends</a> are reinvested, they buy more shares. Those shares then pay more dividends. This loop adds fuel to compounding.
 
 Many long-term investors focus less on timing the market and more on staying invested.
 
@@ -121,7 +121,7 @@ Some crypto platforms also offer staking rewards. When rewards are added back to
 
 Crypto carries risk. Compounding does not remove risk. It works best when paired with:
 
-- <a href="/research-report-writing">Proper research</a>
+- <a href="/blog/research-report-writing">Proper research</a>
 - Risk control
 - Long-term thinking
 
@@ -129,7 +129,7 @@ Never invest money you cannot afford to lose.
 
 ## Compounding Beyond Investing: Income and Skills
 
-Compounding is not limited to <a href="/money">money</a>. It works in <a href="/skills">skills</a>, audience building, and online income.
+Compounding is not limited to <a href="/blog/category/money">money</a>. It works in <a href="/blog/category/skills">skills</a>, audience building, and online income.
 
 ### For Freelancers and Solopreneurs
 
@@ -212,9 +212,9 @@ For entrepreneurs, compounding shows up in systems.
 
 - Better processes save time daily
 - Saved time goes into growth
-- Growth <a href="/brand-positioning-strategy">builds brand trust</a>
+- Growth <a href="/blog/brand-positioning-strategy">builds brand trust</a>
 
-Small daily improvements stack up. Over years, they separate stable <a href="/business">businesses</a> from struggling ones.
+Small daily improvements stack up. Over years, they separate stable <a href="/blog/category/business">businesses</a> from struggling ones.
 
 ## The Quiet Power That Rewards Patience
 

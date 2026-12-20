@@ -46,11 +46,11 @@ faq:
 
 ## Introduction: A Quiet Lesson from a Noisy Market
 
-I still remember a small café owner who once told me his biggest money regret. He did not lose money in business. He lost it by rushing his investments. He bought stocks during hype, sold them during fear, and repeated the same story with <a href="/cryptocurrency-digital-economy">cryptocurrency</a>. Years later, he learned one simple truth: patience matters more than speed.
+I still remember a small café owner who once told me his biggest money regret. He did not lose money in business. He lost it by rushing his investments. He bought stocks during hype, sold them during fear, and repeated the same story with <a href="/blog/cryptocurrency-digital-economy">cryptocurrency</a>. Years later, he learned one simple truth: patience matters more than speed.
 
 This story is not rare. Business owners, freelancers, solopreneurs, and side hustle builders often look at investing as a quick way to grow income. Social media shows overnight gains, while news headlines shout about market crashes. In between all this noise, patience quietly does its job.
 
-Whether you invest in the <a href="/stock-market-basic-understanding">stock market</a> or <a href="/best-crypto-investments">cryptocurrency</a>, patience plays a key role in long-term success. This article explains why waiting, holding, and staying calm often bring better results than fast moves and emotional trades.
+Whether you invest in the <a href="/blog/stock-market-basic-understanding">stock market</a> or <a href="/blog/best-crypto-investments">cryptocurrency</a>, patience plays a key role in long-term success. This article explains why waiting, holding, and staying calm often bring better results than fast moves and emotional trades.
 
 ## What Patience Really Means in Investing
 
@@ -62,7 +62,7 @@ Patience in investing does not mean doing nothing forever. It means giving your 
 - Allowing compound growth to work
 - Trusting your plan instead of daily price changes
 
-Many new investors think smart investing means constant action. In reality, <a href="/investment-strategies-future-growth">smart investing</a> often means fewer decisions, not more.
+Many new investors think smart investing means constant action. In reality, <a href="/blog/investment-strategies-future-growth">smart investing</a> often means fewer decisions, not more.
 
 ## A Short History Lesson: Time Beats Timing
 
@@ -83,11 +83,11 @@ Impatience is expensive. It shows up in many ways.
 
 ### Chasing Fast Profits
 
-<a href="/top-investors">Many investors</a> buy assets only because prices are rising fast. This behavior often leads to buying at high prices. When prices fall, fear takes over, and they sell at a loss.
+<a href="/blog/top-investors">Many investors</a> buy assets only because prices are rising fast. This behavior often leads to buying at high prices. When prices fall, fear takes over, and they sell at a loss.
 
 ### Overtrading
 
-Frequent buying and selling increases fees and taxes. Over time, these small costs add up and eat into profits. So, consider to <a href="/tax-saving-legal-guide">save taxes</a> and other possible expenses.
+Frequent buying and selling increases fees and taxes. Over time, these small costs add up and eat into profits. So, consider to <a href="/blog/tax-saving-legal-guide">save taxes</a> and other possible expenses.
 
 ### Emotional Decisions
 
@@ -97,7 +97,7 @@ A study by DALBAR showed that average investors earn much lower returns than the
 
 ## The Power of Compounding: Patience in Action
 
-The real strength of <a href="/compounding-effect-build-wealth">compounding</a> shows up when you give your money plenty of time to grow.
+The real strength of <a href="/blog/compounding-effect-build-wealth">compounding</a> shows up when you give your money plenty of time to grow.
 
 Let us take a simple example:
 
@@ -130,11 +130,11 @@ Crypto markets test patience more than stocks.
 
 ### High Volatility Is Normal
 
-<a href="/what-is-bitcoin-basics-guide">Bitcoin</a> has dropped more than 70 percent multiple times in its history. Each time, headlines declared its end. Each time, it recovered and reached new highs later.
+<a href="/blog/what-is-bitcoin-basics-guide">Bitcoin</a> has dropped more than 70 percent multiple times in its history. Each time, headlines declared its end. Each time, it recovered and reached new highs later.
 
 ### Long-Term Holders Often Win
 
-Data shows that long-term crypto holders tend to perform better than short-term traders. Many <a href="/crypto-wallets-complete-guide">wallets</a> that held Bitcoin for four years or more remained profitable, even after big drops.
+Data shows that long-term crypto holders tend to perform better than short-term traders. Many <a href="/blog/crypto-wallets-complete-guide">wallets</a> that held Bitcoin for four years or more remained profitable, even after big drops.
 
 ### Avoiding Noise Is Critical
 
@@ -150,7 +150,7 @@ When business income feels uncertain, market drops can feel scary. This leads to
 
 ### Long-Term Thinking Matches Business Growth
 
-<a href="/5-rules-to-grow-your-business-big">Businesses grow</a> slowly at first, then faster over time. Investing works the same way. Patience aligns well with how real value builds.
+<a href="/BLOG/5-rules-to-grow-your-business-big">Businesses grow</a> slowly at first, then faster over time. Investing works the same way. Patience aligns well with how real value builds.
 
 ### Side Hustles and Investing Work Together
 
@@ -174,7 +174,7 @@ Social media shows success stories, not losses. For every fast winner, many sile
 
 ### Set Clear Goals
 
-Know why you are investing. Retirement, freedom, or <a href="/passive-income-ideas">passive income</a> give you a reason to stay calm.
+Know why you are investing. Retirement, freedom, or <a href="/blog/passive-income-ideas">passive income</a> give you a reason to stay calm.
 
 ### Invest Regularly
 
@@ -213,4 +213,4 @@ Patience in investing is not exciting. It does not make headlines. But it quietl
 
 In both stock market and cryptocurrency investing, patience protects you from fear, reduces mistakes, and allows growth to compound. For business owners, freelancers, and side hustle builders, patience turns small efforts into long-term security.
 
-In a world chasing <a href="/money">fast money</a>, patience remains one of the most valuable investing skills you can build.
+In a world chasing <a href="/blog/category/money">fast money</a>, patience remains one of the most valuable investing skills you can build.

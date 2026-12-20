@@ -36,7 +36,7 @@ faq:
    a: CLV estimates the total revenue a customer generates throughout their relationship with a business.
 
  - q: How does analytics improve lead generation?
-   a: By identifying high-performing channels and optimizing landing pages, businesses <a href="/lead-generation-strategies">increase qualified leads</a>.
+   a: By identifying high-performing channels and optimizing landing pages, businesses <a href="/blog/lead-generation-strategies">increase qualified leads</a>.
 
  - q: What is funnel analysis?
    a: Funnel analysis examines where users drop off during the buying journey to improve conversion performance.
@@ -74,11 +74,11 @@ Analytics helps you:
 
 - Identify what works
 - Eliminate what fails
-- <a href="/conversion-rate-optimization">Improve conversion rates</a>
+- <a href="/blog/conversion-rate-optimization">Improve conversion rates</a>
 - Reduce marketing waste
 - Increase return on investment
 
-It strengthens your <a href="/digital-marketing-foundation">digital marketing foundation</a> because every decision becomes evidence-based.
+It strengthens your <a href="/blog/digital-marketing-foundation">digital marketing foundation</a> because every decision becomes evidence-based.
 
 ## Essential Metrics You Must Track
 
@@ -95,7 +95,7 @@ Let’s break this into practical categories.
   - New vs returning users
   - Top-performing pages
   
-  If organic traffic grows steadily, your <a href="/content-marketing-strategy">content marketing</a> works.
+  If organic traffic grows steadily, your <a href="/blog/content-marketing-strategy">content marketing</a> works.
   
   If paid traffic converts poorly, optimize landing pages.
   

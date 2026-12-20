@@ -14,7 +14,7 @@ faq:
   a: It depends on your effort, message, and where you reach people. Many founders reach their first 100 within 3 to 6 months using simple organic methods.
 
 - q: Do I need a website before getting customers?
-  a: No. You can start with direct messages, a simple landing page, or even a Google Form. A <a href="/build-business-website-guide">complete professional website</a> is not required at the beginning.
+  a: No. You can start with direct messages, a simple landing page, or even a Google Form. A <a href="/blog/build-business-website-guide">complete professional website</a> is not required at the beginning.
 
 - q: Can I get my first 100 customers without paid ads?
   a: Yes. Many early founders use word of mouth, community groups, content, and referrals instead of spending on ads.
@@ -98,7 +98,7 @@ Your first 100 customers will:
 - Reveal why people leave
 - Prove that someone will pay
 
-According to CB Insights, **42% of <a href="/startup-business-guide">startups</a> fail because there is no real market need**.  
+According to CB Insights, **42% of <a href="/blog/startup-business-guide">startups</a> fail because there is no real market need**.  
 
 The first 100 protect you from that mistake because they show if people truly care.
 
@@ -253,7 +253,7 @@ Even one honest message is better than ten fake promises.
 Ravi tried everything at once:
 - Twitter
 - Instagram
-- <a href="/email-marketing-strategy">Email Marketing</a>
+- <a href="/blog/email-marketing-strategy">Email Marketing</a>
 - Forums
 
 Nothing worked well.
@@ -385,7 +385,7 @@ One founder shared weekly lessons on LinkedIn.
 
 No links. No selling.
 
-After weeks of helpful posts, someone asked what tool he used. That comment led to his <a href="/sales-secret-confidence-transfer">first sale</a>.
+After weeks of helpful posts, someone asked what tool he used. That comment led to his <a href="/blog/sales-secret-confidence-transfer">first sale</a>.
 
 Presence created opportunity.
 
@@ -449,7 +449,7 @@ Getting your first 100 customers is not about speed.
 
 It is about care.
 
-- Each customer is a <a href="/conversion-rate-optimization">conversation</a>.
+- Each customer is a <a href="/blog/conversion-rate-optimization">conversation</a>.
 - Each conversation is a lesson.
 - Each lesson moves you forward.
 
@@ -469,7 +469,7 @@ Ravi reached 100 customers in six months.
 - Each reply shaped his product.  
 - Each small win pushed him forward.
 
-Your first 100 customers are not waiting for a <a href="/brand-positioning-strategy">perfect brand</a>.  
+Your first 100 customers are not waiting for a <a href="/blog/brand-positioning-strategy">perfect brand</a>.  
 They are waiting for **someone who understands them**.
 
 - Start small.  

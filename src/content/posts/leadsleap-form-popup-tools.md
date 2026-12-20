@@ -28,7 +28,7 @@ faq:
 
   - q: "What types of popups can I create in LeadsLeap?"
     a: |
-      <p>You can create opt-in popups, promo popups, exit-intent popups, and timed popups—each customizable to match your <a href="/brand-positioning-strategy">branding</a> and goal.</p>
+      <p>You can create opt-in popups, promo popups, exit-intent popups, and timed popups—each customizable to match your <a href="/blog/brand-positioning-strategy">branding</a> and goal.</p>
 
   - q: "Is coding required to use the Form & Popup Manager?"
     a: |
@@ -65,7 +65,7 @@ In <span data-link="https://leadsleap.com?r=selvaklnc">LeadsLeap</span>, the ter
 *   A form is usually an opt-in field users fill out.
 *   A popup can be a form or just a promo box with a button.
 
-This distinction is key when crafting your strategy. As someone who's built <a href="/sales-funnel-strategy">email funnels</a> and lead systems for both affiliate and product-based businesses, I've found that aligning the popup style with user intent can significantly boost interaction rates. A well-placed non-intrusive promo box often outperforms aggressive full-screen opt-ins.
+This distinction is key when crafting your strategy. As someone who's built <a href="/blog/sales-funnel-strategy">email funnels</a> and lead systems for both affiliate and product-based businesses, I've found that aligning the popup style with user intent can significantly boost interaction rates. A well-placed non-intrusive promo box often outperforms aggressive full-screen opt-ins.
 
 That means you can use this tool to:
 
@@ -95,7 +95,7 @@ Think of a Page as the house…
 
 And the Form as a smart doorbell you can place anywhere you like.
 
-This analogy isn't just clever, it reflects the real advantage of modular marketing. Having used LeadsLeap forms on everything from niche blogs to high-traffic review pages, I've seen firsthand how embedding lead capture tools directly into content boosts engagement and <a href="/conversion-rate-optimization">conversion</a> without breaking user flow.
+This analogy isn't just clever, it reflects the real advantage of modular marketing. Having used LeadsLeap forms on everything from niche blogs to high-traffic review pages, I've seen firsthand how embedding lead capture tools directly into content boosts engagement and <a href="/blog/conversion-rate-optimization">conversion</a> without breaking user flow.
 
 When to Use Forms and Popups
 ----------------------------
@@ -150,7 +150,7 @@ Embedding Your Form or Popup
 Since forms and popups don't have their own URL, you'll need to embed them into another platform. Here's where you can use them:
 
 *   On your blog (WordPress, Blogger, etc.)
-*   On <a href="/build-business-website-guide">your website</a> (HTML or CMS platforms)
+*   On <a href="/blog/build-business-website-guide">your website</a> (HTML or CMS platforms)
 *   Inside a LeadsLeap landing page
 *   As part of a LeadsLeap tracked link (great for affiliate cloaking with a bonus popup!)
 

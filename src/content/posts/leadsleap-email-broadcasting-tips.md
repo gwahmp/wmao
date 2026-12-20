@@ -54,7 +54,7 @@ An Email Broadcast is a single email sent to your subscribers, either manually o
 *   Announcing a product or promotion
 *   Sharing new content (blogs, videos, etc.)
 *   Sending time-sensitive updates
-*   Keeping your list engaged outside of the regular <a href="/automate-business-processes-guide">automation workflow</a>
+*   Keeping your list engaged outside of the regular <a href="/blog/automate-business-processes-guide">automation workflow</a>
 
 I've used broadcast emails for everything from real-time offers to quick content drops, and they've consistently helped maintain audience engagement during crucial moments.
 
@@ -142,7 +142,7 @@ After managing thousands of email sends, I can tell you these tips aren't just t
 *   **Use compelling subject lines** to increase open rates
 *   **Keep it short and valuable**, get to the point quickly
 *   **Add a strong CTA (Call to Action)** that tells readers exactly what to do next
-*   **Test and track results** using the built-in <a href="/analytics-performance-tracking">analytics</a>
+*   **Test and track results** using the built-in <a href="/blog/analytics-performance-tracking">analytics</a>
 *   **Segment when needed**, target specific audiences for higher engagement
 
 Final Thoughts
@@ -154,7 +154,7 @@ Having used multiple email tools over the years, I find <span data-link="https:/
 
 Plus, with Blog to Broadcast and YouTube to Broadcast, you get effortless automation for your content strategy, ensuring your best work doesn't go unseen. Overall, this email broadcast helps to ease the process of your [email marketing](/email-marketing-strategy) strategy.
 
-In the next chapter, we'll explore the Page Manager, <span data-link="https://leadsleap.com?r=selvaklnc">LeadsLeap</span>'s easy-to-use landing page builder that helps you <a href="/lead-generation-strategies">turn traffic into leads</a>, no coding required.
+In the next chapter, we'll explore the Page Manager, <span data-link="https://leadsleap.com?r=selvaklnc">LeadsLeap</span>'s easy-to-use landing page builder that helps you <a href="/blog/lead-generation-strategies">turn traffic into leads</a>, no coding required.
 
 
 

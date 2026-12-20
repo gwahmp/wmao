@@ -25,7 +25,7 @@ In the past, employees had to figure out what customers wanted. They worked hard
 Why AI Personalisation Matters
 ------------------------------
 
-Customers are glad when they feel understood. According to a study, three-quarters of <a href="/brand-positioning-strategy">people prefer brands</a> that personalise their experience Forbes.
+Customers are glad when they feel understood. According to a study, three-quarters of <a href="/blog/brand-positioning-strategy">people prefer brands</a> that personalise their experience Forbes.
 
 They hope for services that are right for their requirements. Thanks to artificial intelligence, this is possible because data can be examined at high speed. It shows companies what their customers enjoy. Consequently, clients are happier, which helps the company achieve higher sales.
 
@@ -70,7 +70,7 @@ Personalisation makes customers want to buy, and tailored suggestions grab atten
 
 ### Saves Money
 
-Artificial intelligence <a href="/automate-business-processes-guide">automates tasks</a> like data analysis, saving businesses time and money. This means they have more time to brainstorm and less time to do regular work. Personalisation [cuts marketing costs](/reduce-business-expenses) by targeting the right people.
+Artificial intelligence <a href="/blog/automate-business-processes-guide">automates tasks</a> like data analysis, saving businesses time and money. This means they have more time to brainstorm and less time to do regular work. Personalisation [cuts marketing costs](/reduce-business-expenses) by targeting the right people.
 
 ### Better Decisions
 

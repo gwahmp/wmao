@@ -17,7 +17,7 @@ faq:
     a: Yes, the book is written in a beginner-friendly way while still providing advanced strategies professionals can apply.
 
   - q: How is this ebook different from other marketing guides?
-    a: Unlike generic advice, this ebook focuses on 30 practical, actionable rules that have been tested and proven in real <a href="/best-online-business-ideas">online businesses</a>.
+    a: Unlike generic advice, this ebook focuses on 30 practical, actionable rules that have been tested and proven in real <a href="/blog/best-online-business-ideas">online businesses</a>.
 
   - q: Can I apply these rules if I already run an online business?
     a: Absolutely. The principles work for both new and established marketers who want to increase profits and scale effectively.
@@ -33,7 +33,7 @@ faq:
 
 In today’s fast-paced digital economy, standing out as an online marketer requires more than just surface-level tactics. It takes a solid foundation, proven strategies, and the discipline to execute consistently. 30 Rules for Being an Online Marketer is a comprehensive playbook that distills years of experience into practical steps you can implement immediately.
 
-This ebook is designed for entrepreneurs, affiliate marketers, coaches, content creators, and anyone serious about building a profitable digital business. From understanding the psychology of sales to <a href="/automate-business-processes-guide">automating your systems</a>, you’ll discover the exact methods that successful online marketers use to grow [sustainable income streams](/leadsleap-money-income-stream).
+This ebook is designed for entrepreneurs, affiliate marketers, coaches, content creators, and anyone serious about building a profitable digital business. From understanding the psychology of sales to <a href="/blog/automate-business-processes-guide">automating your systems</a>, you’ll discover the exact methods that successful online marketers use to grow [sustainable income streams](/leadsleap-money-income-stream).
 
 ### Why These Rules Matter in Digital Marketing
 
@@ -60,4 +60,4 @@ The ebook highlights the importance of [building relationships](/business-relati
 
 Sustainable success requires discipline and balance. You’ll discover why rest matters as much as work, how to prioritize tasks effectively, and why failing fast is better than standing still. The book also dives into the [importance of positivity](/law-attraction-business-life-success), [creativity](/unlocking-power-of-creative-thinking), and celebrating small wins to keep momentum alive.
 
-By the time you finish, you’ll have a complete [blueprint for online marketing](/leadsleap-digital-marketing-practical-guide) that covers sales, mindset, [business growth strategies](/5-rules-to-grow-your-business-big), and <a href="/marketing-automation-systems">marketing automation</a>. These are not theories, they’re proven rules that have helped countless marketers succeed.
+By the time you finish, you’ll have a complete [blueprint for online marketing](/leadsleap-digital-marketing-practical-guide) that covers sales, mindset, [business growth strategies](/5-rules-to-grow-your-business-big), and <a href="/blog/marketing-automation-systems">marketing automation</a>. These are not theories, they’re proven rules that have helped countless marketers succeed.

@@ -46,16 +46,16 @@ Every investing journey starts with a question: how do ordinary people turn simp
 
 ## Introduction
 
-This article brings you close to the personal stories, habits, and turning points of top global investors. These people shaped modern investing, influenced millions of learners, and proved that wealth is built on <a href="/patience-investing-wealth-growth">patience</a>, clarity, and smart action.
+This article brings you close to the personal stories, habits, and turning points of top global investors. These people shaped modern investing, influenced millions of learners, and proved that wealth is built on <a href="/blog/patience-investing-wealth-growth">patience</a>, clarity, and smart action.
 
 <figure>
   <img  loading="lazy" alt="Explore the top world-famous investors and money masters who shaped global financial markets with their strategies, insights, and timeless investment wisdom." title="Top World-Famous Investors and Money Masters to Learn From" width="100%" height="100%"  data-original-height="443" data-original-width="750" src="/assets/images/blog/top-world-famous-investors.webp"/>
     <figcaption>Discover legendary investors and money masters whose strategies, discipline, and financial insights continue to inspire generations of wealth builders.</figcaption>
   </figure>
 
-If you’re a business owner, freelancer, creator, or someone exploring <a href="/money">money-making ideas</a>, these stories will guide you with practical lessons. Let’s walk through the lives of these well-known investors who continue to inspire markets and minds worldwide.
+If you’re a business owner, freelancer, creator, or someone exploring <a href="/blog/category/money">money-making ideas</a>, these stories will guide you with practical lessons. Let’s walk through the lives of these well-known investors who continue to inspire markets and minds worldwide.
 
-Many great investors believed in simple mental habits, and the classic <a href="/think-grow-rich-summary">Think and Grow Rich ideas</a> still guide people toward disciplined action and steady progress.
+Many great investors believed in simple mental habits, and the classic <a href="/blog/think-grow-rich-summary">Think and Grow Rich ideas</a> still guide people toward disciplined action and steady progress.
 
 ## The World’s Most Influential Investors and What You Can Learn from Them
 <div class="numbered-h3">
@@ -70,16 +70,16 @@ Many great investors believed in simple mental habits, and the classic <a href="
   
   - Known for value investing
   - Famous example: Coca-Cola investment in 1988, still held today
-  - Loves businesses with <a href="/brand-positioning-strategy">strong brand value</a> and steady cash flow
+  - Loves businesses with <a href="/blog/brand-positioning-strategy">strong brand value</a> and steady cash flow
   - Reads for 5–6 hours daily to make better decisions
   
-  Many new investors follow Buffett because his long-term approach helps them build slow and steady <a href="/passive-income-ideas">passive income</a> through strong businesses.
+  Many new investors follow Buffett because his long-term approach helps them build slow and steady <a href="/blog/passive-income-ideas">passive income</a> through strong businesses.
 
-  Many investors, especially long-term planners like Buffett, say that smart money habits include understanding basic tax rules, and a simple <a href="/tax-saving-legal-guide">tax saving legal guide</a> can help anyone protect more of what they earn.
+  Many investors, especially long-term planners like Buffett, say that smart money habits include understanding basic tax rules, and a simple <a href="/blog/tax-saving-legal-guide">tax saving legal guide</a> can help anyone protect more of what they earn.
 
   ### Peter Lynch
   
-  Peter Lynch turned Fidelity’s Magellan Fund into one of the best-performing funds of all time. He believed that anyone can spot <a href="/investment-strategies-future-growth">investment ideas</a> simply by looking at daily life. If people love a product, the company might be worth studying.
+  Peter Lynch turned Fidelity’s Magellan Fund into one of the best-performing funds of all time. He believed that anyone can spot <a href="/blog/investment-strategies-future-growth">investment ideas</a> simply by looking at daily life. If people love a product, the company might be worth studying.
   
   He often said: “<strong>Invest in what you know</strong>.” This idea helped many new investors feel confident about understanding the market.
   
@@ -87,10 +87,10 @@ Many great investors believed in simple mental habits, and the classic <a href="
   
   - Achieved an average annual return of about 29%
   - Known for “<strong>growth at reasonable price</strong>”
-  - Loved <a href="/research-report-writing">researching</a> companies directly
+  - Loved <a href="/blog/research-report-writing">researching</a> companies directly
   - Encouraged investors to stay curious about small details
   
-  Lynch often encouraged people to track their own progress, and learning <a href="/calculate-net-worth-guide">how to calculate net worth</a> gives any new investor a clear view of where they stand today.
+  Lynch often encouraged people to track their own progress, and learning <a href="/blog/calculate-net-worth-guide">how to calculate net worth</a> gives any new investor a clear view of where they stand today.
 
   ### Charlie Munger
   
@@ -137,7 +137,7 @@ Many great investors believed in simple mental habits, and the classic <a href="
   
   Soros survived hard times in his early life, which shaped his mindset about risk, courage, and fast decision-making.
 
-  Some investors also explore <a href="/momentum-investing-strategies-profit">momentum investing</a>, and Soros often showed how fast decisions can work when market trends move in clear directions.
+  Some investors also explore <a href="/blog/momentum-investing-strategies-profit">momentum investing</a>, and Soros often showed how fast decisions can work when market trends move in clear directions.
   
   #### Key Highlights of George Soros:
   
@@ -146,9 +146,9 @@ Many great investors believed in simple mental habits, and the classic <a href="
   - Known for the theory of “reflexivity”
   - A major figure in world finance and philanthropy
   
-  While classic investors preferred stocks, many new investors also study modern options like <a href="/cryptocurrency-digital-economy">cryptocurrency</a>, and a simple guide on the <a href="/best-crypto-investments">best crypto investments</a> helps them compare old and new ways of growing money.
+  While classic investors preferred stocks, many new investors also study modern options like <a href="/blog/cryptocurrency-digital-economy">cryptocurrency</a>, and a simple guide on the <a href="/blog/best-crypto-investments">best crypto investments</a> helps them compare old and new ways of growing money.
 
-  Many new investors also show interest in digital money, and a short <a href="/what-is-bitcoin-basics-guide">bitcoin basics</a> guide helps them understand how this new form of currency works before taking any step.
+  Many new investors also show interest in digital money, and a short <a href="/blog/what-is-bitcoin-basics-guide">bitcoin basics</a> guide helps them understand how this new form of currency works before taking any step.
 
   ### Ray Dalio
   
@@ -163,13 +163,13 @@ Many great investors believed in simple mental habits, and the classic <a href="
   - Uses data-driven decision systems
   - Focuses heavily on long-term planning
   
-  Dalio often said that understanding your own thoughts is as important as understanding markets, and a short <a href="/psychology-money-summary-financial-lessons">psychology of money summary</a> can help readers build a calm mindset for better decisions.
+  Dalio often said that understanding your own thoughts is as important as understanding markets, and a short <a href="/blog/psychology-money-summary-financial-lessons">psychology of money summary</a> can help readers build a calm mindset for better decisions.
 
   ### Philip Fisher
   
   Philip Fisher believed in growth investing long before it became trendy. He looked for companies that could grow for decades. His method included understanding management quality and long-term product potential.
 
-  Many of Fisher’s followers also study <a href="/dividend-stock-market-investment-wealth-strategy">dividend growth</a> because he believed that strong companies often reward patient investors over time.
+  Many of Fisher’s followers also study <a href="/blog/dividend-stock-market-investment-wealth-strategy">dividend growth</a> because he believed that strong companies often reward patient investors over time.
   
   #### Key Highlights of Philip Fisher:
   
@@ -189,7 +189,7 @@ Many great investors believed in simple mental habits, and the classic <a href="
   - Supported many emerging businesses
   - Known for simple, clear money lessons
   
-  When talking about long-term growth, many Indian investors also study strong public sector firms, and the story of <a href="/indian-navratna-companies-economic-growth">India’s Navratna companies</a> shows how stable businesses can support steady wealth building.
+  When talking about long-term growth, many Indian investors also study strong public sector firms, and the story of <a href="/blog/indian-navratna-companies-economic-growth">India’s Navratna companies</a> shows how stable businesses can support steady wealth building.
 
   ### Anand Srinivasan
   
@@ -202,19 +202,19 @@ Many great investors believed in simple mental habits, and the classic <a href="
   - Promotes research before action
   - Encourages steady, disciplined investing
 
-Munger often said that strong companies stand the test of time, and a closer look at <a href="/nifty-50-companies-indian-economy-investment-potential">Nifty 50 companies</a> shows how market leaders shape India’s growing investment potential.
+Munger often said that strong companies stand the test of time, and a closer look at <a href="/blog/nifty-50-companies-indian-economy-investment-potential">Nifty 50 companies</a> shows how market leaders shape India’s growing investment potential.
 
 </div>
 
 ## Money Lessons These Investors Teach Us Today
 
-Almost every great investor agrees that strong personal finance habits act as a base for long-term growth, and a simple <a href="/personal-finance-wealth-guide">personal finance wealth guide</a> can help readers start with clear and steady steps.
+Almost every great investor agrees that strong personal finance habits act as a base for long-term growth, and a simple <a href="/blog/personal-finance-wealth-guide">personal finance wealth guide</a> can help readers start with clear and steady steps.
 
 ### Long-Term Thinking Wins
 
 Almost every investor on this list grew wealth by thinking long-term. Markets rise and fall, but good businesses grow over time.
 
-Some investors build wealth outside the stock market too, and <a href="/real-estate-investing-money">real estate investing</a> still attracts people who want long-term value through physical assets.
+Some investors build wealth outside the stock market too, and <a href="/blog/real-estate-investing-money">real estate investing</a> still attracts people who want long-term value through physical assets.
 
 ### Stay Curious
 
@@ -238,4 +238,4 @@ When you look at the journeys of these famous investors, one truth stands out: w
 
 No matter where you are in your financial journey, these stories remind you that every small step counts. Start learning, stay calm, and keep improving. The future rewards those who think clearly and act wisely.
 
-Simple money lessons from books like <a href="/rich-dad-poor-dad-summary-action-guide">Rich Dad Poor Dad</a> also remind readers that financial growth starts with basic choices made every single day.
+Simple money lessons from books like <a href="/blog/rich-dad-poor-dad-summary-action-guide">Rich Dad Poor Dad</a> also remind readers that financial growth starts with basic choices made every single day.

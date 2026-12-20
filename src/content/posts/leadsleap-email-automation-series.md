@@ -47,18 +47,18 @@ In this chapter of Mastering [Digital Marketing](/digital-marketing-strategy) wi
 Backed by Years of Proven Results in Email Marketing
 ----------------------------------------------------
 
-Email Series campaigns have been a cornerstone of <a href="/digital-marketing-foundation">digital marketing</a> for over a decade. Industry leaders, including content marketers, affiliate professionals, and online educators, consistently use automated sequences to increase engagement, <a href="/conversion-rate-optimization">conversions</a>, and <a href="/brand-positioning-strategy">brand trust</a>.
+Email Series campaigns have been a cornerstone of <a href="/blog/digital-marketing-foundation">digital marketing</a> for over a decade. Industry leaders, including content marketers, affiliate professionals, and online educators, consistently use automated sequences to increase engagement, <a href="/blog/conversion-rate-optimization">conversions</a>, and <a href="/blog/brand-positioning-strategy">brand trust</a>.
 
-<span data-link="https://leadsleap.com?r=selvaklnc">LeadsLeap</span>'s <span data-link="https://sendsteed.com/?r=selvaklnc">SendSteed</span> platform, designed by internet marketing experts, simplifies this process while giving you the same powerful <a href="/automate-business-processes-guide">automation tools</a> that top marketers rely on.
+<span data-link="https://leadsleap.com?r=selvaklnc">LeadsLeap</span>'s <span data-link="https://sendsteed.com/?r=selvaklnc">SendSteed</span> platform, designed by internet marketing experts, simplifies this process while giving you the same powerful <a href="/blog/automate-business-processes-guide">automation tools</a> that top marketers rely on.
 
 What is an Email Series?
 ------------------------
 
 An Email Series is a sequence of pre-written emails that are automatically sent to your subscribers based on a schedule you define. It's also known as an **automated follow-up sequence**, and it's one of the most effective tools in [email marketing](/email-marketing-strategy).
 
-According to EmailMonday, 51% of companies currently use <a href="/marketing-automation-systems">marketing automation</a>, and email series are the most popular use case.
+According to EmailMonday, 51% of companies currently use <a href="/blog/marketing-automation-systems">marketing automation</a>, and email series are the most popular use case.
 
-Businesses that automate their email campaigns see up to a 451% <a href="/lead-generation-strategies">increase in qualified leads</a>, simply because they're showing up consistently and strategically.
+Businesses that automate their email campaigns see up to a 451% <a href="/blog/lead-generation-strategies">increase in qualified leads</a>, simply because they're showing up consistently and strategically.
 
 Think of it as your virtual assistant that continues to nurture your leads 24/7, even while you sleep.
 
@@ -122,7 +122,7 @@ Whether it's tips, tutorials, downloads, or tools, focus on helping, not just se
 
 ### End with a Clear Call-to-Action
 
-Every email should have a purpose: visit a page, download something, reply, or take the next step in your <a href="/sales-funnel-strategy">sales funnel</a>.
+Every email should have a purpose: visit a page, download something, reply, or take the next step in your <a href="/blog/sales-funnel-strategy">sales funnel</a>.
 
 Share Codes: Clone Your Success & Empower Your Team
 ---------------------------------------------------

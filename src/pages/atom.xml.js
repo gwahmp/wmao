@@ -24,9 +24,9 @@ export async function GET({ site }) {
   const lastUpdated =
     sortedPosts.length > 0
       ? new Date(
-          sortedPosts[0].data.updatedDate ??
-          sortedPosts[0].data.date
-        ).toISOString()
+        sortedPosts[0].data.updatedDate ??
+        sortedPosts[0].data.date
+      ).toISOString()
       : new Date().toISOString();
 
   const xml = `<?xml version="1.0" encoding="utf-8"?>
@@ -63,19 +63,19 @@ export async function GET({ site }) {
   <logo>${site}assets/images/wikimint.webp</logo>
 
 ${sortedPosts
-  .map((post) => {
+      .map((post) => {
 
-    const postUrl =
-      `${site}${post.slug}`.replace(/\/$/, "");
+        const postUrl =
+          `${site}blog/${post.slug}`.replace(/\/$/, "");
 
-    const updatedDate = new Date(
-      post.data.updatedDate ?? post.data.date
-    ).toISOString();
+        const updatedDate = new Date(
+          post.data.updatedDate ?? post.data.date
+        ).toISOString();
 
-    const imageUrl =
-      `${site}assets/images/blog/${post.slug}.webp`;
+        const imageUrl =
+          `${site}assets/images/blog/${post.slug}.webp`;
 
-    return `
+        return `
   <entry>
 
     <title>${escapeXML(post.data.title)}</title>
@@ -102,8 +102,8 @@ ${escapeXML(post.data.description ?? "")}
     </author>
 
   </entry>`;
-  })
-  .join("")}
+      })
+      .join("")}
 
 </feed>`;
 

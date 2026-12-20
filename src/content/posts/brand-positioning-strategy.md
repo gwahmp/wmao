@@ -85,7 +85,7 @@ It is not your color scheme.
 
 It is the clear space you occupy in your customer’s mind.
 
-Strong positioning strengthens your <a href="/digital-marketing-foundation">digital marketing foundation</a> because every campaign becomes sharper.
+Strong positioning strengthens your <a href="/blog/digital-marketing-foundation">digital marketing foundation</a> because every campaign becomes sharper.
 
 ## The 4 Questions That Define Your Position
 
@@ -112,7 +112,7 @@ Answer these clearly.
   Example:
   
   - Not “digital marketing services”
-  - But “consistent <a href="/lead-generation-strategies">lead generation</a> for small service businesses”
+  - But “consistent <a href="/blog/lead-generation-strategies">lead generation</a> for small service businesses”
   
   Specific messaging improves conversion rates.
   
@@ -237,7 +237,7 @@ Consistency and clarity are critical for long-term recognition.
 
 ## Conclusion
 
-Businesses that invest in brand positioning strategy create stronger market identity and clearer communication. When positioning aligns with audience needs and competitive gaps, it supports <a href="/conversion-rate-optimization">higher conversion rates</a> and long-term brand authority.
+Businesses that invest in brand positioning strategy create stronger market identity and clearer communication. When positioning aligns with audience needs and competitive gaps, it supports <a href="/blog/conversion-rate-optimization">higher conversion rates</a> and long-term brand authority.
 
 <section class="post-references">
   <h2>References & Further Reading</h2>
@@ -247,20 +247,6 @@ Businesses that invest in brand positioning strategy create stronger market iden
   </p>
 
   <ul>
-    <li>
-      <a href="https://hbr.org/1996/01/what-is-strategy"
-         rel="noopener noreferrer nofollow">
-        Harvard Business Review – What Is Strategy?
-      </a>
-      — Foundational perspective on strategic differentiation.
-    </li>
-    <li>
-      <a href="https://www.investopedia.com/terms/b/brand-positioning.asp"
-         rel="noopener noreferrer nofollow">
-        Investopedia – Brand Positioning Definition
-      </a>
-      — Explanation of positioning principles and market perception.
-    </li>
     <li>
       <a href="https://www.mckinsey.com/business-functions/marketing-and-sales/our-insights"
          rel="noopener noreferrer nofollow">

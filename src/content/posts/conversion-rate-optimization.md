@@ -46,7 +46,7 @@ faq:
 
 ## Introduction - Conversion Rate Optimization
 
-Understanding conversion optimization basics is essential for turning traffic into measurable results. Attracting visitors is only part of the process; <a href="/lead-generation-strategies">converting them into leads</a> or customers determines profitability.
+Understanding conversion optimization basics is essential for turning traffic into measurable results. Attracting visitors is only part of the process; <a href="/blog/lead-generation-strategies">converting them into leads</a> or customers determines profitability.
 
 Conversion optimization focuses on improving user experience, messaging clarity, and decision pathways. When executed correctly, even small improvements can significantly increase revenue without increasing traffic.
 
@@ -88,7 +88,7 @@ It focuses on:
 - Messaging
 - Trust signals
 
-CRO strengthens your <a href="/digital-marketing-foundation">digital marketing foundation</a> because it makes every traffic source more profitable.
+CRO strengthens your <a href="/blog/digital-marketing-foundation">digital marketing foundation</a> because it makes every traffic source more profitable.
 
 ## Key Elements That Improve Conversions
 
@@ -224,7 +224,7 @@ Your job is to remove doubt and increase clarity.
 
 Conversion optimization connects directly with:
 
-- <a href="/sales-funnel-strategy">Sales funnel</a>
+- <a href="/blog/sales-funnel-strategy">Sales funnel</a>
 - Lead generation
 - Paid marketing ROI
 - Email marketing performance
@@ -272,7 +272,7 @@ Traffic alone does not guarantee growth. Applying conversion optimization basics
 
   <ul>
     <li>
-      <a href="https://neilpatel.com/blog/conversion-rate-optimization-guide/"
+      <a href="https://neilpatel.com/what-is-conversion-optimization/"
          rel="noopener noreferrer nofollow">
         Neil Patel – Conversion Rate Optimization Guide
       </a>
@@ -284,13 +284,6 @@ Traffic alone does not guarantee growth. Applying conversion optimization basics
         WordStream – Conversion Optimization Basics
       </a>
       — Foundational explanation of improving website performance.
-    </li>
-    <li>
-      <a href="https://blog.hubspot.com/marketing/conversion-rate-optimization"
-         rel="noopener noreferrer nofollow">
-        HubSpot – CRO Strategies
-      </a>
-      — Comprehensive guide to conversion improvement frameworks.
     </li>
   </ul>
 </section>

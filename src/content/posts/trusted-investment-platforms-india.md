@@ -95,7 +95,7 @@ This is one of the most important rules for any investor.
 
 For example, RBI Retail Direct gives individuals access to government securities, but even government securities can have market-price risk when sold before maturity. RBI itself notes that changes in interest rates can affect bond prices.
 
-Likewise, DICGC deposit insurance covers eligible bank deposits up to ₹5 lakh per depositor per bank, including principal and interest. It does not cover stocks, bonds, mutual funds, ETFs or <a href="/cryptocurrency-digital-economy">cryptocurrencies</a>.
+Likewise, DICGC deposit insurance covers eligible bank deposits up to ₹5 lakh per depositor per bank, including principal and interest. It does not cover stocks, bonds, mutual funds, ETFs or <a href="/blog/cryptocurrency-digital-economy">cryptocurrencies</a>.
 
 With that in mind, let's look at the platforms.
 
@@ -289,7 +289,7 @@ You do not need to track a stock price every morning.
 - BankBazaar
 - Paisabazaar
 
-A comparison platform can make it easier to compare FD rates from different banks, but investors should still check the actual bank, tenure, <a href="/compounding-effect-build-wealth">compounding interest</a>, premature withdrawal rules and deposit insurance status before placing money.
+A comparison platform can make it easier to compare FD rates from different banks, but investors should still check the actual bank, tenure, <a href="/blog/compounding-effect-build-wealth">compounding interest</a>, premature withdrawal rules and deposit insurance status before placing money.
 
 ### The ₹5 lakh deposit insurance rule
 
@@ -392,7 +392,7 @@ Gold can be useful as a portfolio diversifier, but it does not produce the same 
 
 Real estate does not always require buying a house or commercial building.
 
-Listed Real Estate Investment Trusts, known as REITs, allow investors to gain exposure to income-producing real estate through the <a href="/stock-market-basic-understanding">stock market</a>.
+Listed Real Estate Investment Trusts, known as REITs, allow investors to gain exposure to income-producing real estate through the <a href="/blog/stock-market-basic-understanding">stock market</a>.
 
 Infrastructure Investment Trusts, or InvITs, provide access to certain infrastructure assets.
 
@@ -748,7 +748,7 @@ For example:
 - Lower-risk allocation: Government securities or suitable bonds
 - Diversification: Gold
 - Retirement: NPS, if suitable
-- High-risk allocation: Small <a href="/best-crypto-investments">crypto exposure</a>, if the investor fully understands the risk
+- High-risk allocation: Small <a href="/blog/best-crypto-investments">crypto exposure</a>, if the investor fully understands the risk
 
 The exact percentage should depend on age, income, emergency savings, debt, goals and risk tolerance.
 
@@ -766,7 +766,7 @@ That order can prevent many costly mistakes.
 
 ## What Makes a Platform Safer for Long-Term Investors?
 
-<a href="/top-investors">Long-term investors</a> should pay attention to more than today's app features.
+<a href="/blog/top-investors">Long-term investors</a> should pay attention to more than today's app features.
 
 A useful platform should have:
 
@@ -817,13 +817,13 @@ But there is one lesson worth remembering:
 
 <strong>The safest platform is not necessarily the one with the highest return.</strong>
 
-A trustworthy platform should give you a proper way to invest, hold records and access your money. The investment itself still needs separate <a href="/research-report-writing">research</a>.
+A trustworthy platform should give you a proper way to invest, hold records and access your money. The investment itself still needs separate <a href="/blog/research-report-writing">research</a>.
 
 For beginners, a simple setup is often better than opening accounts everywhere. Start with the investment products that match your goals, use established platforms, check the relevant regulator, understand the risks and keep your records organized.
 
 Your investment journey does not need ten apps.
 
-It needs <strong>good decisions, trusted platforms and <a href="/patience-investing-wealth-growth">patience</a></strong>.
+It needs <strong>good decisions, trusted platforms and <a href="/blog/patience-investing-wealth-growth">patience</a></strong>.
 
 <section class="post-references"> <h2>References &amp; Further Reading</h2> <p> The following official sources provide useful information about investment platforms, market regulation, investor protection, government securities, mutual funds, deposits, pensions and other investment products discussed in this article. </p>
 
@@ -859,14 +859,6 @@ It needs <strong>good decisions, trusted platforms and <a href="/patience-invest
     Pension Fund Regulatory and Development Authority (PFRDA)
   </a>
   — Official information about the National Pension System and retirement investment regulations.
-</li>
-
-<li>
-  <a href="https://www.npscra.nsdl.co.in/"
-     target="_blank" rel="noopener noreferrer nofollow">
-    NPS Central Recordkeeping Agency
-  </a>
-  — Information and services related to NPS accounts, contributions, transactions and retirement savings.
 </li>
 
 <li>

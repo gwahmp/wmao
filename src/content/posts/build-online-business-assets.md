@@ -23,7 +23,7 @@ faq:
     a: Start by creating a simple website or blog, and offer a free lead magnet to grow your email list. Select timeless topics that offer long-term value to your audience.
 
   - q: Can affiliate marketing be an asset?
-    a: <a href="/affiliate-marketing-business-easy-steps">Affiliate marketing</a> is only effective if it's linked to an asset you control, such as a blog post, YouTube video, or email list. Promoting links alone without building your own platform isn't a lasting strategy.
+    a: <a href="/blog/affiliate-marketing-business-easy-steps">Affiliate marketing</a> is only effective if it's linked to an asset you control, such as a blog post, YouTube video, or email list. Promoting links alone without building your own platform isn't a lasting strategy.
 
   - q: What's the most valuable asset in an online business?
     a: Your email list is often considered the most valuable asset. It gives you direct access to your audience, unaffected by search engines or social media changes.
@@ -148,7 +148,7 @@ Here are some things people think are assets but usually aren't (on their own):
 
 *   **A high-converting ad campaign**: It works today but needs funding tomorrow.
 *   **A viral TikTok video**: It gets attention, but where does that attention go?
-*   **One affiliate link**: If the product dies, so does your <a href="/income-streams-build-wealth">income stream</a>.
+*   **One affiliate link**: If the product dies, so does your <a href="/blog/income-streams-build-wealth">income stream</a>.
 
 Practical Tips to Build Online Business Assets
 ----------------------------------------------
@@ -173,7 +173,7 @@ Don't rely only on Google or social media. Use SEO, email, [social media platfor
 
 ### Update Your Assets
 
-Your blog posts, products, and <a href="/sales-funnel-strategy">funnels</a> should evolve. Schedule a quarterly review to refresh old assets.
+Your blog posts, products, and <a href="/blog/sales-funnel-strategy">funnels</a> should evolve. Schedule a quarterly review to refresh old assets.
 
 Eye-Opening Stats: Why Assets Matter
 ------------------------------------
@@ -203,14 +203,14 @@ But here's what he did differently:
 Now?
 
 *   His blog generates organic traffic through SEO.
-*   His guide continues to sell through <a href="/leadsleap-email-automation-series">email automation</a>.
+*   His guide continues to sell through <a href="/blog/leadsleap-email-automation-series">email automation</a>.
 *   His app brings ad revenue and email list growth daily.
 
 **Asset Built**: SEO-optimized blog, email list, digital product, and an app that runs independently.
 
 ### Example 2: Jasmine's Micro Niche Digital Studio
 
-Jasmine, a freelance UX designer, kept getting asked the same client questions: “How do I design a landing page that <a href="/conversion-rate-optimization">converts</a>?” and “What's the best layout for a SaaS homepage?”
+Jasmine, a freelance UX designer, kept getting asked the same client questions: “How do I design a landing page that <a href="/blog/conversion-rate-optimization">converts</a>?” and “What's the best layout for a SaaS homepage?”
 
 Instead of repeating herself, she:
 
@@ -265,7 +265,7 @@ Alyssa was known for her stunning bullet journal spreads on Instagram. Followers
 
 So, she:
 
-*   <a href="/build-business-website-guide">Built a simple website</a> to showcase and sell her designs.
+*   <a href="/blog/build-business-website-guide">Built a simple website</a> to showcase and sell her designs.
 *   Created downloadable planners, calendars, and productivity kits.
 *   Collected emails by offering a free monthly tracker template.
 *   Offered a $5/month membership for exclusive designs and video tutorials.
@@ -299,7 +299,7 @@ A Quick Recap on Building Assets for an Online Business
 *   A sustainable online business needs assets, not just income.
 *   True assets bring [passive income](/passive-income-ideas) or traffic and are under your control.
 *   Start with your website, email list, and evergreen content.
-*   Diversify your platforms and always <a href="/lead-generation-strategies">collect leads</a>.
+*   Diversify your platforms and always <a href="/blog/lead-generation-strategies">collect leads</a>.
 *   Avoid relying too much on trends or single channels.
 
 Wrap-Up with a Question for You

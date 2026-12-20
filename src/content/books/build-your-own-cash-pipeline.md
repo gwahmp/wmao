@@ -14,16 +14,16 @@ faq:
     a: It’s a practical guide to building residual income through network marketing, affiliate marketing, and recurring commission strategies.
 
   - q: Who should read this ebook?
-    a: Beginners in <a href="/best-online-business-ideas">online business</a>, aspiring network marketers, and anyone looking to create sustainable recurring income streams.
+    a: Beginners in <a href="/blog/best-online-business-ideas">online business</a>, aspiring network marketers, and anyone looking to create sustainable recurring income streams.
 
   - q: Does the book explain how to choose the best network marketing company?
-    a: Yes, it includes a step-by-step framework for evaluating compensation plans, products, and <a href="/5-rules-to-grow-your-business-big">long-term growth potential</a>.
+    a: Yes, it includes a step-by-step framework for evaluating compensation plans, products, and <a href="/BLOG/5-rules-to-grow-your-business-big">long-term growth potential</a>.
 
   - q: Can affiliate marketers benefit from this book?
-    a: Absolutely. The ebook provides insights into affiliate marketing, including product selection, <a href="/leadsleap-leads-list-manager">audience building</a>, and recurring commissions.
+    a: Absolutely. The ebook provides insights into affiliate marketing, including product selection, <a href="/blog/leadsleap-leads-list-manager">audience building</a>, and recurring commissions.
 
   - q: How long is the ebook Build Your Own Cash Pipeline?
-    a: The book is structured into concise chapters covering residual income, survival strategies, and <a href="/leadsleap-digital-marketing-practical-guide">marketing secrets</a> for easy learning.
+    a: The book is structured into concise chapters covering residual income, survival strategies, and <a href="/blog/leadsleap-digital-marketing-practical-guide">marketing secrets</a> for easy learning.
 
   - q: Is this ebook suitable for beginners?
     a: Yes, it explains concepts in simple terms while also offering advanced insights for experienced marketers.
@@ -36,7 +36,7 @@ The ebook *Build Your Own Cash Pipeline* is your step-by-step guide to financial
 
 ### Understanding Residual and Recurring Income  
 
-Residual income is the foundation of long-term wealth. Instead of working harder every month, residual income allows you to earn continuously from past efforts. This ebook explains how recurring commissions work in **network marketing** and **[affiliate programs](/promote-affiliate-products)**, and why building a pipeline of residual earnings is far more effective than relying on one-time payments. You’ll discover how to leverage <a href="/compounding-effect-build-wealth">compounding</a> benefits by choosing the right company or affiliate product.
+Residual income is the foundation of long-term wealth. Instead of working harder every month, residual income allows you to earn continuously from past efforts. This ebook explains how recurring commissions work in **network marketing** and **[affiliate programs](/promote-affiliate-products)**, and why building a pipeline of residual earnings is far more effective than relying on one-time payments. You’ll discover how to leverage <a href="/blog/compounding-effect-build-wealth">compounding</a> benefits by choosing the right company or affiliate product.
 
 ### Choosing the Right Network Marketing Company  
 

@@ -20,7 +20,7 @@ faq:
   a: <p>The fastest way to make money blogging is by integrating affiliate marketing and ad networks like Google AdSense. While immediate income isn't guaranteed, you can start generating income within 1–3 months with consistent content creation and promotion.</p>
 
 - q: Can I make money blogging for free?
-  a: <p>Yes, blogging makes money free of cost when using platforms like Blogger, which don't require an <a href="/reduce-business-expenses">upfront investment</a>. You can start by posting content and gradually monetize with affiliate links and ads once you attract traffic.</p>
+  a: <p>Yes, blogging makes money free of cost when using platforms like Blogger, which don't require an <a href="/blog/reduce-business-expenses">upfront investment</a>. You can start by posting content and gradually monetize with affiliate links and ads once you attract traffic.</p>
 
 - q: How do I make money with Blogger in 12 minutes?
   a: <p>In 12 minutes, you can create your Blogger account, set up Google AdSense, and start posting your first article. While you won't make substantial income immediately, this sets you up to earn money once you drive traffic to your site.</p>
@@ -61,7 +61,7 @@ Blogging can make money in several ways:
 *   **Selling Products**: Offering your own products or services directly on your blog.
 *   **Freelance Blogging**: Writing posts for other people or brands for a fee.
 
-Blogging is all about turning passion into profit. [Affiliate marketing](/affiliate-marketing-business-easy-steps) lets you earn by promoting products, while sponsored posts bring in cash for <a href="/brand-positioning-strategy">sharing brand content</a>. Display ads like Google AdSense, sell your own products, or dive into freelance blogging to make your blog a successful business!
+Blogging is all about turning passion into profit. [Affiliate marketing](/affiliate-marketing-business-easy-steps) lets you earn by promoting products, while sponsored posts bring in cash for <a href="/blog/brand-positioning-strategy">sharing brand content</a>. Display ads like Google AdSense, sell your own products, or dive into freelance blogging to make your blog a successful business!
 
 How Blogging Can Make Money for Beginners
 -----------------------------------------
@@ -132,7 +132,7 @@ Top Tips for Success in Blogging
 
 *   **Be Consistent**: Post regularly. Consistency is key to building traffic and gaining trust.
 *   **Engage with Your Readers**: Respond to comments, ask questions, and create a community.
-*   **Keep Learning**: Blogging is a dynamic field. Stay updated with [trends in SEO](https://developer.wikimint.com/2023/08/google-algorithm-updates-seo-impacts.html) and <a href="/content-marketing-strategy">content marketing</a>.
+*   **Keep Learning**: Blogging is a dynamic field. Stay updated with [trends in SEO](https://developer.wikimint.com/2023/08/google-algorithm-updates-seo-impacts.html) and <a href="/blog/content-marketing-strategy">content marketing</a>.
 *   **Focus on Quality**: Don't just post for the sake of posting. Focus on creating content that is valuable and meaningful to your readers.
 
 Success in blogging comes down to consistency, quality content, and connecting with your audience. Keep showing up, and the results will follow. Write what you are passionate about and share it with the world!

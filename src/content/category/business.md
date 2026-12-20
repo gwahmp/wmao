@@ -18,7 +18,7 @@ image: "business.webp"
   <li>Books covering leadership and team management skills</li>
   <li>Resources on business planning and strategic execution</li>
   <li>Ebooks about productivity systems and workflow optimization</li>
-  <li>Insights on <a href="/brand-positioning-strategy">branding, positioning, and customer loyalty</a></li>
+  <li>Insights on <a href="/blog/brand-positioning-strategy">branding, positioning, and customer loyalty</a></li>
   <li>Tutorials on modern business models and scaling techniques</li>
 </ul>
 
@@ -40,7 +40,7 @@ image: "business.webp"
   <li>Business innovation and adapting to market shifts</li>
 </ul>
 
-<p>Perfect for entrepreneurs and startups, these articles cover themes that stay evergreen and useful. With PLR rights, you can edit, brand, and republish them as your own content. They serve both as learning resources and traffic-driving assets for <a href="/build-business-website-guide">your website</a>.</p>
+<p>Perfect for entrepreneurs and startups, these articles cover themes that stay evergreen and useful. With PLR rights, you can edit, brand, and republish them as your own content. They serve both as learning resources and traffic-driving assets for <a href="/blog/build-business-website-guide">your website</a>.</p>
 
 <hr/>
 

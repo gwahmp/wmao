@@ -475,14 +475,14 @@ Here's how you can start **minding your own business** - even while keeping your
 
 #### Identify Your Free Time:
 
-Use evenings or weekends to <a href="/research-report-writing">research</a> or build your side hustle. No need for full-time hours - **consistency beats intensity**.
+Use evenings or weekends to <a href="/blog/research-report-writing">research</a> or build your side hustle. No need for full-time hours - **consistency beats intensity**.
 
 #### Choose an Asset-Building Project:
 
 Pick something that suits your interests and skills:
 
 *   [Real estate investing](/real-estate-investing-money)
-*   <a href="/build-business-website-guide">Building a website</a>
+*   <a href="/blog/build-business-website-guide">Building a website</a>
 *   Learning stock investing
 *   Writing an eBook
 *   Starting a YouTube channel
@@ -840,7 +840,7 @@ Most people are trained to chase the highest-paying job they can find. And while
 
 That's when your growth stalls. You become good at your job - but **only that job**. If the market shifts or you're laid off, your income disappears along with your title.
 
-The rich, on the other hand, don't just work for money - they **work to build skill sets** that unlock new <a href="/income-streams-build-wealth">income streams</a>, investments, and business opportunities.
+The rich, on the other hand, don't just work for money - they **work to build skill sets** that unlock new <a href="/blog/income-streams-build-wealth">income streams</a>, investments, and business opportunities.
 
 ### The Skill Stack That Builds Wealth
 
@@ -852,7 +852,7 @@ For example:
 *   He worked in **marketing** to understand how to communicate value and reach customers.
 *   He observed business systems from the inside to learn **how companies make money**.
 
-These weren't just jobs. They were **strategic training grounds** that helped him later become a successful entrepreneur and <a href="/top-investors">investor</a>.
+These weren't just jobs. They were **strategic training grounds** that helped him later become a successful entrepreneur and <a href="/blog/top-investors">investor</a>.
 
 You don't need to love the job - you need to love the skills it gives you.
 
@@ -876,14 +876,14 @@ Learn the key traits and habits of multi-skilled individuals who achieve financi
 
 You don't have to be the best at one thing. Instead, aim to be **well-rounded across key areas** like:
 
-*   <a href="/sales-secret-confidence-transfer">Sales</a>
+*   <a href="/blog/sales-secret-confidence-transfer">Sales</a>
 *   Public speaking
 *   Writing and communication
 *   Leadership
 *   Accounting and budgeting
-*   <a href="/marketing">Marketing</a> and <a href="/brand-positioning-strategy">branding</a>
+*   <a href="/blog/category/marketing">Marketing</a> and <a href="/blog/brand-positioning-strategy">branding</a>
 *   Problem-solving
-*   <a href="/improve-negotiation-skill">Negotiation</a>
+*   <a href="/blog/improve-negotiation-skill">Negotiation</a>
 
 Think of your skill set like a **financial toolbox**. The more tools you have, the more money-making opportunities you can create or spot.
 

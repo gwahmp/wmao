@@ -24,9 +24,9 @@ export async function GET(context) {
   const lastBuildDate =
     sortedPosts.length > 0
       ? new Date(
-          sortedPosts[0].data.updatedDate ??
-          sortedPosts[0].data.date
-        ).toUTCString()
+        sortedPosts[0].data.updatedDate ??
+        sortedPosts[0].data.date
+      ).toUTCString()
       : new Date().toUTCString();
 
   return rss({
@@ -76,7 +76,7 @@ export async function GET(context) {
         post.data.updatedDate ?? post.data.date;
 
       const url =
-        `${base}/${post.slug}`.replace(/\/$/, "");
+        `${base}/blog/${post.slug}`.replace(/\/$/, "");
 
       /* IMAGE SUPPORT */
       const imageUrl = post.data.image

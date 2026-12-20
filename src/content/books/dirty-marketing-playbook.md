@@ -14,7 +14,7 @@ faq:
   a: The Dirty Marketing Playbook is a practical guide to sneaky marketing tactics and conversion hacks that are legal and ethical, designed to increase opt-ins, clicks, and revenue through tested headline formulas, urgency mechanics, social proof and copy techniques.
 
 - q: Are these “dirty” tactics legal and ethical?
-  a: Yes. The playbook distinguishes between unethical manipulation and clever persuasion. All tactics are legal, platform-compliant, and include safety checklists and transparency best practices to <a href="/brand-positioning-strategy">protect brand trust</a>.
+  a: Yes. The playbook distinguishes between unethical manipulation and clever persuasion. All tactics are legal, platform-compliant, and include safety checklists and transparency best practices to <a href="/blog/brand-positioning-strategy">protect brand trust</a>.
 
 - q: Will these tactics work for small budgets or only large ad spends?
   a: Many tactics are low-cost growth hacks that work well for solo founders and small teams, headline swaps, micro-commitments, email retargeting, and simple A/B tests that require minimal ad spend but can boost ROI significantly.
@@ -33,7 +33,7 @@ faq:
 
 ## The Power of Dirty Marketing Playbook
 
-The Dirty Marketing Playbook is a practical guide to dirty marketing tactics, dirty marketing playbook strategies, and sneaky marketing techniques that <a href="/conversion-rate-optimization">boost conversions</a> without crossing legal or ethical lines. If you're an internet marketer, entrepreneur, small business owner, or growth hacker who wants direct, actionable methods to increase click-through rates, drive higher conversions, and trigger powerful psychological responses, this playbook puts those conversion hacks at your fingertips.
+The Dirty Marketing Playbook is a practical guide to dirty marketing tactics, dirty marketing playbook strategies, and sneaky marketing techniques that <a href="/blog/conversion-rate-optimization">boost conversions</a> without crossing legal or ethical lines. If you're an internet marketer, entrepreneur, small business owner, or growth hacker who wants direct, actionable methods to increase click-through rates, drive higher conversions, and trigger powerful psychological responses, this playbook puts those conversion hacks at your fingertips.
 
 ### What you’ll learn
 

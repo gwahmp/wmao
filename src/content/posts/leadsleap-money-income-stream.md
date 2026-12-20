@@ -59,7 +59,7 @@ Whether you're a newbie or a seasoned marketer, the platform's clarity, lifetime
 Why Promote LeadsLeap?
 ----------------------
 
-Before diving into the <a href="/income-streams-build-wealth">income streams</a>, let's talk why promoting <span data-link="https://leadsleap.com?r=selvaklnc">LeadsLeap</span> makes sense:
+Before diving into the <a href="/blog/income-streams-build-wealth">income streams</a>, let's talk why promoting <span data-link="https://leadsleap.com?r=selvaklnc">LeadsLeap</span> makes sense:
 
 ### Recurring Income
 
@@ -122,7 +122,7 @@ You cannot promote Coop Links inside the <span data-link="https://leadsleap.com?
 
 Here's how it works:
 
-*   Place the Ad Widget on <a href="/build-business-website-guide">your website</a>, blog, or <span data-link="https://leadsleap.com?r=selvaklnc">LeadsLeap</span> pages
+*   Place the Ad Widget on <a href="/blog/build-business-website-guide">your website</a>, blog, or <span data-link="https://leadsleap.com?r=selvaklnc">LeadsLeap</span> pages
 *   When visitors click the ads, you earn cash and ad credits
 
 ### Earning Potential:
