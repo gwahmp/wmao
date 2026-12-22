@@ -94,7 +94,7 @@ Successful business owners launch before they feel ready. They improve things la
 
 Online business success is a long game. You won't see overnight results. Most entrepreneurs underestimate how much consistent effort it takes to reach the “boiling point.”
 
-Statistics show that nearly 90% of <a href="/blog/online-business-struggle">online businesses fail</a> within the first 120 days, not because the idea is bad, but because people stop too soon.
+Statistics show that nearly 90% of online businesses fail within the first 120 days, not because the idea is bad, but because people stop too soon.
 
 ### Distraction and Lack of Focus
 
@@ -110,7 +110,7 @@ Online, we see headlines like <strong>I made $10,000 in my first month!</strong>
 
 Many are drawn by viral stories of “overnight success.” But behind every success story is usually years of unseen work.
 
-But here's the truth, <a href="/BLOG/5-rules-to-grow-your-business-big">sustainable online success and real growth</a> takes time. It's like planting a seed, you can't rush the harvest.
+But here's the truth, <a href="/blog/5-rules-to-grow-your-business-big">sustainable online success and real growth</a> takes time. It's like planting a seed, you can't rush the harvest.
 
 According to Startup Genome, 70% of startups take two to three years to find a consistent revenue stream.
 

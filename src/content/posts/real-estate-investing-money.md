@@ -49,9 +49,9 @@ How to make money with real estate—rental income, flipping, REITs, and strateg
 Why Invest in Real Estate? A Quick Overview
 -------------------------------------------
 
-**Imagine this**: you're earning money in your sleep. Your property is appreciating, rent is coming in monthly, and [tax benefits](/tax-saving-legal-guide) are quietly working in your favor. That's what makes real estate investing so appealing.
+**Imagine this**: you're earning money in your sleep. Your property is appreciating, rent is coming in monthly, and [tax benefits](/blog/tax-saving-legal-guide) are quietly working in your favor. That's what makes real estate investing so appealing.
 
-Unlike stocks or <a href="/blog/cryptocurrency-digital-economy">cryptocurrency</a> that fluctuate wildly, real estate is a tangible asset. It's something you can see, touch, and improve. And when done wisely, it can [generate passive income](/passive-income-ideas), long-term wealth, and even early retirement.
+Unlike stocks or <a href="/blog/cryptocurrency-digital-economy">cryptocurrency</a> that fluctuate wildly, real estate is a tangible asset. It's something you can see, touch, and improve. And when done wisely, it can [generate passive income](/blog/passive-income-ideas), long-term wealth, and even early retirement.
 
 Before jumping into the how-to, let's talk about **why real estate is such a powerful investment**:
 
@@ -61,7 +61,7 @@ Before jumping into the how-to, let's talk about **why real estate is such a pow
 *   Leverage opportunities, allowing you to buy with borrowed money
 *   Inflation hedge, since property values and rents tend to rise over time
 
-Bottom line? Real estate can generate passive income and grow your [net worth](/calculate-net-worth-guide).
+Bottom line? Real estate can generate passive income and grow your [net worth](/blog/calculate-net-worth-guide).
 
 How Do You Make Money in Real Estate?
 -------------------------------------
@@ -114,7 +114,7 @@ Pros:
 Tips for success:
 
 *   Choose properties in growing areas with low vacancy rates
-*   Run the numbers ([expenses](/reduce-business-expenses) vs. rental income) before you buy
+*   Run the numbers ([expenses](/blog/reduce-business-expenses) vs. rental income) before you buy
 *   Screen your tenants carefully to avoid future headaches
 
 ### House Hacking
@@ -131,7 +131,7 @@ Why it works:
 
 Not into being a landlord? No problem. REITs are perfect for passive investors. You buy shares in a company that owns income-producing real estate.
 
-If you don't want to deal with tenants or toilets, **REITs let you invest in real estate through the [stock market](/stock-market-basic-understanding)**.
+If you don't want to deal with tenants or toilets, **REITs let you invest in real estate through the [stock market](/blog/stock-market-basic-understanding)**.
 
 Good for beginners or those with limited time.
 
@@ -140,7 +140,7 @@ Benefits:
 *   Easy to buy/sell (just like stocks)
 *   No property management required
 *   Low entry cost
-*   Most REIT stocks pay high [dividend yield](/dividend-stock-market-investment-wealth-strategy) around 10%
+*   Most REIT stocks pay high [dividend yield](/blog/dividend-stock-market-investment-wealth-strategy) around 10%
 
 Ideal for beginners who want exposure to real estate without the hassle.
 
@@ -170,7 +170,7 @@ Pros:
 
 ### Real Estate Crowdfunding
 
-This is a newer, more tech-driven way to invest in real estate. Through platforms like Fundrise or RealtyMogul, you can pool money with other investors to [fund large-scale projects](/raise-funding-options-business).
+This is a newer, more tech-driven way to invest in real estate. Through platforms like Fundrise or RealtyMogul, you can pool money with other investors to [fund large-scale projects](/blog/raise-funding-options-business).
 
 Good to know:
 
@@ -185,7 +185,7 @@ Here's a simplified roadmap to get going:
 
 ### Educate Yourself
 
-Don't rush in. Read books, take online courses, and follow real estate blogs, [business](/business) and [finance](/finance) related blogs and magazines or YouTube channels. Knowledge = power.
+Don't rush in. Read books, take online courses, and follow real estate blogs, [business](/blog/category/business) and [finance](/blog/category/finance) related blogs and magazines or YouTube channels. Knowledge = power.
 
 ### Set a Budget
 
@@ -254,7 +254,7 @@ Real estate is a team sport. You'll need:
 *   A lender
 *   A contractor
 *   A property manager (if you're not DIY)
-*   A [professional relationship](/business-relationships-networking) with experts who are already in real estate
+*   A [professional relationship](/blog/business-relationships-networking) with experts who are already in real estate
 
 ### Always Have a Safety Net
 
@@ -342,7 +342,7 @@ Quick Recap: Real Estate Business
 
 *   Real estate offers multiple ways to make money: cash flow, appreciation, loan paydown, and tax breaks.
 *   You can start with little money using REITs, house hacking, or partnerships.
-*   It's a long-term game - treat it like a [business](/startup-business-guide), not a hobby.
+*   It's a long-term game - treat it like a [business](/blog/startup-business-guide), not a hobby.
 *   Avoid common mistakes by doing your homework and building a reliable team.
 
 

@@ -12,6 +12,7 @@ const categories = posts.reduce((acc: Record<string, number>, post) => {
   return acc;
 }, {});
 ---
+
 {/*
 <section class="container mx-auto px-4 py-8">
   <small class="pb-10 d-block">Sponsored Ads</small>
@@ -95,9 +96,7 @@ const categories = posts.reduce((acc: Record<string, number>, post) => {
             />
           </span>
 
-          {
-            /* Add a generic image for the Organization (fixes 'Missing field "image"') */
-          }
+          {/* Add a generic image for the Organization (fixes 'Missing field "image"') */}
           <span
             itemprop="image"
             itemscope
@@ -120,17 +119,29 @@ const categories = posts.reduce((acc: Record<string, number>, post) => {
           itemprop="address"
           itemscope
           itemtype="http://schema.org/PostalAddress">
-          <span class="p-name org" itemprop="name">Wikimint</span>,
-          <span class="p-street-address" itemprop="streetAddress"
-            >Saraswathi Nagar, Neelankarai</span
-          >,
-          <span class="p-locality" itemprop="addressLocality">Chennai</span>,
-          <span class="p-region" itemprop="addressRegion">Tamil Nadu</span>,
-          <span class="p-postal-code" itemprop="postalCode">600115</span>,
-          <span>India</span>
-          <span class="p-country-name sr-only" itemprop="addressCountry"
-            >IN</span
-          >
+          <span class="p-name org" itemprop="name">
+            Wikimint
+          </span>
+          ,
+          <span class="p-street-address" itemprop="streetAddress">
+            Saraswathi Nagar, Neelankarai
+          </span>
+          ,
+          <span class="p-locality" itemprop="addressLocality">
+            Chennai
+          </span>
+          ,
+          <span class="p-region" itemprop="addressRegion">
+            Tamil Nadu
+          </span>
+          ,
+          <span class="p-postal-code" itemprop="postalCode">
+            600115
+          </span>
+          ,<span>India</span>
+          <span class="p-country-name sr-only" itemprop="addressCountry">
+            IN
+          </span>
         </p>
 
         <hr class="border my-2" />
@@ -194,10 +205,7 @@ const categories = posts.reduce((acc: Record<string, number>, post) => {
           itemprop="sameAs"
           content="https://www.linkedin.com/company/wikimintofficial"
         />
-        <meta
-          itemprop="sameAs"
-          content="https://www.youtube.com/channel/UCWxiax3p4uu8qQhfVPak2VA"
-        />
+        <meta itemprop="sameAs" content="https://www.youtube.com/c/wikimint" />
       </div>
     </div>
 
@@ -377,7 +385,7 @@ const categories = posts.reduce((acc: Record<string, number>, post) => {
           </svg>
         </a>
         <a
-          href="https://www.youtube.com/channel/UCWxiax3p4uu8qQhfVPak2VA"
+          href="https://www.youtube.com/c/wikimint"
           aria-label="Wtach Wikimint on YouTube"
           title="Watch Wikimint on YouTube"
           class="text-gray-600 hover:text-gray-900">
@@ -409,10 +417,9 @@ const categories = posts.reduce((acc: Record<string, number>, post) => {
     {/* Header */}
     <div class="flex justify-between items-center px-5 py-4 border-b">
       <span class="text-xl font-semibold my-0 py-0">Menu</span>
-      <button
-        class="close-canvas text-gray-500 hover:text-gray-700 text-3xl leading-none"
-        >&times;</button
-      >
+      <button class="close-canvas text-gray-500 hover:text-gray-700 text-3xl leading-none">
+        &times;
+      </button>
     </div>
     {/* Content */}
     <div class="p-4">
@@ -429,31 +436,57 @@ const categories = posts.reduce((acc: Record<string, number>, post) => {
 
       <div class="my-3 bg-gray-200 p-5">
         <div class="mo">
-          <p class="truncate">Hi, <span class="dname">Wikimint member</span></p>
+          <p class="truncate">
+            Hi, <span class="dname">Wikimint member</span>
+          </p>
           <span
             role="button"
-            class="block my-3 w-full logout text-red-600 py-1 px-3 text-center border border-red-600"
-            >Logout</span
-          >
+            class="block my-3 w-full logout text-red-600 py-1 px-3 text-center border border-red-600">
+            Logout
+          </span>
         </div>
         <div class="go">
           <p>Create your brand. Promote yourself lifetime free.</p>
-          <span role="button" class="block my-3 w-full login btn">Login</span>
+          <span role="button" class="block my-3 w-full login btn">
+            Login
+          </span>
         </div>
       </div>
       <nav>
         <ul class="space-y-2">
-          <li><a href="/web-development-services">Web Development</a></li>
-          <li><a href="/seo-audit">SEO Audit</a></li>
-          <li><a href="/toolbox">Tools Directory</a></li>
-          <li><a href="/digital-assets">Digital Assets</a></li>
-          <li><a href="/recommended">Recommended</a></li>
-          <li><a href="/blog">Blog</a></li>
-          <li><a href="/sitemap">Sitemap</a></li>
-          <li><a href="/about">About</a></li>
-          <li><a href="/contact">Contact</a></li>
-          <li><a href="/legal#terms">Terms</a></li>
-          <li><a href="/legal#privacy">Privacy</a></li>
+          <li>
+            <a href="/web-development-services">Web Development</a>
+          </li>
+          <li>
+            <a href="/seo-audit">SEO Audit</a>
+          </li>
+          <li>
+            <a href="/toolbox">Tools Directory</a>
+          </li>
+          <li>
+            <a href="/digital-assets">Digital Assets</a>
+          </li>
+          <li>
+            <a href="/recommended">Recommended</a>
+          </li>
+          <li>
+            <a href="/blog">Blog</a>
+          </li>
+          <li>
+            <a href="/sitemap">Sitemap</a>
+          </li>
+          <li>
+            <a href="/about">About</a>
+          </li>
+          <li>
+            <a href="/contact">Contact</a>
+          </li>
+          <li>
+            <a href="/legal#terms">Terms</a>
+          </li>
+          <li>
+            <a href="/legal#privacy">Privacy</a>
+          </li>
         </ul>
       </nav>
     </div>
@@ -467,11 +500,12 @@ const categories = posts.reduce((acc: Record<string, number>, post) => {
       method="post"
       class="relative">
       <h2 class="font-semibold text-white mb-2">
-        Join Our Free Newsletter <span
+        Join Our Free Newsletter{" "}
+        <span
           onclick="closePopup()"
-          class="absolute pb-3 right-2 text-white text-3xl cursor-pointer"
-          >&times;</span
-        >
+          class="absolute pb-3 right-2 text-white text-3xl cursor-pointer">
+          &times;
+        </span>
       </h2>
 
       <p class="text-sm text-white mb-5">
@@ -488,7 +522,9 @@ const categories = posts.reduce((acc: Record<string, number>, post) => {
       <input type="hidden" name="redirect" value="" />
       <input type="hidden" name="source" value="" />
 
-      <button type="submit" class="w-full btn"> Subscribe </button>
+      <button type="submit" class="w-full btn">
+        Subscribe
+      </button>
     </form>
 
     <p class="text-sm text-right text-white mt-4 mb-0">

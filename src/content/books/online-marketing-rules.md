@@ -37,14 +37,14 @@ This ebook is designed for entrepreneurs, affiliate marketers, coaches, content 
 
 ### Why These Rules Matter in Digital Marketing
 
-Success in [digital marketing](/digital-marketing-strategy) isn’t random, it’s built on repeatable systems. Too many people jump in without clear direction and end up [wasting money on ads, tools, or ideas](/reduce-business-expenses) that don’t generate results. The rules in this ebook cut through the noise and focus on what actually works.
+Success in [digital marketing](/blog/digital-marketing-strategy) isn’t random, it’s built on repeatable systems. Too many people jump in without clear direction and end up [wasting money on ads, tools, or ideas](/blog/reduce-business-expenses) that don’t generate results. The rules in this ebook cut through the noise and focus on what actually works.
 
 - <b>Rule 1</b>: <strong>Sell something first</strong>. Until you sell a product or service, you don’t have a business.
 - <b>Rule 2</b>: <strong>Get profitable fast</strong>. Avoid unnecessary debt by ensuring your investments pay off quickly.
 - <b>Rule 5</b>: <strong>Upsell effectively</strong>. Learn how to move customers from small purchases to higher-value offers.
-- <b>Rule 10</b>: <strong>Build a list first</strong>. Your [email list](/leadsleap-leads-list-manager) is the most [valuable asset](/build-online-business-assets) for long-term growth.
+- <b>Rule 10</b>: <strong>Build a list first</strong>. Your [email list](/leadsleap-leads-list-manager) is the most [valuable asset](/blog/build-online-business-assets) for long-term growth.
 
-Each rule comes with real-world [business and marketing insights](/leadsleap-learn-marketing-insights), making it easy to apply directly to your own projects.
+Each rule comes with real-world [business and marketing insights](/blog/leadsleap-learn-marketing-insights), making it easy to apply directly to your own projects.
 
 ### Key Takeaways from the Ebook
 
@@ -54,10 +54,10 @@ Before scaling, you must set up a strong base. This book emphasizes selling earl
 
 #### 2. Smart Growth and Networking
 
-The ebook highlights the importance of [building relationships](/business-relationships-networking), with customers, competitors, and partners. Making a new connection every day, treating affiliates like gold, and collaborating instead of competing are powerful growth multipliers.
+The ebook highlights the importance of [building relationships](/blog/business-relationships-networking), with customers, competitors, and partners. Making a new connection every day, treating affiliates like gold, and collaborating instead of competing are powerful growth multipliers.
 
 #### 3. Productivity, Mindset, and Longevity
 
-Sustainable success requires discipline and balance. You’ll discover why rest matters as much as work, how to prioritize tasks effectively, and why failing fast is better than standing still. The book also dives into the [importance of positivity](/law-attraction-business-life-success), [creativity](/unlocking-power-of-creative-thinking), and celebrating small wins to keep momentum alive.
+Sustainable success requires discipline and balance. You’ll discover why rest matters as much as work, how to prioritize tasks effectively, and why failing fast is better than standing still. The book also dives into the [importance of positivity](/blog/law-attraction-business-life-success), [creativity](/blog/unlocking-power-of-creative-thinking), and celebrating small wins to keep momentum alive.
 
-By the time you finish, you’ll have a complete [blueprint for online marketing](/leadsleap-digital-marketing-practical-guide) that covers sales, mindset, [business growth strategies](/5-rules-to-grow-your-business-big), and <a href="/blog/marketing-automation-systems">marketing automation</a>. These are not theories, they’re proven rules that have helped countless marketers succeed.
+By the time you finish, you’ll have a complete [blueprint for online marketing](/blog/leadsleap-digital-marketing-practical-guide) that covers sales, mindset, [business growth strategies](/blog/5-rules-to-grow-your-business-big), and <a href="/blog/marketing-automation-systems">marketing automation</a>. These are not theories, they’re proven rules that have helped countless marketers succeed.

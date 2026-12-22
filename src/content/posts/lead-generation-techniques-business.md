@@ -46,7 +46,7 @@ summary: "Generating high-quality business leads is critical for rapid success a
 <h3>Strategy 10: Analyze and Adjust Your Strategies</h3>
 <p>Regularly analyzing your lead generation performance helps ensure ongoing improvement—track KPIs such as conversion rates, traffic sources, and engagement levels to refine your approach.</p>
 <h2>How Long Does It Take to See Results from These Strategies?</h2>
-<p>Results vary depending on the strategy used. The key is consistency—most <strong>high-quality lead generation</strong> tactics compound over time, building momentum as your <a href="/BLOG/5-rules-to-grow-your-business-big">brand visibility and reputation grow</a>. Generally:</p>
+<p>Results vary depending on the strategy used. The key is consistency—most <strong>high-quality lead generation</strong> tactics compound over time, building momentum as your <a href="/blog/5-rules-to-grow-your-business-big">brand visibility and reputation grow</a>. Generally:</p>
 <ul>
   <li>Paid ads: 1–2 weeks</li>
   <li>Social media & email: 1–2 months</li>

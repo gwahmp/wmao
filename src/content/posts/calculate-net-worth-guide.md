@@ -63,7 +63,7 @@ What is Net Worth?
 
 At its core, **net worth is what you own minus what you owe**. Simple, right?
 
-Think of it like this: If you sold everything you own - your car, your house, your [investments](/investment-strategies-future-growth) - and paid off every single debt you have, how much would you have left?
+Think of it like this: If you sold everything you own - your car, your house, your [investments](/blog/investment-strategies-future-growth) - and paid off every single debt you have, how much would you have left?
 
 That leftover number is your net worth.
 
@@ -87,7 +87,7 @@ Understanding your net worth is like using a roadmap to navigate your financial 
 
 *   **It shows your true financial health.** High income doesn't always mean high net worth. Someone earning $200K a year but drowning in debt may have a lower net worth than someone earning $50K and saving wisely.
 *   **It tracks progress over time.** Net worth gives you a clear way to measure if you're moving forward or backward financially.
-*   **It helps with goal setting.** Want to retire early? Buy a house? [Start a business?](/startup-business-guide) To create a realistic financial plan, it's essential to understand where your net worth stands.
+*   **It helps with goal setting.** Want to retire early? Buy a house? [Start a business?](/blog/startup-business-guide) To create a realistic financial plan, it's essential to understand where your net worth stands.
 *   **It highlights financial red flags.** A negative net worth can be a wake-up call to rethink spending or tackle debt.
 
 How to Calculate Net Worth (Step-by-Step)
@@ -102,8 +102,8 @@ The first step is to note down anything you own that holds financial value.
 #### Examples of common assets:
 
 *   **Cash** (in checking/savings accounts)
-*   **Investments** ([stocks](/stock-market-basic-understanding), mutual funds, retirement accounts)
-*   **[Real estate](/real-estate-investing-money)** (current market value of your home or rental property)
+*   **Investments** ([stocks](/blog/stock-market-basic-understanding), mutual funds, retirement accounts)
+*   **[Real estate](/blog/real-estate-investing-money)** (current market value of your home or rental property)
 *   **Vehicles** (cars, motorcycles - use current resale value)
 *   **Personal valuables** (jewelry, collectibles, electronics)
 *   **Business ownership** (if applicable)
@@ -209,7 +209,7 @@ Okay, you've got your number. Now what? If your net worth is negative or not qui
 
 *   Contribute to retirement accounts
 *   Consider index funds or ETFs
-*   Reinvest [dividends to grow your wealth](/dividend-stock-market-investment-wealth-strategy)
+*   Reinvest [dividends to grow your wealth](/blog/dividend-stock-market-investment-wealth-strategy)
 
 ### Avoid Lifestyle Inflation
 

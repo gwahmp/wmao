@@ -37,11 +37,11 @@ The Dirty Marketing Playbook is a practical guide to dirty marketing tactics, di
 
 ### What you’ll learn
 
-Inside this playbook you’ll find a blend of proven [digital marketing](/digital-marketing-strategy) tricks, psychological persuasion methods, headline and copy formulas, and tested call-to-action strategies. Each tactic is explained step-by-step, with real-world examples, implementation checklists, and variations that fit paid ads, [email marketing](/email-marketing-strategy), landing pages, and social campaigns. You’ll discover how small changes, word choice, layout, timing, or social proof, can lift conversion rates dramatically and sustainably. The focus is on practical conversion hacks you can test in a single day.
+Inside this playbook you’ll find a blend of proven [digital marketing](/blog/digital-marketing-strategy) tricks, psychological persuasion methods, headline and copy formulas, and tested call-to-action strategies. Each tactic is explained step-by-step, with real-world examples, implementation checklists, and variations that fit paid ads, [email marketing](/blog/email-marketing-strategy), landing pages, and social campaigns. You’ll discover how small changes, word choice, layout, timing, or social proof, can lift conversion rates dramatically and sustainably. The focus is on practical conversion hacks you can test in a single day.
 
 ### Tactical chapters and use-cases
 
-Chapters include attention-grabbing headline structures, urgency and scarcity mechanics that feel authentic rather than pushy, social proof amplification techniques, micro-commitments that lead to bigger buys, and subtle framing that steers user choice. You’ll also get growth hacks for [list-building](/leadsleap-leads-list-manager), a retargeting playbook to re-warm cold leads, and low-cost testing frameworks to safely run multiple experiments. Concrete examples show how to adapt each tactic for B2C funnels, B2B lead gen, SaaS free trial optimization, and e-commerce checkout recovery.
+Chapters include attention-grabbing headline structures, urgency and scarcity mechanics that feel authentic rather than pushy, social proof amplification techniques, micro-commitments that lead to bigger buys, and subtle framing that steers user choice. You’ll also get growth hacks for [list-building](/blog/leadsleap-leads-list-manager), a retargeting playbook to re-warm cold leads, and low-cost testing frameworks to safely run multiple experiments. Concrete examples show how to adapt each tactic for B2C funnels, B2B lead gen, SaaS free trial optimization, and e-commerce checkout recovery.
 
 ### Ethical boundaries, compliance, and testing
 
@@ -49,10 +49,10 @@ The book makes an explicit distinction between unethical manipulation and clever
 
 ### Mini case studies and templates
 
-Real short case studies show the tactics in action: a landing page tweak that improved opt-ins by 37%, an email subject-line test that doubled open rates, and a retargeting sequence that cut cart abandonment by 22%. Templates include headline swipes, urgency timers, social-proof snippets, and a simple tracking spreadsheet to attribute uplift. These resources make it fast to apply the playbook to your own [marketing funnels](/leadsleap-sales-funnel-manager).
+Real short case studies show the tactics in action: a landing page tweak that improved opt-ins by 37%, an email subject-line test that doubled open rates, and a retargeting sequence that cut cart abandonment by 22%. Templates include headline swipes, urgency timers, social-proof snippets, and a simple tracking spreadsheet to attribute uplift. These resources make it fast to apply the playbook to your own [marketing funnels](/blog/leadsleap-sales-funnel-manager).
 
 ### Who should read it
 
 This playbook is ideal for marketers who are comfortable testing and iterating,  from solo founders and freelance copywriters to in-house growth teams. If you want actionable, high-ROI methods, ranging from headline formulas to behavioral nudges, that don’t require huge ad budgets, this book is for you.
 
-Start using the Dirty Marketing Playbook today and turn crafty persuasion into measurable [business growth](/5-rules-to-grow-your-business-big) without sacrificing ethics or brand trust.
+Start using the Dirty Marketing Playbook today and turn crafty persuasion into measurable [business growth](/blog/5-rules-to-grow-your-business-big) without sacrificing ethics or brand trust.

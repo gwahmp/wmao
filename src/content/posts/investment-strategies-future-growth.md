@@ -78,7 +78,7 @@ faq:
 
 ![Explore the best investment opportunities for future growth, including stocks, mutual funds, real estate, and emerging industries to secure your finances.](/assets/images/blog/best-investment-opportunities-for-future-growth.webp "Best Investment Opportunities for Future Growth")
 
-Discover smart investment options like stocks, [real estate](/real-estate-investing-money), and mutual funds to secure your financial future.
+Discover smart investment options like stocks, [real estate](/blog/real-estate-investing-money), and mutual funds to secure your financial future.
 
 **You'll learn:**
 
@@ -128,7 +128,7 @@ If you're risk-averse, here are some safe investments with high returns:
 
 *   **Post Office Monthly Income Scheme (POMIS)**: Guaranteed monthly returns.
 *   **Senior Citizens Savings Scheme (SCSS)**: Ideal for retirees with high interest.
-*   **Public Provident Fund (PPF)**: Long-term [tax-free savings](/tax-saving-legal-guide) with decent returns.
+*   **Public Provident Fund (PPF)**: Long-term [tax-free savings](/blog/tax-saving-legal-guide) with decent returns.
 *   **RBI Bonds**: Safe government bonds with fixed interest rates.
 
 ### Best Investment Plan for Monthly Income
@@ -196,7 +196,7 @@ Here's a step-by-step guide to picking the best investment strategy in India:
 Turning Your Investing Skills into a Profitable Online Business
 ---------------------------------------------------------------
 
-If you have a strong understanding of investments and strategies, you can definitely convert your investing skills into a [profitable online business](/best-online-business-ideas). Many people are monetizing their expertise in investing through platforms like blogs ([Blogging](/start-blogging-make-money)), [podcasts](https://app.wikimint.com/glossary/podcast), [social media](/social-media-influencer-make-money-online) like YouTube channels, or online courses.
+If you have a strong understanding of investments and strategies, you can definitely convert your investing skills into a [profitable online business](/blog/best-online-business-ideas). Many people are monetizing their expertise in investing through platforms like blogs ([Blogging](/blog/start-blogging-make-money)), [podcasts](https://app.wikimint.com/glossary/podcast), [social media](/blog/social-media-influencer-make-money-online) like YouTube channels, or online courses.
 
 You could offer investment coaching, create educational content, or even start a subscription-based newsletter with market insights and stock recommendations. By sharing your knowledge and strategies, you can build a loyal audience and generate income while helping others make informed investment decisions.
 

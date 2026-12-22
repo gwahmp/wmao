@@ -32,7 +32,7 @@ faq:
 
 ## Unlock the True Power of Internet Marketing
 
-When it comes to [making money online](/passive-income-ideas), there’s a world of difference between theory and practice. Marketing Secrets Unlocked is designed to bridge that gap and equip you with actionable techniques that actually work in today’s competitive digital landscape.
+When it comes to [making money online](/blog/passive-income-ideas), there’s a world of difference between theory and practice. Marketing Secrets Unlocked is designed to bridge that gap and equip you with actionable techniques that actually work in today’s competitive digital landscape.
 
 Unlike generic guides filled with fluff, this ebook dives straight into the core marketing secrets used by successful digital entrepreneurs, strategies that are rarely shared openly but are consistently responsible for driving sales, building trust, and scaling businesses.
 
@@ -46,7 +46,7 @@ Inside, you’ll discover:
 
 - The subtle tricks of the trade used in high-converting sales pages.
 - Why certain marketing campaigns flop while others consistently generate profits.
-- How to apply the same strategies top marketers use, [without wasting money](/reduce-business-expenses) on trial and error.
+- How to apply the same strategies top marketers use, [without wasting money](/blog/reduce-business-expenses) on trial and error.
 
 ### 2. The Trade Secrets of Successful Marketers
 
@@ -62,8 +62,8 @@ These strategies aren’t just theory, they’re the same principles successful 
 
 ### 3. Transform Your Online Business and Income
 
-The biggest breakthrough of Marketing Secrets Unlocked is that it gives you the master keys to [online business](/best-online-business-ideas) success. By incorporating these secrets, you’ll build a system where your efforts naturally generate more sales, more engagement, and ultimately more income.
+The biggest breakthrough of Marketing Secrets Unlocked is that it gives you the master keys to [online business](/blog/best-online-business-ideas) success. By incorporating these secrets, you’ll build a system where your efforts naturally generate more sales, more engagement, and ultimately more income.
 
-Whether you’re launching your first product, improving an existing website, or looking to [grow your business](/5-rules-to-grow-your-business-big) and <a href="/blog/brand-positioning-strategy">brand</a>, this ebook is your roadmap. You’ll not only learn what works but also why it works, so you can replicate results with confidence.
+Whether you’re launching your first product, improving an existing website, or looking to [grow your business](/blog/5-rules-to-grow-your-business-big) and <a href="/blog/brand-positioning-strategy">brand</a>, this ebook is your roadmap. You’ll not only learn what works but also why it works, so you can replicate results with confidence.
 
-By the end of this book, you’ll have the clarity, direction, and strategies needed to transform your [digital marketing efforts](/digital-marketing-strategy) into a sustainable, income-generating business.
+By the end of this book, you’ll have the clarity, direction, and strategies needed to transform your [digital marketing efforts](/blog/digital-marketing-strategy) into a sustainable, income-generating business.

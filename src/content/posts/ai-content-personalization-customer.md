@@ -36,7 +36,7 @@ How AI Personalisation Works
 
 Artificial intelligence works with data to make personalisation possible. It stores information about what you have bought or clicked on a website. Then, it analyses the data to learn about customer preferences. For example, someone who purchases dog food could suggest dog toys. Because of this, it looks like the brand is aware of customer needs.
 
-AI allows marketers to personalise the messages they send to customers. [Around 85.1% of AI usеrs](https://www.esparkinfo.com/blog/artificial-intelligence-statistics) usе it for [blog content creation](/start-blogging-make-money). Advertisers might [reach us either through email](/leadsleap-email-broadcasting-tips) or social media ads. When ads are personalised, they matter more to the person seeing them. If people find things they like, they often end up buying them. Customer information is also always being automatically updated by artificial intelligence. That's how we ensure new and precise suggestions.
+AI allows marketers to personalise the messages they send to customers. [Around 85.1% of AI usеrs](https://www.esparkinfo.com/blog/artificial-intelligence-statistics) usе it for [blog content creation](/blog/start-blogging-make-money). Advertisers might [reach us either through email](/blog/leadsleap-email-broadcasting-tips) or social media ads. When ads are personalised, they matter more to the person seeing them. If people find things they like, they often end up buying them. Customer information is also always being automatically updated by artificial intelligence. That's how we ensure new and precise suggestions.
 
 AI Personalisation in Different Industries
 ------------------------------------------
@@ -66,11 +66,11 @@ Artificial intelligence creates experiences that feel personal. When customers g
 
 ### More Sales
 
-Personalisation makes customers want to buy, and tailored suggestions grab attention. Customers are more likely to purchase when ads feel relevant, boosting sales and [growing businesses](/5-rules-to-grow-your-business-big).
+Personalisation makes customers want to buy, and tailored suggestions grab attention. Customers are more likely to purchase when ads feel relevant, boosting sales and [growing businesses](/blog/5-rules-to-grow-your-business-big).
 
 ### Saves Money
 
-Artificial intelligence <a href="/blog/automate-business-processes-guide">automates tasks</a> like data analysis, saving businesses time and money. This means they have more time to brainstorm and less time to do regular work. Personalisation [cuts marketing costs](/reduce-business-expenses) by targeting the right people.
+Artificial intelligence <a href="/blog/automate-business-processes-guide">automates tasks</a> like data analysis, saving businesses time and money. This means they have more time to brainstorm and less time to do regular work. Personalisation [cuts marketing costs](/blog/reduce-business-expenses) by targeting the right people.
 
 ### Better Decisions
 
@@ -112,7 +112,7 @@ Tell customers how you use their data. This builds trust, and it lets them know 
 
 ### Update AI Models
 
-Keep [artificial intelligence models](/chatgpt-ai-technology-importance) fresh by training them with new data regularly. Also you can use [AI content generators](https://www.semrush.com/blog/ai-content-generators/) to create content easily. This ensures that personalisation stays relevant and accurate over time.
+Keep [artificial intelligence models](/blog/chatgpt-ai-technology-importance) fresh by training them with new data regularly. Also you can use [AI content generators](https://www.semrush.com/blog/ai-content-generators/) to create content easily. This ensures that personalisation stays relevant and accurate over time.
 
 ### Plan Carefully
 
@@ -145,6 +145,6 @@ Businesses will use artificial intelligence in more ways than before. Personalis
 Wrapping Up
 -----------
 
-In the future, [marketing](/marketing) will be driven by personalisation. Artificial intelligence provides an easy and powerful solution. Companies are now able to reach their customers in new and improved ways. Personalisation benefits customers in various areas, such as retail and healthcare. It helps you sell more and use less time to do so.
+In the future, [marketing](/blog/category/marketing) will be driven by personalisation. Artificial intelligence provides an easy and powerful solution. Companies are now able to reach their customers in new and improved ways. Personalisation benefits customers in various areas, such as retail and healthcare. It helps you sell more and use less time to do so.
 
-We should also pay attention to problems such as privacy. However, when artificial intelligence is planned well, it brings outstanding results. Amazon and Sephora are good examples of companies that have won customers' hearts. It's all about [making marketing easy and enjoyable](/leadsleap-digital-marketing-practical-guide).
+We should also pay attention to problems such as privacy. However, when artificial intelligence is planned well, it brings outstanding results. Amazon and Sephora are good examples of companies that have won customers' hearts. It's all about [making marketing easy and enjoyable](/blog/leadsleap-digital-marketing-practical-guide).

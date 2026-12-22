@@ -111,7 +111,7 @@ A startup is a business built from the ground up by an entrepreneur. There's no 
 
 ### Real-World Example:
 
-[Elon Musk](/elon-musk) didn't buy a Tesla franchise—he built it from the ground up, taking huge risks to develop an innovative electric vehicle brand.
+[Elon Musk](/blog/elon-musk) didn't buy a Tesla franchise—he built it from the ground up, taking huge risks to develop an innovative electric vehicle brand.
 
 Key Differences Between Franchise and Startup
 ---------------------------------------------
@@ -181,8 +181,8 @@ Your decision depends on your risk tolerance, investment capacity, and business 
 
 ### Choose a Startup If:
 
-*   You have a **[unique business idea](/best-online-business-ideas)**.
-*   You enjoy **[creativity and innovation](/unlocking-power-of-creative-thinking)**.
+*   You have a **[unique business idea](/blog/best-online-business-ideas)**.
+*   You enjoy **[creativity and innovation](/blog/unlocking-power-of-creative-thinking)**.
 *   You can handle **uncertainty and financial risks**.
 *   You want full control over your brand.
 
