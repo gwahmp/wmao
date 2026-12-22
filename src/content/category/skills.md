@@ -2,6 +2,7 @@
 title: "Skills Development – Learning, Growth & Professional Success"
 description: "Enhance your skills with tips for personal growth, professional development, and hobbies. Discover guides to learning and mastering valuable abilities."
 h1: "Skills for Learning, Personal Growth, and Professional Success"
+name: Skills
 
 image: "skills-articles-blog-posts.webp"
 ---

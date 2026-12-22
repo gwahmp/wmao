@@ -20,11 +20,6 @@
     "description": "Simple cloud accounting tool with invoicing and basic financial reports."
   },
   {
-    "name": "Akaunting",
-    "url": "https://akaunting.com",
-    "description": "Open-source online accounting software for small companies."
-  },
-  {
     "name": "Dolibarr",
     "url": "https://www.dolibarr.org",
     "description": "Open-source ERP and accounting system for SMEs."

@@ -2,6 +2,7 @@
 title: "Money Ideas – Tips, Side Hustles & Ways to Earn Online"
 description: "Discover money-making ideas, side hustles, and passive income tips. Explore proven ways to earn online and offline with practical guides and strategies."
 h1: "Money-Making Ideas, Tips, and Proven Ways to Earn Online"
+name: Money
 
 image: "money-articles-blog-posts.webp"
 ---

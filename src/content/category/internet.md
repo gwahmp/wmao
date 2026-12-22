@@ -2,6 +2,7 @@
 title: "Internet Trends – Digital World, Tech News & Online Insights"
 description: "Explore the Internet category with the latest tech news, online trends, and digital insights. Stay updated and navigate the evolving digital world."
 h1: "Internet Trends, Tech News, and Digital World Insights"
+name: Internet
 
 image: "internet-articles-blog-posts.webp"
 ---

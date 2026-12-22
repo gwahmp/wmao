@@ -39,7 +39,27 @@ const categoryCollection = defineCollection({
   schema: categorySchema,
 });
 
+// Add these two collections
+const developerCollection = defineCollection({
+  schema: basePostSchema,
+});
+
+const seoCollection = defineCollection({
+  schema: basePostSchema,
+});
+const developerCategoryCollection = defineCollection({
+  schema: categorySchema,
+});
+
+const seoCategoryCollection = defineCollection({
+  schema: categorySchema,
+});
+
 export const collections = {
   posts: postsCollection,
   category: categoryCollection,
+  developer: developerCollection,
+  "developer-category": developerCategoryCollection,
+  seo: seoCollection,
+  "seo-category": seoCategoryCollection,
 };

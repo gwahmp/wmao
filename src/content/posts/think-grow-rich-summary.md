@@ -99,7 +99,7 @@ By repeating affirmations and visualizing success, you reprogram your subconscio
 
 **Real-world example**: Athletes and entrepreneurs often visualize success before it happens. Studies show visualization can increase motivation and improve performance.
 
-**Affirmation Exercise**: Write and repeat a statement like “I am confidently earning $10K/month through my [online business](/best-online-business-ideas).”
+**Affirmation Exercise**: Write and repeat a statement like “I am confidently earning $10K/month through my [online business](/blog/best-online-business-ideas).”
 
 ### Faith Builds the Foundation of Belief
 
@@ -180,7 +180,7 @@ It's not about knowing everything. It's about knowing what's useful.
 
 Hill emphasizes applied knowledge over general education. Find specialized knowledge in your field - through books, mentors, or experience - and use it to solve problems.
 
-**Example**: [Elon Musk](/elon-musk) didn't have degrees in rocket science - but he learned the critical knowledge and built SpaceX.
+**Example**: [Elon Musk](/blog/elon-musk) didn't have degrees in rocket science - but he learned the critical knowledge and built SpaceX.
 
 **Tip**: Pick one skill that has high market value (copywriting, sales, coding, investing) and master it.
 
@@ -230,7 +230,7 @@ Imagination – The Workshop of the Mind
 
 Hill defines two types of imagination: synthetic (rearranging old ideas) and creative (new ideas).
 
-Every invention, business, or [startup](/startup-business-guide) began as an idea. And most wealthy people used imagination to solve problems, create value, or see what others couldn't.
+Every invention, business, or [startup](/blog/startup-business-guide) began as an idea. And most wealthy people used imagination to solve problems, create value, or see what others couldn't.
 
 **Case Study**: Airbnb's founders imagined people renting out air mattresses in apartments during a convention - now it's a billion-dollar company.
 
@@ -454,7 +454,7 @@ Even major icons like Henry Ford, Andrew Carnegie, and Thomas Edison all had mas
 
 ### How to Start Your Own Master Mind
 
-You don't need a [massive network](/business-relationships-networking) or formal invite to create one. Just start small.
+You don't need a [massive network](/blog/business-relationships-networking) or formal invite to create one. Just start small.
 
 Here's how:
 
@@ -484,7 +484,7 @@ Hill believed that the energy behind desire, love, and passion can be redirected
 
 At first glance, this chapter might sound a little strange. But Hill isn't talking about anything inappropriate - he's talking about **raw human energy**. And sexual energy, as he explains, is one of the strongest forms of drive we have.
 
-The big idea? You can **redirect that powerful energy** toward your goals, business, and [creativity](/unlocking-power-of-creative-thinking). Instead of letting it get wasted or misused, channel it into something productive.
+The big idea? You can **redirect that powerful energy** toward your goals, business, and [creativity](/blog/unlocking-power-of-creative-thinking). Instead of letting it get wasted or misused, channel it into something productive.
 
 ### Turning Passion into Purpose
 
@@ -624,7 +624,7 @@ In other words, you start developing **trust in your own judgment**.
 
 Many successful entrepreneurs and creatives talk about **gut decisions** or **flashes of insight** that led to their biggest wins. They didn't always have data or proof - but they trusted the signal. That's the Sixth Sense in action.
 
-Your [job is to stay open and aware](/top-career-tips-business-ideas):
+Your [job is to stay open and aware](/blog/top-career-tips-business-ideas):
 
 *   Notice when your gut says yes or no
 *   Reflect on intuitive ideas before dismissing them
@@ -670,7 +670,7 @@ Supporting Stats
 
 *   According to the **National Study of Millionaires**, 79% didn't inherit wealth - they built it with consistent habits.
 *   A study by **Thomas Corley** found 88% of self-made millionaires read daily for growth.
-*   The average millionaire has **7 income streams** - including business, [investments](/investment-strategies-future-growth), [real estate](/real-estate-investing-money), and side hustles.
+*   The average millionaire has **7 income streams** - including business, [investments](/blog/investment-strategies-future-growth), [real estate](/blog/real-estate-investing-money), and side hustles.
 
 Real Wealth Starts in the Mind: My Financial Advice from Think and Grow Rich
 ----------------------------------------------------------------------------
@@ -692,7 +692,7 @@ And finally, trust your gut. When you combine focus, discipline, and action, you
 
 This book didn't just give me ideas - it gave me a new way to think, and that alone is priceless.
 
-So if you're serious about [financial freedom or business success](/rich-dad-poor-dad-summary-action-guide), don't just read Think and Grow Rich - live it.
+So if you're serious about [financial freedom or business success](/blog/rich-dad-poor-dad-summary-action-guide), don't just read Think and Grow Rich - live it.
 
 Conclusion: Start Thinking Rich, Then Act Rich
 ----------------------------------------------

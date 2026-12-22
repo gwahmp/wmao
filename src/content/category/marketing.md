@@ -2,6 +2,7 @@
 title: "Marketing Strategies – Digital, Affiliate & Advertising Tips"
 description: "Explore expert insights on digital marketing, affiliate strategies, and advertising tips. Discover the latest tools and trends to grow your business online."
 h1: "Digital Marketing, Affiliate Strategies, and Advertising Insights"
+name: Marketing
 
 image: "marketing-articles-blog-posts.webp"
 ---

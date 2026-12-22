@@ -2,6 +2,7 @@
 title: "Finance Tips – Budgeting, Investing & Money Management"
 description: "Explore expert advice on budgeting, investing, saving, and personal finance. Get smart, simple, and actionable tips to manage your money effectively."
 h1: "Smart Finance Tips for Budgeting, Investing, and Saving"
+name: Finance
 
 image: "finance-articles-blog-posts.webp"
 ---

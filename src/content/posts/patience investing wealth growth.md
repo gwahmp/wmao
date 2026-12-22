@@ -150,7 +150,7 @@ When business income feels uncertain, market drops can feel scary. This leads to
 
 ### Long-Term Thinking Matches Business Growth
 
-<a href="/BLOG/5-rules-to-grow-your-business-big">Businesses grow</a> slowly at first, then faster over time. Investing works the same way. Patience aligns well with how real value builds.
+<a href="/blog/5-rules-to-grow-your-business-big">Businesses grow</a> slowly at first, then faster over time. Investing works the same way. Patience aligns well with how real value builds.
 
 ### Side Hustles and Investing Work Together
 

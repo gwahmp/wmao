@@ -136,7 +136,7 @@ Choose the one that motivates you more. The most important part is staying consi
 
 ### Investing: Let Your Money Grow
 
-Make your money work for You through [investing](/investment-strategies-future-growth). While saving lays the foundation, it's investing that truly helps your money grow over time. Once your budget is solid and your savings are growing, it's time to invest. This is where real wealth-building happens.
+Make your money work for You through [investing](/blog/investment-strategies-future-growth). While saving lays the foundation, it's investing that truly helps your money grow over time. Once your budget is solid and your savings are growing, it's time to invest. This is where real wealth-building happens.
 
 #### Beginner investing tips: Basics of investing
 
@@ -147,10 +147,10 @@ Make your money work for You through [investing](/investment-strategies-future-g
 
 #### Where to Invest:
 
-*   [Stocks](/stock-market-basic-understanding)
+*   [Stocks](/blog/stock-market-basic-understanding)
 *   Mutual funds
 *   Index funds
-*   [Real estate](/real-estate-investing-money)
+*   [Real estate](/blog/real-estate-investing-money)
 *   ETFs (Exchange Traded Funds)
 
 **Example**: If you invest $200 a month at an average return of 8%, you could have over $350,000 in 30 years.
@@ -225,7 +225,7 @@ It might feel far away, but the earlier you start saving for retirement, the eas
 
 ### Taxes: Don't Let Them Surprise You
 
-Taxes are a part of life, but with a little planning, they don't have to be painful. Learn how to legally [reduce tax payment and avail tax exemptions](/tax-saving-legal-guide).
+Taxes are a part of life, but with a little planning, they don't have to be painful. Learn how to legally [reduce tax payment and avail tax exemptions](/blog/tax-saving-legal-guide).
 
 #### Smart Tax Moves:
 

@@ -2,6 +2,7 @@
 title: "General Articles – Diverse Topics, Insights & Stories"
 description: "Explore a wide range of general articles covering diverse topics, insights, and stories. Stay informed and engaged with content for every curious reader."
 h1: "General Insights, Diverse Topics, and Engaging Stories"
+name: General
 
 image: "general-articles-blog-posts.webp"
 ---

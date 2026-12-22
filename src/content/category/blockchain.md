@@ -2,6 +2,7 @@
 title: "Blockchain Explained: Technology Powering Digital Trust"
 description: "Discover how blockchain works, why it matters, and how it’s reshaping finance, security, and digital ownership across the global economy."
 h1: Understanding Blockchain | The Backbone of the Digital Economy
+name: Blockchain
 
 image: "blockchain.webp"
 ---

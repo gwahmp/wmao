@@ -88,7 +88,7 @@ In the late 1990s, tech stocks were soaring. Everyone seemed to be getting rich 
 *   **Someone who lost their retirement savings in that crash** might swear off stocks forever.
 *   **Someone who entered the market in 2003**, after the bubble burst, may have made massive gains in the next 15 years.
 
-Two completely different money stories - from the same [stock market](/stock-market-basic-understanding).
+Two completely different money stories - from the same [stock market](/blog/stock-market-basic-understanding).
 
 ### The Main Takeaway: Don't Judge, Understand
 
@@ -208,7 +208,7 @@ This chapter highlights one of the most misunderstood yet powerful concepts in f
 
 ### The Warren Buffett Effect
 
-<a href="/top-investors#warren-buffett">Warren Buffett</a> is often praised for his stock-picking skills, but that's only part of the story. The real secret?
+<a href="/blog/top-investors#warren-buffett">Warren Buffett</a> is often praised for his stock-picking skills, but that's only part of the story. The real secret?
 
 Warren Buffett started investing at age 10 and is still going strong in his 90s. More than 99% of Buffett's wealth came after his 50th birthday. It wasn't just strategy - it was time.
 
@@ -255,9 +255,9 @@ This chapter opens our eyes to a powerful truth - **the mindset required to buil
 
 To grow financially, you often need to take risks:
 
-*   [Starting a business](/startup-business-guide)
+*   [Starting a business](/blog/startup-business-guide)
 *   Investing in markets
-*   [Taking career leaps](/top-career-tips-business-ideas)
+*   [Taking career leaps](/blog/top-career-tips-business-ideas)
 
 These actions require **optimism, confidence, and a bit of fearlessness**.
 
@@ -283,7 +283,7 @@ That means planning for setbacks, unexpected expenses, or market downturns - and
 
 Financial plans should never assume everything will go perfectly. Smart people:
 
-*   [Diversify their investments](/investment-strategies-future-growth)
+*   [Diversify their investments](/blog/investment-strategies-future-growth)
 *   Keep emergency savings
 *   Avoid high-risk decisions when they don't need to take them
 
@@ -332,7 +332,7 @@ It could be:
 
 *   Buying a stock that skyrockets
 *   Starting a business that finally takes off
-*   Making one wise [real estate investment](/real-estate-investing-money)
+*   Making one wise [real estate investment](/blog/real-estate-investing-money)
 
 ### Actionable Tip: Be Patient and Open to Opportunity
 
@@ -398,7 +398,7 @@ Instead of chasing status symbols or promotions that demand more of your time:
 
 *   **Live below your means**
 *   **Build savings** that give you breathing room
-*   **Invest in assets** that [generate passive income](/passive-income-ideas)
+*   **Invest in assets** that [generate passive income](/blog/passive-income-ideas)
 *   **Say yes to flexibility**, even if it pays a little less
 
 ### Final Thought
@@ -568,7 +568,7 @@ It's not about **income** - it's about **what you keep**.
 
 *   Save a percentage of every paycheck - even if it's small
 *   Automate your savings to make it effortless
-*   Put unexpected income like bonuses or [tax refunds into savings](/tax-saving-legal-guide) rather than spending it right away.
+*   Put unexpected income like bonuses or [tax refunds into savings](/blog/tax-saving-legal-guide) rather than spending it right away.
 *   Don't wait for a goal - start now
 
 Over time, these small steps build powerful results.
@@ -912,7 +912,7 @@ When everything feels out of control, even the most irrational advice can start 
 
 ### Chaos Breeds Confusion
 
-During market crashes, economic downturns, or [personal financial](/personal-finance-wealth-guide) emergencies, emotions run high. People feel anxious, desperate, or afraid - and in that state, **logic takes a back seat**.
+During market crashes, economic downturns, or [personal financial](/blog/personal-finance-wealth-guide) emergencies, emotions run high. People feel anxious, desperate, or afraid - and in that state, **logic takes a back seat**.
 
 That's when risky advice, conspiracy theories, and “too good to be true” solutions start to spread. People are just looking for certainty - even if it's false.
 

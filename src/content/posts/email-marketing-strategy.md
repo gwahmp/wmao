@@ -164,7 +164,7 @@ faq:
 
 
 
-From building an email list to writing compelling content, automating campaigns, and analyzing performance, we'll cover everything. Whether you're a [small business](/startup-business-guide) owner or a marketing professional, this guide will help you turn email subscribers into paying customers.
+From building an email list to writing compelling content, automating campaigns, and analyzing performance, we'll cover everything. Whether you're a [small business](/blog/startup-business-guide) owner or a marketing professional, this guide will help you turn email subscribers into paying customers.
 
 A step-by-step guide to crafting an email marketing strategy that <a href="/blog/lead-generation-strategies">drives quality leads</a> and sales.
 
@@ -350,7 +350,7 @@ Before you start sending emails, you need a high-quality email list of potential
   Your email sign-up forms should be:
   
   *   Simple and easy to fill
-  *   Visible on key website pages (homepage, [blog](/start-blogging-make-money), checkout)
+  *   Visible on key website pages (homepage, [blog](/blog/start-blogging-make-money), checkout)
   *   Paired with an enticing call-to-action (e.g., "Get Your Free Guide Now!")
   
   ### Use Pop-ups & Exit-Intent Forms
@@ -359,7 +359,7 @@ Before you start sending emails, you need a high-quality email list of potential
   
   ### Leverage Social Media & Ads
   
-  Promote your email list on social media platforms like Facebook, LinkedIn, and Instagram. Running a small paid ad campaign can also help you capture more leads. You can also approach micro [social media influencers](/social-media-influencer-make-money-online).
+  Promote your email list on social media platforms like Facebook, LinkedIn, and Instagram. Running a small paid ad campaign can also help you capture more leads. You can also approach micro [social media influencers](/blog/social-media-influencer-make-money-online).
 </div>
 
 Crafting Engaging Email Content That Converts

@@ -288,7 +288,7 @@ Marketing without a clear understanding of your audience is like taking a shot i
 
 A **buyer persona** is a detailed, fictional profile that represents your ideal customer. **For example**:
 
-_Sarah, 30, is a busy working mom who shops online for organic skincare products. She follows health [influencers on Instagram](/social-media-influencer-make-money-online) and prefers reading blog reviews before purchasing_.
+_Sarah, 30, is a busy working mom who shops online for organic skincare products. She follows health [influencers on Instagram](/blog/social-media-influencer-make-money-online) and prefers reading blog reviews before purchasing_.
 
 Once you have a clear audience profile, you can tailor your content and ads to match their needs.
 
@@ -371,7 +371,7 @@ Social media platforms help businesses engage with their audience.
 
 ### Email Marketing
 
-[Email marketing](/email-marketing-strategy) delivers one of the best returns on investment (ROI) among [digital marketing strategies](/digital-marketing-strategy).
+[Email marketing](/blog/email-marketing-strategy) delivers one of the best returns on investment (ROI) among digital marketing strategies.
 
 *   Build an email list with lead magnets
 *   Send personalized emails and offers

@@ -2,6 +2,7 @@
 title: "Economy Insights – Markets, Growth & Global Trends"
 description: "Explore the Economy Hub with insights on markets, growth, policies, and global trends. Stay updated with analysis for professionals and enthusiasts."
 h1: Economic Insights, Market Trends, and Growth Strategies
+name: Economy
 
 image: "economy-articles-blog-posts.webp"
 ---

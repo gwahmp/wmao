@@ -2,6 +2,7 @@
 title: "Business Insights – Strategies, Trends & Entrepreneurship"
 description: "Explore the business world with insights on commerce, entrepreneurship, and strategy. Stay ahead with the latest trends, tips, and guides for growth."
 h1: Business Strategies, Market Trends, and Entrepreneurial Insights
+name: Business
 
 image: "business.webp"
 ---

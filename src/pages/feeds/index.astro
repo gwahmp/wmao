@@ -13,9 +13,10 @@ const currentUrl = Astro.url.href;
 
 const title = "Wikimint Feeds – Latest Money, Business & Marketing Insights";
 const description = "Short, practical insights from Wikimint on money, investing, business, marketing, SEO and growth.";
+const noindex = true;
 ---
 
-<BaseLayout title={title} description={description} image="/assets/images/business-motivation-marketing-strategy-personal-finance-strategy.webp">
+<BaseLayout title={title} description={description} noindex={noindex} image="/assets/images/business-motivation-marketing-strategy-personal-finance-strategy.webp">
   <Fragment slot="head">
     <script
       type="application/ld+json"

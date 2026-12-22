@@ -11,7 +11,7 @@ tags: ["business","finance","money","skills"]
 summary: "Let your money work while you rest. What if you could wake up richer than you were the night before? Sounds like a dream, right? But with the right passive income ideas, it's absolutely possible. Whether you're a student, a stay-at-home parent, or a full-time worker looking to supplement your earnings, creating income streams that run on autopilot is the key to true financial freedom."
 ---
 
-In this guide, we'll explore practical, real-world passive income opportunities that actually work - even while you're fast asleep. From investing in digital products to creating automated businesses, you'll learn step-by-step how to [start building wealth passively](/think-grow-rich-summary). Let's dive in!
+In this guide, we'll explore practical, real-world passive income opportunities that actually work - even while you're fast asleep. From investing in digital products to creating automated businesses, you'll learn step-by-step how to [start building wealth passively](/blog/think-grow-rich-summary). Let's dive in!
 
 ![Explore top passive income ideas that generate money while you sleep, including investments, digital products, and automated online businesses](/assets/images/blog/passive-income-ideas-earn-while-you-sleep.webp "Best Passive Income Ideas That Make Money While You Sleep")
 
@@ -42,7 +42,7 @@ Now, let's be honest. Passive income doesn't mean zero effort. Most of these ide
 What Is Passive Income, Really?
 -------------------------------
 
-Setting up a passive income stream is quite different from [launching a startup](/startup-business-guide). It requires a solid understanding of how to manage multiple sources of income effectively, along with a deep awareness of our relationship with money and financial decision-making. To generate income from multiple sources, we may need to adjust our [financial behavior](/psychology-money-summary-financial-lessons) accordingly.
+Setting up a passive income stream is quite different from [launching a startup](/blog/startup-business-guide). It requires a solid understanding of how to manage multiple sources of income effectively, along with a deep awareness of our relationship with money and financial decision-making. To generate income from multiple sources, we may need to adjust our [financial behavior](/blog/psychology-money-summary-financial-lessons) accordingly.
 
 ### Active vs. Passive Income – A Quick Comparison
 
@@ -61,7 +61,7 @@ Setting up a passive income stream is quite different from [launching a startup]
 *   Active Income: Yes
 *   Passive Income: Minimal
 
-Passive income means earning from systems, assets, or content that keep working even when you're not. Think royalties, rental income, affiliate earnings, or [investment returns](/investment-strategies-future-growth).
+Passive income means earning from systems, assets, or content that keep working even when you're not. Think royalties, rental income, affiliate earnings, or [investment returns](/blog/investment-strategies-future-growth).
 
 Top Passive Income Ideas That Work While You Sleep
 --------------------------------------------------
@@ -70,9 +70,9 @@ Let's explore tried and tested passive income ideas that thousands have used suc
 
 ### Start a Blog or Niche Website
 
-Yes, blogging still works - and it's powerful. [](/start-blogging-make-money)Starting a blog or niche [website](/web-development-services) lets you share your expertise while building a steady stream of online income. With the right content strategy and SEO, you can monetize through ads, affiliate links, and sponsored posts. It's a long-term digital asset that grows with consistent effort and audience engagement.
+Yes, blogging still works - and it's powerful. [Starting a blog](/blog/start-blogging-make-money) or niche [website](/web-development-services) lets you share your expertise while building a steady stream of online income. With the right content strategy and SEO, you can monetize through ads, affiliate links, and sponsored posts. It's a long-term digital asset that grows with consistent effort and audience engagement.
 
-**Why It Works**: Once your blog starts ranking on Google, it can pull in traffic day and night. For growing a good traffic for your blog, you need to put little [digital marketing](/digital-marketing-strategy) efforts, but easy and interesting. With monetization tools like ads (Google AdSense), affiliate links, or even digital products, you can keep earning from old posts.
+**Why It Works**: Once your blog starts ranking on Google, it can pull in traffic day and night. For growing a good traffic for your blog, you need to put little [digital marketing](/blog/digital-marketing-strategy) efforts, but easy and interesting. With monetization tools like ads (Google AdSense), affiliate links, or even digital products, you can keep earning from old posts.
 
 **Example**: A food blogger who reviews kitchen gadgets earns from Amazon affiliate links every time someone clicks and buys - even at 2 a.m.
 
@@ -96,17 +96,17 @@ Think templates, eBooks, stock photos, printable planners, or digital artwork. S
 
 ### Invest in Dividend Stocks
 
-Investing in dividend stocks provides regular income through payouts while also offering long-term capital growth. These stocks belong to stable, well-established companies with a track record of consistent earnings. It's a smart strategy for passive income and wealth accumulation in the [stock market](/stock-market-basic-understanding).
+Investing in dividend stocks provides regular income through payouts while also offering long-term capital growth. These stocks belong to stable, well-established companies with a track record of consistent earnings. It's a smart strategy for passive income and wealth accumulation in the [stock market](/blog/stock-market-basic-understanding).
 
-**Why It Works**: Companies pay you a share of their profits regularly - just for holding their stock. It's like [getting paid for simply owning a piece of a company](/interesting-facts-about-stock-market).
+**Why It Works**: Companies pay you a share of their profits regularly - just for holding their stock. It's like [getting paid for simply owning a piece of a company](/blog/interesting-facts-about-stock-market).
 
-**Example**: Blue-chip stocks like Coca-Cola or Johnson & Johnson have paid steady dividends for decades. In India, HCL Technologies, ITC, Power Grid Corporation, TCS, etc. have paid a [good dividend yield](/dividend-stock-market-investment-wealth-strategy) to their share holders.
+**Example**: Blue-chip stocks like Coca-Cola or Johnson & Johnson have paid steady dividends for decades. In India, HCL Technologies, ITC, Power Grid Corporation, TCS, etc. have paid a [good dividend yield](/blog/dividend-stock-market-investment-wealth-strategy) to their share holders.
 
 **Caution**: Stock market investments carry risk. <a href="/blog/research-report-writing">Do your research</a> or speak to a financial advisor before jumping in.
 
 ### Buy or Rent Out Real Estate
 
-This one's classic but powerful. [Investing in real estate](/real-estate-investing-money) allows you to build equity while benefiting from property value appreciation. Renting out properties generates steady passive income and offers long-term financial security. It's a proven strategy for wealth creation through tangible assets.
+This one's classic but powerful. [Investing in real estate](/blog/real-estate-investing-money) allows you to build equity while benefiting from property value appreciation. Renting out properties generates steady passive income and offers long-term financial security. It's a proven strategy for wealth creation through tangible assets.
 
 **Passive Angle**: If you own a rental property, you can earn monthly rent - even if you're on vacation. Use property managers to handle maintenance and tenants.
 
@@ -116,9 +116,9 @@ Look into REITs (Real Estate Investment Trusts) - they let you invest in real es
 
 ### Affiliate Marketing
 
-[Affiliate marketing](/affiliate-marketing-business-easy-steps) is a low-cost online business model where you earn commissions by promoting others' products or services. It requires creating valuable content and strategically placing affiliate links to drive conversions. With consistency and the right niche, it can become a scalable source of passive income.
+[Affiliate marketing](/blog/affiliate-marketing-business-easy-steps) is a low-cost online business model where you earn commissions by promoting others' products or services. It requires creating valuable content and strategically placing affiliate links to drive conversions. With consistency and the right niche, it can become a scalable source of passive income.
 
-**How It Works**: You [promote affiliate products](/promote-affiliate-products) through a unique link. When someone clicks and buys, you get a commission.
+**How It Works**: You [promote affiliate products](/blog/promote-affiliate-products) through a unique link. When someone clicks and buys, you get a commission.
 
 **Where to Use**: Use it on YouTube, social media, blogs, or even email newsletters.
 

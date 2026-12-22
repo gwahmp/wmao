@@ -490,7 +490,7 @@ Use it naturally across:
 Search engines now understand context better. Therefore, include related phrases such as:
 
 - Professional business website setup
-- <a href="web-development-services">Website development for small business</a>
+- <a href="/web-development-services">Website development for small business</a>
 - SEO-friendly website structure
 - Business website planning guide
 

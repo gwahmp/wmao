@@ -34,7 +34,7 @@ faq:
     a: "Bitcoin transactions are secured through cryptographic verification and blockchain technology. Every transaction is verified by thousands of nodes (computers) worldwide. Once confirmed, it's added to the blockchain, a public, permanent ledger that no one can change. Because of this decentralized system and the difficulty of changing records, Bitcoin is extremely secure. However, personal security still matters: always use trusted wallets, strong passwords, and avoid phishing scams."        
 
   - q: "Is Bitcoin Safe?"
-    a: "Yes, the system is secure. But where people get in trouble is scams and phishing. Be cautious and <a href='/trusted-investment-platforms-india'>use trusted platforms</a>."  
+    a: "Yes, the system is secure. But where people get in trouble is scams and phishing. Be cautious and <a href='/blog/trusted-investment-platforms-india'>use trusted platforms</a>."  
 
   - q: "Can Bitcoin Be Banned?"
     a: "Governments can regulate access but can't ban the protocol itself. It's like trying to ban the internet, technically hard and socially disruptive."  
