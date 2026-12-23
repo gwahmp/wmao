@@ -44,7 +44,7 @@ That's where **Email Broadcasting** steps in, and <span data-link="https://leads
 
 <span data-link="https://sendsteed.com/?r=selvaklnc">SendSteed</span>'s Email Broadcasting feature helps you engage your audience immediately with one-time emails for announcements, promotions, and urgent updates.
 
-In this chapter of [Mastering Digital Marketing](/digital-marketing-strategy) with <span data-link="https://leadsleap.com?r=selvaklnc">LeadsLeap</span>, we'll show you how to use broadcasting to send real-time messages, and we'll also dive into two powerful automation tools: **Blog to Broadcast** and **YouTube to Broadcast**.
+In this chapter of [Mastering Digital Marketing](/blog/digital-marketing-strategy) with <span data-link="https://leadsleap.com?r=selvaklnc">LeadsLeap</span>, we'll show you how to use broadcasting to send real-time messages, and we'll also dive into two powerful automation tools: **Blog to Broadcast** and **YouTube to Broadcast**.
 
 What Is Email Broadcasting?
 ---------------------------
@@ -152,7 +152,7 @@ Email Broadcasting is your go-to tool when you want **instant communication and 
 
 Having used multiple email tools over the years, I find <span data-link="https://sendsteed.com/?r=selvaklnc">SendSteed</span> strikes a great balance between simplicity and performance, ideal for marketers at any stage.
 
-Plus, with Blog to Broadcast and YouTube to Broadcast, you get effortless automation for your content strategy, ensuring your best work doesn't go unseen. Overall, this email broadcast helps to ease the process of your [email marketing](/email-marketing-strategy) strategy.
+Plus, with Blog to Broadcast and YouTube to Broadcast, you get effortless automation for your content strategy, ensuring your best work doesn't go unseen. Overall, this email broadcast helps to ease the process of your [email marketing](/blog/email-marketing-strategy) strategy.
 
 In the next chapter, we'll explore the Page Manager, <span data-link="https://leadsleap.com?r=selvaklnc">LeadsLeap</span>'s easy-to-use landing page builder that helps you <a href="/blog/lead-generation-strategies">turn traffic into leads</a>, no coding required.
 
@@ -161,19 +161,19 @@ In the next chapter, we'll explore the Page Manager, <span data-link="https://le
 Table of Contents
 -----------------
 
-*   [Digital Marketing - Practical Guide](/leadsleap-digital-marketing-practical-guide)
-*   Chapter 01: [Introduction to LeadsLeap](/leadsleap-marketing-platform-all-in-one)
-*   Chapter 02: [Social Reviews - Social proof to build trust](/leadsleap-social-reviews)
-*   Chapter 03: [Link Trackers - Tracking tools to set up analytics](/leadsleap-link-tracker-traffic-analysis)
-*   Chapter 04: [Rotators - Link tracking for managing traffic flow](/leadsleap-traffic-link-management)
-*   Chapter 05: [Ad Bars - Advertising tools](/leadsleap-advertising-bars)
-*   Chapter 06: [Form & Popup Manager - Lead capture tools](/leadsleap-form-popup-tools)
-*   Chapter 07: [List Manager - Managing the leads](/leadsleap-leads-list-manager)
-*   Chapter 08: [Email Series - Automation for emails](/leadsleap-email-automation-series)
+*   [Digital Marketing - Practical Guide](/blog/leadsleap-digital-marketing-practical-guide)
+*   Chapter 01: [Introduction to LeadsLeap](/blog/leadsleap-marketing-platform-all-in-one)
+*   Chapter 02: [Social Reviews - Social proof to build trust](/blog/leadsleap-social-reviews)
+*   Chapter 03: [Link Trackers - Tracking tools to set up analytics](/blog/leadsleap-link-tracker-traffic-analysis)
+*   Chapter 04: [Rotators - Link tracking for managing traffic flow](/blog/leadsleap-traffic-link-management)
+*   Chapter 05: [Ad Bars - Advertising tools](/blog/leadsleap-advertising-bars)
+*   Chapter 06: [Form & Popup Manager - Lead capture tools](/blog/leadsleap-form-popup-tools)
+*   Chapter 07: [List Manager - Managing the leads](/blog/leadsleap-leads-list-manager)
+*   Chapter 08: [Email Series - Automation for emails](/blog/leadsleap-email-automation-series)
 *   Chapter 09: Email Broadcasting - One-time email communication
-*   Chapter 10: [Page Manager - Building landing pages for campaigns](/leadsleap-landing-page-manager)
-*   Chapter 11: [Funnel Manager - Marketing funnels for conversion](/leadsleap-sales-funnel-manager)
-*   Chapter 12: [Image & PDF Manager - Creatives and downloadable content](/leadsleap-image-pdf-hosting)
-*   Chapter 13: [Cookie Generator - Tracking and retargeting enhancements](/leadsleap-cookie-tracking-generator)
-*   Chapter 14: [Earning Program - Monetization and affiliate network](/leadsleap-money-income-stream)
-*   Chapter 15: [Marketing Insights - Online marketing learning resources](/leadsleap-learn-marketing-insights)
+*   Chapter 10: [Page Manager - Building landing pages for campaigns](/blog/leadsleap-landing-page-manager)
+*   Chapter 11: [Funnel Manager - Marketing funnels for conversion](/blog/leadsleap-sales-funnel-manager)
+*   Chapter 12: [Image & PDF Manager - Creatives and downloadable content](/blog/leadsleap-image-pdf-hosting)
+*   Chapter 13: [Cookie Generator - Tracking and retargeting enhancements](/blog/leadsleap-cookie-tracking-generator)
+*   Chapter 14: [Earning Program - Monetization and affiliate network](/blog/leadsleap-money-income-stream)
+*   Chapter 15: [Marketing Insights - Online marketing learning resources](/blog/leadsleap-learn-marketing-insights)

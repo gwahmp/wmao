@@ -133,7 +133,7 @@ If you're new to momentum investing, follow these steps to get started:
 Momentum Investing in India
 ---------------------------
 
-Does momentum investing work in Indian equities? Absolutely. In recent years, momentum investing strategies have gained popularity in the [Indian stock market](/stock-market-basic-understanding), especially through Smallcase and ETFs.
+Does momentum investing work in Indian equities? Absolutely. In recent years, momentum investing strategies have gained popularity in the [Indian stock market](/blog/stock-market-basic-understanding), especially through Smallcase and ETFs.
 
 ### Popular Momentum Investing Smallcases in India
 
@@ -142,7 +142,7 @@ Does momentum investing work in Indian equities? Absolutely. In recent years, mo
 
 ### News Example on Momentum investing:
 
-In 2021, the Nifty Momentum 30 Index, which tracks high-momentum stocks, outperformed the broader [Nifty 50 Index](/nifty-50-companies-indian-economy-investment-potential) by a significant margin.
+In 2021, the Nifty Momentum 30 Index, which tracks high-momentum stocks, outperformed the broader [Nifty 50 Index](/blog/nifty-50-companies-indian-economy-investment-potential) by a significant margin.
 
 Who is a Famous Momentum Investor?
 ----------------------------------
@@ -180,4 +180,4 @@ Final Thoughts: Is Momentum Investing Right for You?
 
 Momentum investing is not for everyone. It requires discipline, market knowledge, and risk tolerance. If you're someone who can act quickly and manage risk effectively, this strategy might be a good fit for you.
 
-Whether you're exploring momentum investing stocks or learning about strategies and [stock market facts](/interesting-facts-about-stock-market) in India, this guide gives you all the tools to succeed.
+Whether you're exploring momentum investing stocks or learning about strategies and [stock market factsblog/interesting-facts-about-stock-market) in India, this guide gives you all the tools to succeed.

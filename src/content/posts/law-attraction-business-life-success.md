@@ -207,7 +207,7 @@ Start your day by listing three things you're grateful for in your business. Thi
 
 #### Take Inspired Action
 
-While thoughts are powerful, they must be paired with action. If you want to [grow your business](/5-rules-to-grow-your-business-big), take steps like networking, learning new skills, or improving your marketing strategies.
+While thoughts are powerful, they must be paired with action. If you want to [grow your business](/blog/5-rules-to-grow-your-business-big), take steps like networking, learning new skills, or improving your marketing strategies.
 
 General Thoughts: Manifesting a Fulfilling Life
 -----------------------------------------------

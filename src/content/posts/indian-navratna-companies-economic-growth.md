@@ -75,7 +75,7 @@ A company must meet specific criteria to earn the prestigious Navratna status:
 ### Eligibility Requirements
 
 1.  **Miniratna Status**: The company must hold Miniratna Category-I status first.
-2.  **Performance Metrics**: A minimum score of 60 out of 100 based on parameters like net profit, total manpower cost, [cost of services](/reduce-business-expenses), and PSE performance.
+2.  **Performance Metrics**: A minimum score of 60 out of 100 based on parameters like net profit, total manpower cost, [cost of services](/blog/reduce-business-expenses), and PSE performance.
 3.  **Profitability**: Consistent profitability for three years.
 
 ### Operational Freedom
@@ -209,7 +209,7 @@ Navratna Companies and Their Presence in the Stock Market
 
 ### Stock Market Presence of Navratna Companies
 
-Many Navratna Companies are listed on the [Indian stock exchanges](/stock-market-basic-understanding) like the NSE (National Stock Exchange) and BSE (Bombay Stock Exchange). Examples include Oil India Limited (OIL), Engineers India Limited (EIL), and Bharat Electronics Limited (BEL). These stocks are popular among <a href="/blog/top-investors">investors</a> due to their stability and consistent performance.
+Many Navratna Companies are listed on the [Indian stock exchanges](/blog/stock-market-basic-understanding) like the NSE (National Stock Exchange) and BSE (Bombay Stock Exchange). Examples include Oil India Limited (OIL), Engineers India Limited (EIL), and Bharat Electronics Limited (BEL). These stocks are popular among <a href="/blog/top-investors">investors</a> due to their stability and consistent performance.
 
 ### Benefits for Shareholders
 
@@ -243,9 +243,9 @@ The future of Navratna Companies' share prices looks promising, driven by factor
 Why Invest in Navratna Companies?
 ---------------------------------
 
-Even though Navratna Companies are not part of the [Nifty 50 index](/nifty-50-companies-indian-economy-investment-potential), they hold significant importance in diversifying and strengthening any stock portfolio. Investing in Navratna Companies offers a balanced mix of stability, dividends, and growth. These stocks are ideal for risk-averse investors seeking exposure to public sector enterprises that contribute significantly to the Indian economy.
+Even though Navratna Companies are not part of the [Nifty 50 index](/blog/nifty-50-companies-indian-economy-investment-potential), they hold significant importance in diversifying and strengthening any stock portfolio. Investing in Navratna Companies offers a balanced mix of stability, dividends, and growth. These stocks are ideal for risk-averse investors seeking exposure to public sector enterprises that contribute significantly to the Indian economy.
 
-Whether you are a seasoned investor or a beginner, keeping an eye on these companies' market performance can help you make informed [investment decisions](/investment-strategies-future-growth).
+Whether you are a seasoned investor or a beginner, keeping an eye on these companies' market performance can help you make informed [investment decisions](/blog/investment-strategies-future-growth).
 
 
 Conclusion

@@ -93,7 +93,7 @@ Stock indices, such as the Sensex and Nifty, track the performance of a group of
 
 ### Bull and Bear Markets
 
-In a bull market, stocks experience an upward trajectory, marked by rising prices. Conversely, a bear market is defined by a downturn, where stock prices decline. Understanding market trends is crucial for making informed [investment decisions](/investment-strategies-future-growth).
+In a bull market, stocks experience an upward trajectory, marked by rising prices. Conversely, a bear market is defined by a downturn, where stock prices decline. Understanding market trends is crucial for making informed [investment decisions](/blog/investment-strategies-future-growth).
 
 Why Big Companies Enter the Stock Market
 ----------------------------------------
@@ -139,7 +139,7 @@ Stock trading involves buying and selling stocks over shorter periods to take ad
 
 ### Dividend Income
 
-Certain enterprises share a segment of their earnings with shareholders through [dividend payments](/dividend-stock-market-investment-wealth-strategy), providing a direct financial reward to those invested in the company. Holding dividend-paying stocks can provide a <a href="/blog/income-streams-build-wealth">steady income stream</a>.
+Certain enterprises share a segment of their earnings with shareholders through [dividend payments](/blog/dividend-stock-market-investment-wealth-strategy), providing a direct financial reward to those invested in the company. Holding dividend-paying stocks can provide a <a href="/blog/income-streams-build-wealth">steady income stream</a>.
 
 ### Initial Public Offerings (IPOs)
 

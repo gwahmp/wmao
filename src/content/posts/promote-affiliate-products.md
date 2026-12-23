@@ -53,7 +53,7 @@ In this article, I'll walk you through how to promote affiliate products the rig
 Summary: The Secret Sauce of Successful Affiliate Marketing
 -----------------------------------------------------------
 
-[Affiliate marketing](/affiliate-marketing-business-easy-steps) is not just about dropping a link and hoping someone buys. It's about warming up your audience - preselling - so that by the time they hit the product page, they're already half convinced. Affiliate marketing is one of the most talked-about [online businesses](/best-online-business-ideas).
+[Affiliate marketing](/blog/affiliate-marketing-business-easy-steps) is not just about dropping a link and hoping someone buys. It's about warming up your audience - preselling - so that by the time they hit the product page, they're already half convinced. Affiliate marketing is one of the most talked-about [online businesses](/blog/best-online-business-ideas).
 
 This guide covers:
 
@@ -68,7 +68,7 @@ Ready? Let's break it down.
 Introduction: The Mistake Most Affiliates Make
 ----------------------------------------------
 
-When people start promoting affiliate products, their first instinct is to copy and paste their affiliate link everywhere - Facebook, Reddit, maybe even a few forums. And yes, sometimes they do make a few sales this way. But the success is usually inconsistent. In addition to just copy-pasting links, affiliate marketing involves a combination of [digital marketing strategies](/digital-marketing-strategy).
+When people start promoting affiliate products, their first instinct is to copy and paste their affiliate link everywhere - Facebook, Reddit, maybe even a few forums. And yes, sometimes they do make a few sales this way. But the success is usually inconsistent. In addition to just copy-pasting links, affiliate marketing involves a combination of [digital marketing strategies](/blog/digital-marketing-strategy).
 
 Why? Because it skips the most important part of the sales journey: building trust.
 
@@ -170,7 +170,7 @@ After they sign up, send them to the course's sales page. Then over the next wee
 *   “What I'd do differently if I started again”
 *   “Here's that course I mentioned - still the best I've seen”
 
-This is how preselling and [email marketing](/email-marketing-strategy) go hand-in-hand.
+This is how preselling and [email marketing](/blog/email-marketing-strategy) go hand-in-hand.
 
 Actionable Tips to Promote Affiliate Products Effectively
 ---------------------------------------------------------
@@ -236,7 +236,7 @@ If there's one key message to hold onto from this guide, it's this:
 
 **People buy from those they trust.**
 
-Affiliate marketing isn't about being flashy or pushy. It's about solving problems, sharing helpful stories, and building confidence. If it is done correctly, you'll see your [passive income stream](/passive-income-ideas).
+Affiliate marketing isn't about being flashy or pushy. It's about solving problems, sharing helpful stories, and building confidence. If it is done correctly, you'll see your [passive income stream](/blog/passive-income-ideas).
 
 So instead of just sharing links, start sharing your journey. Create a system that captures leads, warms them up, and helps them believe they can succeed.
 

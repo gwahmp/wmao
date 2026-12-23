@@ -48,7 +48,7 @@ Governments around the world actually encourage tax-saving investments to boost 
 Why It's Important to Save Tax Legally
 --------------------------------------
 
-Saving on taxes isn't about evasion - it's about using the system wisely. Every country offers legal ways for individuals and [businesses](/blog/categoty/business) to reduce their tax liabilities. When you take advantage of these rules, you gain financial flexibility, increase your savings, and can even boost your investment potential.
+Saving on taxes isn't about evasion - it's about using the system wisely. Every country offers legal ways for individuals and [businesses](/blog/category/business) to reduce their tax liabilities. When you take advantage of these rules, you gain financial flexibility, increase your savings, and can even boost your investment potential.
 
 Understanding the Basics of Legal Tax Saving
 --------------------------------------------
@@ -129,7 +129,7 @@ If you work across borders or receive income from another country, look into **D
 
 ### Take Advantage of Capital Gains Tax Exemptions
 
-Some countries allow **tax-free capital gains** on long-term investments like [stocks](/stock-market-basic-understanding), bonds, or [real estate](/blog/real-estate-investing-money). Always check the **minimum holding period** required to qualify.
+Some countries allow **tax-free capital gains** on long-term investments like [stocks](/blog/stock-market-basic-understanding), bonds, or [real estate](/blog/real-estate-investing-money). Always check the **minimum holding period** required to qualify.
 
 Tax Saving Methods in India (Legally and Effectively)
 -----------------------------------------------------

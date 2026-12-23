@@ -116,7 +116,7 @@ faq:
 
 Understanding dividends in the stock market and how they provide passive income for <a href="/blog/top-investors">investors</a>.
 
-Dividends in the [stock market](/stock-market-basic-understanding) represent a lucrative avenue for investors to reap financial rewards. Companies share a portion of their profits with shareholders, offering a <a href="/blog/income-streams-build-wealth">steady income stream</a>. Whether through cash, stocks, or other assets, dividends enhance investment portfolios, providing stability and signaling a firm's financial health.
+Dividends in the [stock market](/blog/stock-market-basic-understanding) represent a lucrative avenue for investors to reap financial rewards. Companies share a portion of their profits with shareholders, offering a <a href="/blog/income-streams-build-wealth">steady income stream</a>. Whether through cash, stocks, or other assets, dividends enhance investment portfolios, providing stability and signaling a firm's financial health.
 
 What are Dividends?
 -------------------
@@ -147,11 +147,11 @@ One of the primary reasons investors turn to dividend-paying stocks is the consi
 
 ### Stability in Volatile Markets
 
-Dividend-paying stocks often exhibit more stability during market downturns. The regular income from dividends can act as a cushion, mitigating the impact of market fluctuations on the overall [investment portfolio](/investment-strategies-future-growth).
+Dividend-paying stocks often exhibit more stability during market downturns. The regular income from dividends can act as a cushion, mitigating the impact of market fluctuations on the overall [investment portfolio](/blog/investment-strategies-future-growth).
 
 ### Indicator of Financial Health
 
-A company's ability to pay dividends is often seen as a positive indicator of its financial health. Consistent dividend payments suggest a stable and [profitable business model](/best-online-business-ideas), instilling confidence in investors.
+A company's ability to pay dividends is often seen as a positive indicator of its financial health. Consistent dividend payments suggest a stable and [profitable business model](/blog/best-online-business-ideas), instilling confidence in investors.
 
 Considerations for Investors
 ----------------------------

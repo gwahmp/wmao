@@ -251,11 +251,11 @@ Despite the ever-changing dynamics of the stock market, Nifty 50 companies have 
 Stocks Beyond the Nifty 50
 --------------------------
 
-The Nifty 50 may be a benchmark index, but there are several outstanding stocks outside this index that offer excellent [investment opportunities](/investment-strategies-future-growth). These stocks come from diverse sectors and provide <a href="/blog/top-investors">investors</a> with strong growth potential, stable returns, and portfolio diversification.
+The Nifty 50 may be a benchmark index, but there are several outstanding stocks outside this index that offer excellent [investment opportunities](/blog/investment-strategies-future-growth). These stocks come from diverse sectors and provide <a href="/blog/top-investors">investors</a> with strong growth potential, stable returns, and portfolio diversification.
 
 ### Navratna Companies: Government-Backed Performers
 
-[Navratna Companies](/indian-navratna-companies-economic-growth) like Bharat Electronics Limited (BEL) and Oil India Limited (OIL) are great examples of reliable stocks. Operating in critical sectors such as defense, oil, and engineering, these government-owned enterprises are known for consistent dividends and steady growth. They are ideal for investors seeking stability in their portfolio.
+[Navratna Companies](/blog/indian-navratna-companies-economic-growth) like Bharat Electronics Limited (BEL) and Oil India Limited (OIL) are great examples of reliable stocks. Operating in critical sectors such as defense, oil, and engineering, these government-owned enterprises are known for consistent dividends and steady growth. They are ideal for investors seeking stability in their portfolio.
 
 ### Mid-Cap and Small-Cap Stocks
 

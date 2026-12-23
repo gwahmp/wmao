@@ -31,7 +31,7 @@ faq:
 
 Having worked with marketers ranging from solo affiliates to <a href="/blog/choose-best-digital-marketing-agency">digital agencies</a>, LeadsLeap understands the challenges of managing traffic at scale. The Link Rotator feature is a direct result of years of user input and real-world testing, built to simplify complex campaign flows with precision and reliability.
 
-That's why in this chapter of Mastering [digital Marketing](/digital-marketing-strategy) with LeadsLeap, we're exploring one of the handiest tools inside the platform: the Link Rotator.
+That's why in this chapter of Mastering [digital Marketing](/blog/digital-marketing-strategy) with LeadsLeap, we're exploring one of the handiest tools inside the platform: the Link Rotator.
 
 ![Effectively manage your website traffic and affiliate links using LeadsLeap's advanced traffic tools and link management features for better conversions.](/assets/images/blog/leadsleap-traffic-link-management.webp "Traffic & Link Management in LeadsLeap")
 
@@ -141,19 +141,19 @@ With smart use of weights, real-time tracking, and easy link management, you'll 
 Table of Contents
 -----------------
 
-*   [Digital Marketing - Practical Guide](/leadsleap-digital-marketing-practical-guide)
-*   Chapter 01: [Introduction to LeadsLeap](/leadsleap-marketing-platform-all-in-one)
-*   Chapter 02: [Social Reviews - Social proof to build trust](/leadsleap-social-reviews)
-*   Chapter 03: [Link Trackers - Tracking tools to set up analytics](/leadsleap-link-tracker-traffic-analysis)
+*   [Digital Marketing - Practical Guide](/blog/leadsleap-digital-marketing-practical-guide)
+*   Chapter 01: [Introduction to LeadsLeap](/blog/leadsleap-marketing-platform-all-in-one)
+*   Chapter 02: [Social Reviews - Social proof to build trust](/blog/leadsleap-social-reviews)
+*   Chapter 03: [Link Trackers - Tracking tools to set up analytics](/blog/leadsleap-link-tracker-traffic-analysis)
 *   Chapter 04: Rotators - Link tracking for managing traffic flow
-*   Chapter 05: [Ad Bars - Advertising tools](/leadsleap-advertising-bars)
-*   Chapter 06: [Form & Popup Manager - Lead capture tools](/leadsleap-form-popup-tools)
-*   Chapter 07: [List Manager - Managing the leads](/leadsleap-leads-list-manager)
-*   Chapter 08: [Email Series - Automation for emails](/leadsleap-email-automation-series)
-*   Chapter 09: [Email Broadcasting - One-time email communication](/leadsleap-email-broadcasting-tips)
-*   Chapter 10: [Page Manager - Building landing pages for campaigns](/leadsleap-landing-page-manager)
-*   Chapter 11: [Funnel Manager - Marketing funnels for conversion](/leadsleap-sales-funnel-manager)
-*   Chapter 12: [Image & PDF Manager - Creatives and downloadable content](/leadsleap-image-pdf-hosting)
-*   Chapter 13: [Cookie Generator - Tracking and retargeting enhancements](/leadsleap-cookie-tracking-generator)
-*   Chapter 14: [Earning Program - Monetization and affiliate network](/leadsleap-money-income-stream)
-*   Chapter 15: [Marketing Insights - Online marketing learning resources](/leadsleap-learn-marketing-insights)
+*   Chapter 05: [Ad Bars - Advertising tools](/blog/leadsleap-advertising-bars)
+*   Chapter 06: [Form & Popup Manager - Lead capture tools](/blog/leadsleap-form-popup-tools)
+*   Chapter 07: [List Manager - Managing the leads](/blog/leadsleap-leads-list-manager)
+*   Chapter 08: [Email Series - Automation for emails](/blog/leadsleap-email-automation-series)
+*   Chapter 09: [Email Broadcasting - One-time email communication](/blog/leadsleap-email-broadcasting-tips)
+*   Chapter 10: [Page Manager - Building landing pages for campaigns](/blog/leadsleap-landing-page-manager)
+*   Chapter 11: [Funnel Manager - Marketing funnels for conversion](/blog/leadsleap-sales-funnel-manager)
+*   Chapter 12: [Image & PDF Manager - Creatives and downloadable content](/blog/leadsleap-image-pdf-hosting)
+*   Chapter 13: [Cookie Generator - Tracking and retargeting enhancements](/blog/leadsleap-cookie-tracking-generator)
+*   Chapter 14: [Earning Program - Monetization and affiliate network](/blog/leadsleap-money-income-stream)
+*   Chapter 15: [Marketing Insights - Online marketing learning resources](/blog/leadsleap-learn-marketing-insights)

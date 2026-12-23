@@ -33,7 +33,7 @@ faq:
 
 In today’s fast-paced digital economy, standing out as an online marketer requires more than just surface-level tactics. It takes a solid foundation, proven strategies, and the discipline to execute consistently. 30 Rules for Being an Online Marketer is a comprehensive playbook that distills years of experience into practical steps you can implement immediately.
 
-This ebook is designed for entrepreneurs, affiliate marketers, coaches, content creators, and anyone serious about building a profitable digital business. From understanding the psychology of sales to <a href="/blog/automate-business-processes-guide">automating your systems</a>, you’ll discover the exact methods that successful online marketers use to grow [sustainable income streams](/leadsleap-money-income-stream).
+This ebook is designed for entrepreneurs, affiliate marketers, coaches, content creators, and anyone serious about building a profitable digital business. From understanding the psychology of sales to <a href="/blog/automate-business-processes-guide">automating your systems</a>, you’ll discover the exact methods that successful online marketers use to grow [sustainable income streams](/blog/leadsleap-money-income-stream).
 
 ### Why These Rules Matter in Digital Marketing
 
@@ -42,7 +42,7 @@ Success in [digital marketing](/blog/digital-marketing-strategy) isn’t random,
 - <b>Rule 1</b>: <strong>Sell something first</strong>. Until you sell a product or service, you don’t have a business.
 - <b>Rule 2</b>: <strong>Get profitable fast</strong>. Avoid unnecessary debt by ensuring your investments pay off quickly.
 - <b>Rule 5</b>: <strong>Upsell effectively</strong>. Learn how to move customers from small purchases to higher-value offers.
-- <b>Rule 10</b>: <strong>Build a list first</strong>. Your [email list](/leadsleap-leads-list-manager) is the most [valuable asset](/blog/build-online-business-assets) for long-term growth.
+- <b>Rule 10</b>: <strong>Build a list first</strong>. Your [email list](/blog/leadsleap-leads-list-manager) is the most [valuable asset](/blog/build-online-business-assets) for long-term growth.
 
 Each rule comes with real-world [business and marketing insights](/blog/leadsleap-learn-marketing-insights), making it easy to apply directly to your own projects.
 

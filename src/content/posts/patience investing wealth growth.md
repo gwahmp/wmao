@@ -114,7 +114,7 @@ This is why patient investing supports long-term wealth growth, even with small 
 
 ### Warren Buffett’s Famous Waiting Game
 
-<a href="/top-investors#warren-buffett">Warren Buffett</a> became one of the most successful investors by staying in the market for decades. His strategy is simple. Buy strong businesses and hold them for a long time.
+<a href="/blog/top-investors#warren-buffett">Warren Buffett</a> became one of the most successful investors by staying in the market for decades. His strategy is simple. Buy strong businesses and hold them for a long time.
 
 He has often shared that he prefers to hold strong investments for a lifetime. Buffett avoids daily price watching. He focuses on business value, not market noise.
 

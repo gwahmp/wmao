@@ -62,7 +62,7 @@ That's when I stumbled upon a truth that changed everything for me - and it will
 
 **Sales is a transfer of confidence.**
 
-Once you understand this core principle, selling becomes less about pressure and more about building trust. Whether you're pitching a product, growing an email list ([email marketing](/email-marketing-strategy)), or convincing your partner to watch your favorite movie - you're selling confidence.
+Once you understand this core principle, selling becomes less about pressure and more about building trust. Whether you're pitching a product, growing an email list ([email marketing](/blog/email-marketing-strategy)), or convincing your partner to watch your favorite movie - you're selling confidence.
 
 Let's dive deep and unpack what that really means - and how you can start selling with confidence today.
 
@@ -130,8 +130,8 @@ Let's simplify it further into clear, actionable steps.
 ### Build Confidence in You
 
 *   Share your personal story or <a href="/blog/brand-positioning-strategy">brand mission</a>
-*   Create consistent, valuable content ([blogs](/start-blogging-make-money), videos, social)
-*   Display real [testimonials and reviews](/leadsleap-social-reviews)
+*   Create consistent, valuable content ([blogs](/blog/start-blogging-make-money), videos, social)
+*   Display real [testimonials and reviews](/blog/leadsleap-social-reviews)
 *   Use trust signals like secure checkout, awards, or media features
 
 ### Build Confidence in Your Product
@@ -143,7 +143,7 @@ Let's simplify it further into clear, actionable steps.
 
 ### Build Confidence in the Customer
 
-*   Provide beginner-friendly guides or [onboarding emails](/leadsleap-email-automation-series)
+*   Provide beginner-friendly guides or [onboarding emails](/blog/leadsleap-email-automation-series)
 *   Include social proof from “people like them”
 *   Use gamified progress tracking or success milestones
 *   Send motivational content or community support stories
@@ -166,7 +166,7 @@ Why List Building is Actually About Confidence Building
 
 It's a familiar phrase: "Your email list is where the real value lies."
 
-But most people [build email lists](/leadsleap-leads-list-manager) just to blast offers through [email broadcasting](/leadsleap-email-broadcasting-tips). That's a mistake.
+But most people [build email lists](/blog/leadsleap-leads-list-manager) just to blast offers through [email broadcasting](/blog/leadsleap-email-broadcasting-tips). That's a mistake.
 
 The real reason to build a list? To build trust. It's your chance to nurture all three types of confidence over time.
 

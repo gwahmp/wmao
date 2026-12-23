@@ -147,7 +147,7 @@ With a solid foundation in ethical marketing technology, LeadsLeap's tracking to
 Final Thoughts
 --------------
 
-The LeadsLeap Link Tracker isn't just a nice-to-have tool, it's a must-have if you're serious about [digital marketing](/digital-marketing-strategy). In an era where data-driven decisions define success, this tool gives you the kind of intelligence that separates rookies from pros.
+The LeadsLeap Link Tracker isn't just a nice-to-have tool, it's a must-have if you're serious about [digital marketing](/blog/digital-marketing-strategy). In an era where data-driven decisions define success, this tool gives you the kind of intelligence that separates rookies from pros.
 
 By tracking real visitors, actual engagement, and true conversions, you can stop guessing and start growing, with clarity and confidence.
 
@@ -157,19 +157,19 @@ In the next chapter, we'll explore Ad Rotators, another smart feature in LeadsLe
 Table of Contents
 -----------------
 
-*   [Digital Marketing - Practical Guide](/leadsleap-digital-marketing-practical-guide)
-*   Chapter 01: [Introduction to LeadsLeap](/leadsleap-marketing-platform-all-in-one)
-*   Chapter 02: [Social Reviews - Social proof to build trust](/leadsleap-social-reviews)
+*   [Digital Marketing - Practical Guide](/blog/leadsleap-digital-marketing-practical-guide)
+*   Chapter 01: [Introduction to LeadsLeap](/blog/leadsleap-marketing-platform-all-in-one)
+*   Chapter 02: [Social Reviews - Social proof to build trust](/blog/leadsleap-social-reviews)
 *   Chapter 03: Link Trackers - Tracking tools to set up analytics
-*   Chapter 04: [Rotators - Link tracking for managing traffic flow](/leadsleap-traffic-link-management)
-*   Chapter 05: [Ad Bars - Advertising tools](/leadsleap-advertising-bars)
-*   Chapter 06: [Form & Popup Manager - Lead capture tools](/leadsleap-form-popup-tools)
-*   Chapter 07: [List Manager - Managing the leads](/leadsleap-leads-list-manager)
-*   Chapter 08: [Email Series - Automation for emails](/leadsleap-email-automation-series)
-*   Chapter 09: [Email Broadcasting - One-time email communication](/leadsleap-email-broadcasting-tips)
-*   Chapter 10: [Page Manager - Building landing pages for campaigns](/leadsleap-landing-page-manager)
-*   Chapter 11: [Funnel Manager - Marketing funnels for conversion](/leadsleap-sales-funnel-manager)
-*   Chapter 12: [Image & PDF Manager - Creatives and downloadable content](/leadsleap-image-pdf-hosting)
-*   Chapter 13: [Cookie Generator - Tracking and retargeting enhancements](/leadsleap-cookie-tracking-generator)
-*   Chapter 14: [Earning Program - Monetization and affiliate network](/leadsleap-money-income-stream)
-*   Chapter 15: [Marketing Insights - Online marketing learning resources](/leadsleap-learn-marketing-insights)
+*   Chapter 04: [Rotators - Link tracking for managing traffic flow](/blog/leadsleap-traffic-link-management)
+*   Chapter 05: [Ad Bars - Advertising tools](/blog/leadsleap-advertising-bars)
+*   Chapter 06: [Form & Popup Manager - Lead capture tools](/blog/leadsleap-form-popup-tools)
+*   Chapter 07: [List Manager - Managing the leads](/blog/leadsleap-leads-list-manager)
+*   Chapter 08: [Email Series - Automation for emails](/blog/leadsleap-email-automation-series)
+*   Chapter 09: [Email Broadcasting - One-time email communication](/blog/leadsleap-email-broadcasting-tips)
+*   Chapter 10: [Page Manager - Building landing pages for campaigns](/blog/leadsleap-landing-page-manager)
+*   Chapter 11: [Funnel Manager - Marketing funnels for conversion](/blog/leadsleap-sales-funnel-manager)
+*   Chapter 12: [Image & PDF Manager - Creatives and downloadable content](/blog/leadsleap-image-pdf-hosting)
+*   Chapter 13: [Cookie Generator - Tracking and retargeting enhancements](/blog/leadsleap-cookie-tracking-generator)
+*   Chapter 14: [Earning Program - Monetization and affiliate network](/blog/leadsleap-money-income-stream)
+*   Chapter 15: [Marketing Insights - Online marketing learning resources](/blog/leadsleap-learn-marketing-insights)

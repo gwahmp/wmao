@@ -55,13 +55,13 @@ Before diving into the practical steps, let's quickly answer the question: how d
 
 Blogging can make money in several ways:
 
-*   **Affiliate Marketing**: [Promoting affiliate products](/promote-affiliate-products) and earning a commission on each sale.
+*   **Affiliate Marketing**: [Promoting affiliate products](/blog/promote-affiliate-products) and earning a commission on each sale.
 *   **Sponsored Posts**: Companies pay you to write content promoting their products or services.
 *   **Advertising**: Displaying ads like Google AdSense on your blog.
 *   **Selling Products**: Offering your own products or services directly on your blog.
 *   **Freelance Blogging**: Writing posts for other people or brands for a fee.
 
-Blogging is all about turning passion into profit. [Affiliate marketing](/affiliate-marketing-business-easy-steps) lets you earn by promoting products, while sponsored posts bring in cash for <a href="/blog/brand-positioning-strategy">sharing brand content</a>. Display ads like Google AdSense, sell your own products, or dive into freelance blogging to make your blog a successful business!
+Blogging is all about turning passion into profit. [Affiliate marketing](/blog/affiliate-marketing-business-easy-steps) lets you earn by promoting products, while sponsored posts bring in cash for <a href="/blog/brand-positioning-strategy">sharing brand content</a>. Display ads like Google AdSense, sell your own products, or dive into freelance blogging to make your blog a successful business!
 
 How Blogging Can Make Money for Beginners
 -----------------------------------------
@@ -72,7 +72,7 @@ Let's break it down:
 
 ### Step 1: Choose a Niche
 
-Your blog needs a clear focus. This could be anything from fitness to [personal finance](/personal-finance-wealth-guide) or [investment ideas](/investment-strategies-future-growth) to cooking tips. The key is to choose something you're passionate about and that has a target audience. A well-defined niche will help attract readers and, eventually, make money.
+Your blog needs a clear focus. This could be anything from fitness to [personal finance](/blog/personal-finance-wealth-guide) or [investment ideas](/blog/investment-strategies-future-growth) to cooking tips. The key is to choose something you're passionate about and that has a target audience. A well-defined niche will help attract readers and, eventually, make money.
 
 ### Step 2: Set Up Your Blog
 
@@ -106,7 +106,7 @@ You don't have to wait years to start making money with your blog. If you focus 
 
 Here's how you can make money blogging in 3 months:
 
-*   **Month 1**: Create 10-15 blog posts that are valuable and focused on your niche. Start building an [email list](/email-marketing-strategy) and connect with your audience on social media.
+*   **Month 1**: Create 10-15 blog posts that are valuable and focused on your niche. Start building an [email list](/blog/email-marketing-strategy) and connect with your audience on social media.
 *   **Month 2**: Focus on driving traffic to your blog. Use social media ads, collaborations with other bloggers, and guest posts.
 *   **Month 3**: Monetize your blog by adding affiliate links, ads, and sponsored content. Start promoting your blog's products or services.
 

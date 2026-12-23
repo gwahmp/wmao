@@ -67,7 +67,7 @@ faq:
 What is a Data Entry Online Business?
 -------------------------------------
 
-A data entry online business involves entering or updating data into systems, spreadsheets, or databases. It's a job that requires basic computer skills, attention to detail, and the ability to follow instructions. Unlike some other online businesses, data entry doesn't require a lot of expertise or [start-up costs](/reduce-business-expenses).
+A data entry online business involves entering or updating data into systems, spreadsheets, or databases. It's a job that requires basic computer skills, attention to detail, and the ability to follow instructions. Unlike some other online businesses, data entry doesn't require a lot of expertise or [start-up costs](/blog/reduce-business-expenses).
 
 Many businesses and organizations hire freelancers or remote workers to handle data entry tasks like entering contact information, updating spreadsheets, or organizing customer data.
 

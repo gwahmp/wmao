@@ -61,7 +61,7 @@ Each chapter in this book _**Rich Dad Poor Dad**_ is like a stepping stone, guid
 
 Kiyosaki blends personal stories with clear financial principles, making each lesson both relatable and practical.
 
-From understanding assets to building [passive income](/passive-income-ideas), this chapter-by-chapter guide helps you absorb the mindset and actions of the financially free.
+From understanding assets to building [passive income](/blog/passive-income-ideas), this chapter-by-chapter guide helps you absorb the mindset and actions of the financially free.
 
 Chapter 1: The Rich Don't Work for Money
 ----------------------------------------
@@ -74,7 +74,7 @@ This chapter flips the script on how most people view money.
 
 **Example**: Robert and his friend Mike started a small business melting toothpaste tubes for nickel (unsuccessfully) as kids, showing early on how they were being trained to think outside the paycheck model.
 
-**Takeaway**: Start thinking like an owner, not just a worker. Focus on earning passive income through [smart investments](/investment-strategies-future-growth).
+**Takeaway**: Start thinking like an owner, not just a worker. Focus on earning passive income through [smart investments](/blog/investment-strategies-future-growth).
 
 When I first read this chapter, it hit me hard. The idea that we've been trained - from childhood - to work for money, like a hamster on a wheel, made me stop and think.
 
@@ -158,7 +158,7 @@ Let's bring this into today's world.
 Imagine two people with the same job earning $5,000 per month.
 
 *   **Person A** puts all their money into rent, car loans, credit cards, and lifestyle upgrades. They rely entirely on that paycheck.
-*   **Person B** lives modestly, saves aggressively, and starts [investing in dividend stocks](/dividend-stock-market-investment-wealth-strategy) and rental property. Over time, their **assets begin producing monthly income** - maybe just a few hundred dollars at first, but it grows.
+*   **Person B** lives modestly, saves aggressively, and starts [investing in dividend stocks](/blog/dividend-stock-market-investment-wealth-strategy) and rental property. Over time, their **assets begin producing monthly income** - maybe just a few hundred dollars at first, but it grows.
 
 Eventually, Person B reaches a point where they **no longer need the paycheck**. Their money is working for them. That's the Rich Dad mindset in action.
 
@@ -180,13 +180,13 @@ Instead of **How can I make more money?**, ask:
 
 #### Read and learn:
 
-*   Dive into books or podcasts about investing, entrepreneurship, and [personal finance](/personal-finance-wealth-guide).
+*   Dive into books or podcasts about investing, entrepreneurship, and [personal finance](/blog/personal-finance-wealth-guide).
 *   Kiyosaki often says that financial education is your best investment.
 
 #### Create a small source of passive income:
 
 *   Rent out a room on Airbnb
-*   [Start a blog that earns](/start-blogging-make-money) from ads or [affiliate income](/affiliate-marketing-business-easy-steps)
+*   [Start a blog that earns](/blog/start-blogging-make-money) from ads or [affiliate income](/blog/affiliate-marketing-business-easy-steps)
 *   Invest in a low-risk dividend-paying stock
 *   Build a digital product (eBook, course, design) that can sell on autopilot
 
@@ -196,7 +196,7 @@ Instead of **How can I make more money?**, ask:
 
 This isn't just a quote - it's a challenge. It asks you to stop thinking like a laborer and start thinking like an investor.
 
-This chapter sets the tone for the entire book. It tells you upfront: **if you want financial freedom, you need to stop chasing paychecks** and [start building streams of income](/best-online-business-ideas).
+This chapter sets the tone for the entire book. It tells you upfront: **if you want financial freedom, you need to stop chasing paychecks** and [start building streams of income](/blog/best-online-business-ideas).
 
 The journey starts with the **right mindset** - and that's exactly what Chapter 1 delivers.
 
@@ -253,7 +253,7 @@ Here's how Kiyosaki breaks it down:
 
 *   Rental properties
 *   Dividend-paying stocks
-*   [Businesses you own](/startup-business-guide) (even small ones!)
+*   [Businesses you own](/blog/startup-business-guide) (even small ones!)
 *   Royalties from books, music, patents
 *   Online assets (like monetized websites or courses)
 
@@ -381,7 +381,7 @@ Here, Robert encourages readers to focus on building and growing their own asset
 
 Wealthy people pay attention to building assets, while most others only look at how much they earn.
 
-**Action Tip**: Start a side hustle. [Learn about stocks](/stock-market-basic-understanding), real estate, intellectual property, or small businesses. You don't need to quit your job - but you do need to [build streams of income](/best-online-business-ideas) that don't rely on it.
+**Action Tip**: Start a side hustle. [Learn about stocks](/blog/stock-market-basic-understanding), real estate, intellectual property, or small businesses. You don't need to quit your job - but you do need to [build streams of income](/blog/best-online-business-ideas) that don't rely on it.
 
 This chapter is where Rich Dad Poor Dad really begins to nudge us toward action. After explaining how the rich think differently about money in the first two chapters, Robert Kiyosaki now takes us one step further: **Start building your own financial empire - even while you work for someone else**.
 
@@ -481,7 +481,7 @@ Use evenings or weekends to <a href="/blog/research-report-writing">research</a>
 
 Pick something that suits your interests and skills:
 
-*   [Real estate investing](/real-estate-investing-money)
+*   [Real estate investing](/blog/real-estate-investing-money)
 *   <a href="/blog/build-business-website-guide">Building a website</a>
 *   Learning stock investing
 *   Writing an eBook
@@ -495,7 +495,7 @@ Pick something that suits your interests and skills:
 
 #### Network with Other Builders:
 
-Find effective [social media pltforms](https://developer.wikimint.com/2023/10/top-social-media-networking-sites.html) like Facebook groups, Reddit threads, or local meetups around financial independence. Surround yourself with others who are minding their own business too. [Strong networks and building professional relationships](/business-relationships-networking) can significantly boost your financial and business knowledge.
+Find effective [social media pltforms](https://developer.wikimint.com/2023/10/top-social-media-networking-sites.html) like Facebook groups, Reddit threads, or local meetups around financial independence. Surround yourself with others who are minding their own business too. [Strong networks and building professional relationships](/blog/business-relationships-networking) can significantly boost your financial and business knowledge.
 
 ### Kiyosaki's Favorite Rule: Pay Yourself First
 
@@ -644,7 +644,7 @@ Start keeping records of anything that's a legitimate expense related to your bu
 
 Don't DIY taxes once you start earning through your business. A good CPA can help you:
 
-*   Identify [tax deductions](/tax-saving-legal-guide) you didn't know existed
+*   Identify [tax deductions](/blog/tax-saving-legal-guide) you didn't know existed
 *   Set up quarterly payments (to avoid penalties)
 *   Plan for growth and retirement more strategically
 
@@ -754,7 +754,7 @@ Kiyosaki gives an example of **creating wealth without needing money up front** 
 
 Let's say you identify a property worth $200,000 being sold for $150,000. You negotiate with the seller to put $5,000 down and finance the rest. With minimal investment, you now control an asset with **$50,000 in built-in equity**.
 
-That's money you just **invented** - through knowledge, [negotiation](/improve-negotiation-skill), and bold action.
+That's money you just **invented** - through knowledge, [negotiation](/blog/improve-negotiation-skill), and bold action.
 
 This isn't some gimmick. It's the foundation of **real estate investing**, and it applies to many areas of wealth-building when you know how to spot value.
 
@@ -768,7 +768,7 @@ Here are the key components of Financial IQ:
 *   **Investing** – Understanding how to grow money through assets.
 *   **Market Knowledge** – Knowing what affects trends and prices.
 *   **Law** – Understanding tax advantages and legal protections.
-*   **Entrepreneurship** – Knowing how to build and [grow businesses](/5-rules-to-grow-your-business-big).
+*   **Entrepreneurship** – Knowing how to build and [grow businesses](/blog/5-rules-to-grow-your-business-big).
 
 The more of these skills you develop, the more opportunities you'll start to recognize - and seize.
 

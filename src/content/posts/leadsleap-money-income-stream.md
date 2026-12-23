@@ -91,7 +91,7 @@ Commissions are paid monthly and become available for withdrawal after 60 days.
 
 *   You only earn from **direct referrals** (single-level, not MLM)
 *   Use your **Affiliate Links & Tools** section to get promo materials
-*   Check earnings via **[Affiliate Earnings](/affiliate-marketing-business-easy-steps)** and **Affiliate Traffic Stats**
+*   Check earnings via **[Affiliate Earnings](/blog/affiliate-marketing-business-easy-steps)** and **Affiliate Traffic Stats**
 *   View referral statuses in the Followers section
 
 2\. Traffic Coop Earnings
@@ -130,7 +130,7 @@ Here's how it works:
 *   Typical rates range from $5 to $100 CPM (depending on traffic quality)
 *   Earnings are calculated weekly, every Friday
 
-This is perfect for [bloggers](/start-blogging-make-money) or content creators who want to monetize site traffic passively.
+This is perfect for [bloggers](/blog/start-blogging-make-money) or content creators who want to monetize site traffic passively.
 
 4\. Credit Encashment
 ---------------------
@@ -170,7 +170,7 @@ While results will vary, here's a realistic breakdown of income stream and earni
 *   **Credit Encashment**: Based on available credits
 *   **Daily Active Bonus**: $0.10 to $1+/day
 
-**Pro Tip**: Combining [multiple income streams](/passive-income-ideas) can significantly increase your overall earnings.
+**Pro Tip**: Combining [multiple income streams](/blog/passive-income-ideas) can significantly increase your overall earnings.
 
 Tips to Boost Your Earnings
 ---------------------------
@@ -184,7 +184,7 @@ Tips to Boost Your Earnings
 Final Thoughts
 --------------
 
-<span data-link="https://leadsleap.com?r=selvaklnc">LeadsLeap</span> isn't just a marketing toolbox, it's a complete business opportunity. With five different ways to earn and a proven platform that's been around for over a decade, you can turn your passion for [digital marketing](/digital-marketing-strategy) into real, sustainable income.
+<span data-link="https://leadsleap.com?r=selvaklnc">LeadsLeap</span> isn't just a marketing toolbox, it's a complete business opportunity. With five different ways to earn and a proven platform that's been around for over a decade, you can turn your passion for [digital marketing](/blog/digital-marketing-strategy) into real, sustainable income.
 
 Even if you're just starting out, you can begin by using the free tools, promoting your affiliate link, and growing your earnings step by step.
 
@@ -204,19 +204,19 @@ In the next chapter, we'll wrap up the series by looking at <span data-link="htt
 Table of Contents
 -----------------
 
-*   [Digital Marketing - Practical Guide](/leadsleap-digital-marketing-practical-guide)
-*   Chapter 01: [Introduction to LeadsLeap](/leadsleap-marketing-platform-all-in-one)
-*   Chapter 02: [Social Reviews - Social proof to build trust](/leadsleap-social-reviews)
-*   Chapter 03: [Link Trackers - Tracking tools to set up analytics](/leadsleap-link-tracker-traffic-analysis)
-*   Chapter 04: [Rotators - Link tracking for managing traffic flow](/leadsleap-traffic-link-management)
-*   Chapter 05: [Ad Bars - Advertising tools](/leadsleap-advertising-bars)
-*   Chapter 06: [Form & Popup Manager - Lead capture tools](/leadsleap-form-popup-tools)
-*   Chapter 07: [List Manager - Managing the leads](/leadsleap-leads-list-manager)
-*   Chapter 08: [Email Series - Automation for emails](/leadsleap-email-automation-series)
-*   Chapter 09: [Email Broadcasting - One-time email communication](/leadsleap-email-broadcasting-tips)
-*   Chapter 10: [Page Manager - Building landing pages for campaigns](/leadsleap-landing-page-manager)
-*   Chapter 11: [Funnel Manager - Marketing funnels for conversion](/leadsleap-sales-funnel-manager)
-*   Chapter 12: [Image & PDF Manager - Creatives and downloadable content](/leadsleap-image-pdf-hosting)
-*   Chapter 13: [Cookie Generator - Tracking and retargeting enhancements](/leadsleap-cookie-tracking-generator)
+*   [Digital Marketing - Practical Guide](/blog/leadsleap-digital-marketing-practical-guide)
+*   Chapter 01: [Introduction to LeadsLeap](/blog/leadsleap-marketing-platform-all-in-one)
+*   Chapter 02: [Social Reviews - Social proof to build trust](/blog/leadsleap-social-reviews)
+*   Chapter 03: [Link Trackers - Tracking tools to set up analytics](/blog/leadsleap-link-tracker-traffic-analysis)
+*   Chapter 04: [Rotators - Link tracking for managing traffic flow](/blog/leadsleap-traffic-link-management)
+*   Chapter 05: [Ad Bars - Advertising tools](/blog/leadsleap-advertising-bars)
+*   Chapter 06: [Form & Popup Manager - Lead capture tools](/blog/leadsleap-form-popup-tools)
+*   Chapter 07: [List Manager - Managing the leads](/blog/leadsleap-leads-list-manager)
+*   Chapter 08: [Email Series - Automation for emails](/blog/leadsleap-email-automation-series)
+*   Chapter 09: [Email Broadcasting - One-time email communication](/blog/leadsleap-email-broadcasting-tips)
+*   Chapter 10: [Page Manager - Building landing pages for campaigns](/blog/leadsleap-landing-page-manager)
+*   Chapter 11: [Funnel Manager - Marketing funnels for conversion](/blog/leadsleap-sales-funnel-manager)
+*   Chapter 12: [Image & PDF Manager - Creatives and downloadable content](/blog/leadsleap-image-pdf-hosting)
+*   Chapter 13: [Cookie Generator - Tracking and retargeting enhancements](/blog/leadsleap-cookie-tracking-generator)
 *   Chapter 14: Earning Program - Monetization and affiliate network
-*   Chapter 15: [Marketing Insights - Online marketing learning resources](/leadsleap-learn-marketing-insights)
+*   Chapter 15: [Marketing Insights - Online marketing learning resources](/blog/leadsleap-learn-marketing-insights)

@@ -46,7 +46,7 @@ And that's exactly the mindset <span data-link="https://leadsleap.com?r=selvakln
 
 <span data-link="https://sendsteed.com/?r=selvaklnc">SendSteed</span>'s List Manager helps you grow and nurture your email list with powerful <a href="/blog/automate-business-processes-guide">tools for automation</a>, broadcast, and audience segmentation.
 
-In this chapter of Mastering [Digital Marketing](/digital-marketing-strategy) with LeadsLeap, we'll explore how <span data-link="https://sendsteed.com/?r=selvaklnc">SendSteed</span> helps you build, nurture, and monetize your email list the right way, without spammy shortcuts or overpriced tools.
+In this chapter of Mastering [Digital Marketing](/blog/digital-marketing-strategy) with LeadsLeap, we'll explore how <span data-link="https://sendsteed.com/?r=selvaklnc">SendSteed</span> helps you build, nurture, and monetize your email list the right way, without spammy shortcuts or overpriced tools.
 
 As someone who has tested various autoresponders over the years, from Mailchimp to GetResponse, I can confidently say that <span data-link="https://sendsteed.com/?r=selvaklnc">SendSteed</span> simplifies the entire process without compromising on features. Whether you're a seasoned or a beginner email marketer, you'll appreciate the control and compliance <span data-link="https://sendsteed.com/?r=selvaklnc">SendSteed</span> offers.
 
@@ -135,7 +135,7 @@ Not all email lists are created equal. Here's a breakdown of common list types a
 
 ### Safelist
 
-Emails shared by a program where everyone agrees to receive promotional messages. Valid only inside the platform, not usable for your own [email marketing](/email-marketing-strategy).
+Emails shared by a program where everyone agrees to receive promotional messages. Valid only inside the platform, not usable for your own [email marketing](/blog/email-marketing-strategy).
 
 ### Shared List
 
@@ -155,7 +155,7 @@ Subscribers who opt in to your specific offer, know who you are, and have verifi
 
 One of my lists built entirely using <span data-link="https://sendsteed.com/?r=selvaklnc">SendSteed</span> now brings in a steady stream of affiliate sales each month. It didn't happen overnight, but by consistently providing value and using the tools inside <span data-link="https://sendsteed.com/?r=selvaklnc">SendSteed</span>, that list became an asset I can count on.
 
-This is the only kind of list that gives you real influence, trust, and [long-term income potential](/passive-income-ideas).
+This is the only kind of list that gives you real influence, trust, and [long-term income potential](/blog/passive-income-ideas).
 
 For example, I created a simple opt-in funnel offering a free SEO checklist. Using <span data-link="https://sendsteed.com/?r=selvaklnc">SendSteed</span>'s tools, I followed up with a 5-part email series on website optimization. The result? A 38% open rate and multiple requests for consulting, proving how effective well-managed lists can be.
 
@@ -184,19 +184,19 @@ In the next chapter, we'll cover Email Series, how to keep your list warm and en
 Table of Contents
 -----------------
 
-*   [Digital Marketing - Practical Guide](/leadsleap-digital-marketing-practical-guide)
-*   Chapter 01: [Introduction to LeadsLeap](/leadsleap-marketing-platform-all-in-one)
-*   Chapter 02: [Social Reviews - Social proof to build trust](/leadsleap-social-reviews)
-*   Chapter 03: [Link Trackers - Tracking tools to set up analytics](/leadsleap-link-tracker-traffic-analysis)
-*   Chapter 04: [Rotators - Link tracking for managing traffic flow](/leadsleap-traffic-link-management)
-*   Chapter 05: [Ad Bars - Advertising tools](/leadsleap-advertising-bars)
-*   Chapter 06: [Form & Popup Manager - Lead capture tools](/leadsleap-form-popup-tools)
+*   [Digital Marketing - Practical Guide](/blog/leadsleap-digital-marketing-practical-guide)
+*   Chapter 01: [Introduction to LeadsLeap](/blog/leadsleap-marketing-platform-all-in-one)
+*   Chapter 02: [Social Reviews - Social proof to build trust](/blog/leadsleap-social-reviews)
+*   Chapter 03: [Link Trackers - Tracking tools to set up analytics](/blog/leadsleap-link-tracker-traffic-analysis)
+*   Chapter 04: [Rotators - Link tracking for managing traffic flow](/blog/leadsleap-traffic-link-management)
+*   Chapter 05: [Ad Bars - Advertising tools](/blog/leadsleap-advertising-bars)
+*   Chapter 06: [Form & Popup Manager - Lead capture tools](/blog/leadsleap-form-popup-tools)
 *   Chapter 07: List Manager - Managing the leads
-*   Chapter 08: [Email Series - Automation for emails](/leadsleap-email-automation-series)
-*   Chapter 09: [Email Broadcasting - One-time email communication](/leadsleap-email-broadcasting-tips)
-*   Chapter 10: [Page Manager - Building landing pages for campaigns](/leadsleap-landing-page-manager)
-*   Chapter 11: [Funnel Manager - Marketing funnels for conversion](/leadsleap-sales-funnel-manager)
-*   Chapter 12: [Image & PDF Manager - Creatives and downloadable content](/leadsleap-image-pdf-hosting)
-*   Chapter 13: [Cookie Generator - Tracking and retargeting enhancements](/leadsleap-cookie-tracking-generator)
-*   Chapter 14: [Earning Program - Monetization and affiliate network](/leadsleap-money-income-stream)
-*   Chapter 15: [Marketing Insights - Online marketing learning resources](/leadsleap-learn-marketing-insights)
+*   Chapter 08: [Email Series - Automation for emails](/blog/leadsleap-email-automation-series)
+*   Chapter 09: [Email Broadcasting - One-time email communication](/blog/leadsleap-email-broadcasting-tips)
+*   Chapter 10: [Page Manager - Building landing pages for campaigns](/blog/leadsleap-landing-page-manager)
+*   Chapter 11: [Funnel Manager - Marketing funnels for conversion](/blog/leadsleap-sales-funnel-manager)
+*   Chapter 12: [Image & PDF Manager - Creatives and downloadable content](/blog/leadsleap-image-pdf-hosting)
+*   Chapter 13: [Cookie Generator - Tracking and retargeting enhancements](/blog/leadsleap-cookie-tracking-generator)
+*   Chapter 14: [Earning Program - Monetization and affiliate network](/blog/leadsleap-money-income-stream)
+*   Chapter 15: [Marketing Insights - Online marketing learning resources](/blog/leadsleap-learn-marketing-insights)
